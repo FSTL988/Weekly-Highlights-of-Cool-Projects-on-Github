@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 인기 프로젝트 주보 — 최근 한 주</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-11-28.html">中文</option><option value="en" data-url="../en/2026-11-28.html">English</option><option value="fr" data-url="../fr/2026-11-28.html">Français</option><option value="ja" data-url="../ja/2026-11-28.html">日本語</option><option value="ko" data-url="2026-11-28.html" selected>한국어</option><option value="es" data-url="../es/2026-11-28.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← 홈</a></p>
+<h1>GitHub 인기 프로젝트 주보 — 최근 한 주</h1>
+<p><strong>기간:</strong> 2026-11-22 ~ 2026-11-28 (GitHub Trending <code>since=weekly</code>)
+<strong>확인 시간:</strong> 2026-11-28 08:00 CST (Asia/Shanghai)
+<strong>집계 기준:</strong> 순위는 GitHub 공식 Trending 주간 순위의 표시 순서를 기준으로 합니다. 이번 주 증가 스타 수는 공식 순위 페이지 자체와 제3자 집계 사이트 스냅샷(2026-11-28 05:33 베이징 시간)에서 가져왔고, 전체 스타 수는 공식 페이지와 GitHub API 실시간 조회(2026-11-28 00:02 UTC 전후)에서 가져왔습니다. 공식 순위의 표시 순서는 증가 스타 수 순서와 완전히 일치하지 않습니다. 소수 프로젝트는 확인 출처에서 이번 주 증가 스타 수를 찾지 못해 &ldquo;미확인&rdquo;으로 표기했으며, 추정하지 않았습니다.</p>
+<hr />
+<h2>이번 주 개요</h2>
+<p>이번 주의 핵심 흐름은 <strong>지난주의 상위권이 계속 독점하는 가운데, Agent가 개발 도구에서 개인 비서로 나아가는 것</strong>입니다.</p>
+<ol>
+<li><strong>전체 상위 3개가 2주 연속 그대로 유지</strong> — backnotprop/plannotator, google-labs-code/stitch-skills, GoogleChrome/modern-web-guidance-src가 전체 상위 3위를 지켰습니다. Python 순위 상위 5개, Go 순위 상위 5개, JavaScript 순위 상위 5개, Rust 순위 상위 5개도 지난주와 완전히 동일합니다. &ldquo;휴먼 인 더 루프 + 스킬&rdquo;이라는 핵심 흐름은 바뀌지 않았고, 스타 수만 계속 늘고 있습니다. last30days-skill은 이번 주에 다시 5,090 스타가 늘어 전체 스타 76,314에 달했습니다.</li>
+<li><strong>n8n이 직접 개인 Agent에 뛰어듦</strong> — n8n-io/nod가 전체 4위로 단숨에 진입했습니다. 자기 컴퓨터를 갖춘 오픈소스 개인 Agent로, 송장 추적, 회의 준비, 무료 체험 취소를 해 주며 행동하기 전에 먼저 확인합니다. Agent는 더 이상 코드를 짜는 도구에 그치지 않고 일상적인 잡무를 맡기 시작했습니다.</li>
+<li><strong>공식 순위는 순수한 증가 스타 수 순서가 아니라는 점이 다시 확인됨</strong> — Python 순위 12위인 elementalsouls/Claude-BugHunter는 이번 주에 약 +12,000 스타가 늘어 Python 순위에서 실제로 증가 스타가 가장 많은 프로젝트인데도 12위에 그쳤습니다. TypeScript 순위에서 증가 스타 수 1위는 pingdotgg/t3code(+14k)인데, 이 역시 공식 상위 5위에는 들지 못했습니다. 순위를 볼 때는 증가 스타 수와 순위를 따로 읽어야 합니다.</li>
+<li><strong>스킬이 새로운 영역으로 계속 확산</strong> — obsidianmd/obsidian-skills(Obsidian 공식 스킬 라이브러리)가 처음으로 전체 상위 15위 안에 들었습니다. a2ui(생성형 UI), ardia(브라우저), OpenMausBot이 같은 주에 TS 순위에 올랐습니다. 스킬은 &ldquo;코딩 보조 플러그인&rdquo;에서 &ldquo;모든 종류의 앱에 기본으로 들어가는 요소&rdquo;로 바뀌고 있습니다.</li>
+<li><strong>Java 순위는 소폭 교체, Rust 순위는 전혀 변동 없음</strong> — MorpheApp/morphe-patches가 Java 순위 2위로 올라섰고, termux는 이번 주 +568 스타로 Java 순위에서 실제 증가 스타가 가장 많았습니다. Rust 순위 상위 5개는 지난주와 완전히 동일합니다(agent-browser, buzz, omnigraph, airgorah, zapfast). 스타 수만 각각 수백 개씩 늘었습니다.</li>
+</ol>
+<hr />
+<h2>1. 전체 Top 5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>프로젝트</th>
+<th>언어</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>backnotprop/plannotator</td>
+<td>TypeScript</td>
+<td>Agent 루프 안에서 사람이 주도권을 유지할 수 있게 하는 워크스페이스: 다듬기, 의사결정, 계획, 주석 달기, 코드 리뷰를 하고, 피드백을 한 번의 클릭으로 Agent에 보냅니다. 이번 주 약 1,631 스타 증가, 전체 스타 15,406(API 실시간 15,424)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>google-labs-code/stitch-skills</td>
+<td>TypeScript</td>
+<td>Stitch MCP 서버를 위해 설계된 Agent Skills 라이브러리. Agent Skills 개방 표준을 따르며 Antigravity, Gemini CLI, Claude Code, Cursor와 호환됩니다. 이번 주 약 2,619 스타 증가, 전체 스타 13,560</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GoogleChrome/modern-web-guidance-src</td>
+<td>TypeScript</td>
+<td>코딩 Agent가 최신 웹 모범 사례를 따라가게 함. 이번 주 약 2,209 스타 증가, 전체 스타 11,438</td>
+</tr>
+<tr>
+<td>4</td>
+<td>n8n-io/nod</td>
+<td>TypeScript</td>
+<td>오픈소스 개인 Agent로, 자기 컴퓨터를 갖췄습니다. 송장 추적, 회의 준비, 무료 체험 취소를 실제 웹사이트에서 수행하며, 행동하기 전에 먼저 확인합니다. 이번 주 약 1,165 스타 증가, 전체 스타 4,271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>alibaba/open-code-review</td>
+<td>Go</td>
+<td>알리바바 규모로 검증된 코드 리뷰 도구: 결정적 파이프라인 + LLM Agent. 행 단위의 정확한 코멘트와 내장 다국어 규칙 세트(NPE, 스레드 안전, XSS, SQL 인젝션)를 갖췄습니다. 이번 주 약 2,284 스타 증가, 전체 스타 56,879</td>
+</tr>
+</tbody>
+</table></div>
+<p>바로 뒤를 잇는 프로젝트: mvanhorn/last30days-skill(이번 주 +5,090), kajisho5/ffmpeg-skill(이번 주 +3,229), meta/astryx(이번 주 +2,519), dream-num/univer(이번 주 +1,825), we-promise/sure(이번 주 +1,430), tradermonty/claude-trading-skills(이번 주 +1,381), ag-ui-protocol/ag-ui(이번 주 +1,269), ChromeDevTools/chrome-devtools-mcp(이번 주 +1,175), obsidianmd/obsidian-skills(이번 주 +704).</p>
+<p>프로젝트 링크:
+- https://github.com/backnotprop/plannotator
+- https://github.com/google-labs-code/stitch-skills
+- https://github.com/GoogleChrome/modern-web-guidance-src
+- https://github.com/n8n-io/nod
+- https://github.com/alibaba/open-code-review</p>
+<hr />
+<h2>2. Python / AI 및 데이터 Top 5</h2>
+<ol>
+<li><strong>mvanhorn/last30days-skill</strong> — Reddit, X, YouTube, HN, Polymarket 및 전 웹을 넘나들며 어떤 주제든 조사하는 Agent 스킬. 근거 있는 요약을 출력합니다. 이번 주 약 5,090 스타 증가, 전체 스타 76,314
+   https://github.com/mvanhorn/last30days-skill</li>
+<li><strong>tradermonty/claude-trading-skills</strong> — 개인 투자자를 위한 Claude Code 트레이딩 스킬: 시장 분석, 기술 차트, 경제 캘린더, 종목 선별기 및 트레이딩 전략 개발. 이번 주 약 1,381 스타 증가, 전체 스타 8,716
+   https://github.com/tradermonty/claude-trading-skills</li>
+<li><strong>kajisho5/ffmpeg-skill</strong> — 코딩 Agent를 위한 로컬 영상 편집기: 42개의 FFmpeg 도구 + 기계가 읽을 수 있는 계약 + MCP 서버. 편집, 자막, 재구성, 라우드니스 및 다중 플랫폼 내보내기를 지원하며, 클라우드도 API Key도 없습니다. 이번 주 약 3,229 스타 증가, 전체 스타 11,857
+   https://github.com/kajisho5/ffmpeg-skill</li>
+<li><strong>ZhuLinsen/daily_stock_analysis</strong> — LLM 기반 다중 시장 주식 지능형 분석 시스템: 다중 출처 시세, 실시간 뉴스, 의사결정 대시보드 및 자동 푸시를 갖추고 무비용 정기 실행을 지원합니다(3주 연속 순위 진입). 이번 주 증가 스타 수 미확인, 전체 스타 75,008
+   https://github.com/ZhuLinsen/daily_stock_analysis</li>
+<li><strong>andrewyng/openworker</strong> — 앤드류 응 팀의 데스크톱 Agent: 일상 업무의 AI 협업자 + Agent 앱을 만드는 Harness SDK. 승인, 감사 기록, 샌드박스가 기본 아키텍처이며, 자체 모델을 갖추고 로컬을 우선합니다(2주 연속 순위 진입). 이번 주 증가 스타 수 미확인, 전체 스타 19,645
+   https://github.com/andrewyng/openworker</li>
+</ol>
+<p>뒤이어 주목할 만한 프로젝트: anthropics/skills(이번 주 +3.4k, 6주 연속 순위 진입), elementalsouls/Claude-BugHunter(이번 주 약 +12k, Python 순위에서 실제 증가 스타가 가장 많은 프로젝트, 공식 순위 12위; 82개의 버그 사냥 스킬 + 681개의 이미 공개된 취약점 패턴), jingyaogong/minimind(2시간 만에 처음부터 64M 대형 모델을 학습, 이번 주 +4.5k), zhouxiaoka/autoclip(AI 영상 편집 데스크톱 도구, 이번 주 +5.4k), microsoft/PyRIT(마이크로소프트 오픈소스 AI 레드팀 도구), ComposioHQ/awesome-claude-skills, PostHog/posthog, soxoj/maigret(사용자 이름으로 6K개 사이트에서 개인 프로필을 수집).</p>
+<hr />
+<h2>3. TypeScript / 프론트엔드 및 Agent 도구 Top 5</h2>
+<ol>
+<li><strong>backnotprop/plannotator</strong> — Agent 루프 안에서 사람이 주도권을 유지할 수 있게 하는 워크스페이스. 이번 주 약 1,631 스타 증가
+   https://github.com/backnotprop/plannotator</li>
+<li><strong>google-labs-code/stitch-skills</strong> — Stitch MCP 서버를 위해 설계된 Agent Skills 라이브러리. 이번 주 약 2,619 스타 증가
+   https://github.com/google-labs-code/stitch-skills</li>
+<li><strong>GoogleChrome/modern-web-guidance-src</strong> — 코딩 Agent가 최신 웹 모범 사례를 따라가게 함. 이번 주 약 2,209 스타 증가
+   https://github.com/GoogleChrome/modern-web-guidance-src</li>
+<li><strong>n8n-io/nod</strong> — 오픈소스 개인 Agent로, 자기 컴퓨터를 갖추고 행동하기 전에 먼저 확인합니다. 이번 주 약 1,165 스타 증가
+   https://github.com/n8n-io/nod</li>
+<li><strong>ChromeDevTools/chrome-devtools-mcp</strong> — 코딩 Agent를 위한 Chrome DevTools. 이번 주 약 1,175 스타 증가, 전체 스타 59,612
+   https://github.com/ChromeDevTools/chrome-devtools-mcp</li>
+</ol>
+<p>뒤이어 주목할 만한 프로젝트: ag-ui-protocol/ag-ui(이번 주 +1,269), meta/astryx(이번 주 +2,519, Agent-ready 오픈소스 디자인 시스템), dream-num/univer(이번 주 +1,825, AI 오피스 스위트 SDK), a2ui-project/a2ui(생성형 UI 프레임워크), QwenLM/qwen-code(터미널 안의 오픈소스 AI 코딩 Agent), openai/codex-security(2주 연속 순위 진입), milind-soni/OpenMausBot(이번 주 +2.3k), ardia-browser/ardia(무료 Chromium 브라우저, Arc의 사이드바 + Dia의 완성도). 증가 스타 수 기준: pingdotgg/t3code(이번 주 +14k), stablyai/orca(이번 주 +11k), morluto/rea(이번 주 +9.5k)는 모두 공식 상위 5위 안에 들지 못했습니다.</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<ol>
+<li><strong>Anil-matcha/Open-Generative-AI</strong> — 검열 없는 오픈소스 AI 영상 플랫폼 대안: 800개 이상의 모델로 이미지와 영상을 무료로 생성하며, 셀프 호스팅, MIT 라이선스(3주 연속 JS 순위 1위). 이번 주 약 1,027 스타 증가, 전체 스타 약 36,466
+   https://github.com/Anil-matcha/Open-Generative-AI</li>
+<li><strong>DeanChensj/jiangshan-map</strong> — 강산시서 · 중국 역사 인터랙티브 지도 타임라인(403 BCE – Present). 18개 왕조, 198개 영토 스냅샷, 고금 지명 계보 및 시 노선(2주 연속 순위 진입). 지난 7일 동안 약 1,218 스타 증가, 전체 스타 9,455
+   https://github.com/DeanChensj/jiangshan-map</li>
+<li><strong>coreyhaines31/marketingskills</strong> — Claude Code와 AI Agent를 위한 마케팅 스킬: CRO, 카피라이팅, SEO, 데이터 분석 및 성장 엔지니어링(3주 연속 순위 진입). 이번 주 증가 스타 수 미확인, 전체 스타 63,024
+   https://github.com/coreyhaines31/marketingskills</li>
+<li><strong>jquery/jquery</strong> — jQuery JavaScript 라이브러리. 베테랑 프로젝트가 순위에 계속 올라 있습니다. 이번 주 증가 스타 수 미확인, 전체 스타 60,156
+   https://github.com/jquery/jquery</li>
+<li><strong>affaan-m/ECC</strong> — Agent harness 성능 최적화 시스템: 스킬, 본능, 기억, 보안 및 연구 우선 개발. Claude Code, Codex, OpenCode, Cursor 등을 다룹니다. 이번 주 약 3,900 스타 증가, 전체 스타 311,850
+   https://github.com/affaan-m/ECC</li>
+</ol>
+<p>뒤이어 주목할 만한 프로젝트: sveltejs/svelte, louislam/uptime-kuma(셀프 호스팅 모니터링 도구), addyosmani/agent-skills, vercel-labs/agent-skills(Vercel 공식 Agent 스킬 모음), saadeghi/daisyui(Tailwind CSS 컴포넌트 라이브러리), GoogleChrome/lighthouse.</p>
+<hr />
+<h2>5. Rust / 시스템 도구 Top 5</h2>
+<p><em>지난주와 완전히 동일한 상위 5개이며, 스타 수만 늘었습니다</em></p>
+<ol>
+<li><strong>vercel-labs/agent-browser</strong> — AI Agent를 위한 브라우저 자동화 CLI(3주 연속 Rust 순위 1위). 이번 주 약 1,334 스타 증가, 전체 스타 54,327
+   https://github.com/vercel-labs/agent-browser</li>
+<li><strong>block/buzz</strong> — 스웜 사고 커뮤니케이션 플랫폼. 이번 주 약 197 스타 증가, 전체 스타 37,806
+   https://github.com/block/buzz</li>
+<li><strong>ModernRelay/omnigraph</strong> — 오브젝트 스토리지 네이티브 그래프 데이터베이스. 분기와 타입화된 온톨로지를 지원합니다. 이번 주 약 216 스타 증가, 전체 스타 3,322
+   https://github.com/ModernRelay/omnigraph</li>
+<li><strong>martin-olivier/airgorah</strong> — WiFi 보안 감사 소프트웨어. 이번 주 약 417 스타 증가, 전체 스타 7,110
+   https://github.com/martin-olivier/airgorah</li>
+<li><strong>crmne/zapfast</strong> — Rust + egui로 쓴 빠른 네이티브 WhatsApp 클라이언트. 이번 주 약 358 스타 증가, 전체 스타 5,202
+   https://github.com/crmne/zapfast</li>
+</ol>
+<p>뒤이어 주목할 만한 프로젝트: rustfs/rustfs(S3 호환 고성능 오브젝트 스토리지, 이번 주 +265), ViceVerse-cz/Serein(100% 네이티브 Rust Discord 클라이언트, 이번 주 +350).</p>
+<hr />
+<h2>6. Go / 클라우드 네이티브 및 AI 서비스 Top 5</h2>
+<p><em>지난주와 완전히 동일한 상위 5개</em></p>
+<ol>
+<li><strong>alibaba/open-code-review</strong> — 알리바바 규모로 검증된 코드 리뷰 도구. 이번 주 약 2,284 스타 증가
+   https://github.com/alibaba/open-code-review</li>
+<li><strong>getarcaneapp/arcane</strong> — 모두를 위한 모던 Docker 관리 도구. 이번 주 증가 스타 수 미확인, 전체 스타 10,643
+   https://github.com/getarcaneapp/arcane</li>
+<li><strong>agent-substrate/substrate</strong> — Agent Substrate 핵심 시스템. 이번 주 증가 스타 수 미확인, 전체 스타 8,529
+   https://github.com/agent-substrate/substrate</li>
+<li><strong>runkids/skillshare</strong> — 한 번의 명령으로 스킬, Agent, MCP, 플러그인을 모든 AI CLI 도구에 동기화해 팀 공유를 편하게 합니다. 이번 주 증가 스타 수 미확인, 전체 스타 3,393
+   https://github.com/runkids/skillshare</li>
+<li><strong>Tencent/LoopForge</strong> — 셀프 호스팅 코딩 Agent 딜리버리 워크플로: 스크립트와 인간 승인 단계로 CodeBuddy, Codex, Claude Code를 편성합니다. 이번 주 약 2,175 스타 증가, 전체 스타 6,086
+   https://github.com/Tencent/LoopForge</li>
+</ol>
+<p>뒤이어 주목할 만한 프로젝트: opensandbox-group/OpenSandbox(AI Agent 보안 샌드박스 런타임), JuliusBrussee/caveman(스킬 + 로컬 에이전트, 코딩 Agent의 토큰 절약), kagent-dev/kagent(클라우드 네이티브 Agentic AI), gogs/gogs, cli/cli, docker/compose, aquasecurity/trivy.</p>
+<hr />
+<h2>7. Java / Android 및 리버싱 Top 5</h2>
+<p><em>GitHub Trending Java 주간 순위 표시 순서 기준. 이번 주 Java 순위는 전반적으로 여전히 조용했고, 상위 5개는 대부분 주간 증가 스타가 250을 밑도는 베테랑 프로젝트입니다</em></p>
+<ol>
+<li><strong>openjdk/jdk</strong> — JDK 메인라인 개발. 이번 주 약 46 스타 증가, 전체 스타 23,587
+   https://github.com/openjdk/jdk</li>
+<li><strong>MorpheApp/morphe-patches</strong> — Morphe Patches, 이번 주 Java 순위 2위로 새로 진입했습니다. 이번 주 약 221 스타 증가, 전체 스타 5,218
+   https://github.com/MorpheApp/morphe-patches</li>
+<li><strong>jeecgboot/JeecgBoot</strong> — 무료 오픈소스 AI 로우코드 플랫폼. AI 시대에 복잡한 비즈니스 시스템을 구축하는 오픈소스 기반이며, AI Skills로 한 문장만으로 완전한 시스템을 생성합니다. 이번 주 약 125 스타 증가, 전체 스타 48,650
+   https://github.com/jeecgboot/JeecgBoot</li>
+<li><strong>SeleniumHQ/selenium</strong> — 브라우저 자동화 프레임워크 및 생태계. 이번 주 약 24 스타 증가, 전체 스타 34,617
+   https://github.com/SeleniumHQ/selenium</li>
+<li><strong>jean-voila/FeurStagram</strong> — Reels, 피드, 광고가 없는 Instagram: 오픈소스이며 업데이트 가능한 Android용 Instagram 앱으로, 다이렉트 메시지와 Stories를 유지합니다. 이번 주 약 43 스타 증가, 전체 스타 1,447
+   https://github.com/jean-voila/FeurStagram</li>
+</ol>
+<p>뒤이어 주목할 만한 프로젝트: termux/termux-app(이번 주 +568, Java 순위에서 실제 증가 스타가 가장 많음), elastic/elasticsearch(이번 주 +324), TeamNewPipe/NewPipe(이번 주 +162), keycloak/keycloak(이번 주 +113), TGX-Android/Telegram-X(이번 주 +43, 이번 주 상위 5위에서 탈락).</p>
+<hr />
+<h2>Xtop이 직접 써 볼 만한 4개</h2>
+<p>당신이 이전에 Star를 누른 방향(AI/Agent 도구, 로컬 모델, MCP)과 당신이 진행 중인 프로젝트를 고려하면:</p>
+<ol>
+<li><strong>n8n-io/nod</strong> — n8n 공식 개인 Agent: 송장 추적, 회의 준비, 무료 체험 취소를 실제 웹사이트에서 수행하며, 행동하기 전에 먼저 확인합니다. 당신의 트레이딩 플랫폼이 지향하는 &ldquo;알림 + 반자동 실행&rdquo;과 같은 방향이니, 그 &ldquo;먼저 묻고 나서 실행&rdquo;하는 확인 메커니즘을 참고해 당신의 알림 동작을 설계할 수 있습니다</li>
+<li><strong>elementalsouls/Claude-BugHunter</strong> — 이번 주 Python 순위에서 실제 증가 스타가 가장 많았습니다(약 +12k): 82개의 버그 사냥 스킬 + 681개의 이미 공개된 취약점 패턴. 당신의 트레이딩 플랫폼 백엔드에 한 번 돌려서 어떤 문제를 잡아내는지 확인해 보고, 지난주에 추천한 alibaba/open-code-review와 대조해 사용해 보세요</li>
+<li><strong>obsidianmd/obsidian-skills</strong> — Obsidian 공식 스킬 라이브러리가 막 전체 상위 15위 안에 들었습니다. Obsidian으로 AI 학습 노트와 트레이딩 복기를 기록한다면, 그 스킬 구조를 그대로 가져와 당신만의 지식 베이스 워크플로를 정리할 수 있습니다</li>
+<li><strong>a2ui-project/a2ui</strong> — 오픈소스 생성형 UI 프레임워크: Agent가 앱 인터페이스 안에 직접 컴포넌트를 &ldquo;자라게&rdquo; 하며, React, Angular, Lit, Flutter, SwiftUI 및 Jetpack Compose를 지원합니다. 당신의 트레이딩 플랫폼에서 Agent가 페이지에 직접 차트를 그리고 알림 카드를 띄우게 하고 싶다면, 이미 마련된 프로토콜 계층입니다</li>
+</ol>
+<hr />
+<h2>데이터 출처</h2>
+<ul>
+<li>GitHub Trending 공식 주간 순위: https://github.com/trending?since=weekly 및 각 언어별 하위 순위(python / typescript / javascript / rust / go / java), 2026-11-28 07:58 CST에 확인. 이번 주 증가 스타 수는 공식 순위 페이지 자체에서 가져왔습니다. Rust, Java 두 순위의 스타 수와 증가 스타 수는 공식 페이지에서 온전히 가져왔습니다</li>
+<li>제3자 집계 스냅샷: gaojihao.github.io/github-hot/trending-weekly.html(2026-11-28 05:33 베이징 시간에 업데이트). 전체 상위 15위의 순서와 증가 스타 수를 교차 확인하는 데 사용했습니다. 상위 15위의 순서는 공식 순위와 완전히 일치합니다</li>
+<li>전체 스타 수는 GitHub API 실시간 조회(2026-11-28 00:02 UTC 전후)에서 가져왔습니다. 공식 페이지는 이번 수집에서 전체, Python, TypeScript, JavaScript, Go 다섯 순위의 스타 수 메타데이터를 온전히 렌더링하지 않았으므로, 이 다섯 순위의 일부 증가 스타 수는 trendoday.com과 gitofanton.com의 주간 순위 집계에서 가져왔습니다. 스냅샷 사이트의 전체 스타 수와 API 실시간 수치에는 작은 차이가 있습니다(예: plannotator는 스냅샷 15,406, API 실시간 15,424). 공식 페이지/API를 기준으로 합니다</li>
+<li>지난 호(2026-11-21)와 비교: 전체 상위 3위는 그대로이고, n8n-io/nod가 전체 4위로 새로 진입했습니다. Python, Go, JavaScript, Rust 네 순위의 상위 5개는 지난 호와 완전히 동일합니다. TS 순위 상위 4개는 동일하고, 5위는 ag-ui에서 chrome-devtools-mcp로 바뀌었습니다. Java 순위에서는 MorpheApp/morphe-patches가 2위로 새로 진입했고, TGX-Android/Telegram-X가 상위 5위에서 탈락했습니다. 주제는 &ldquo;휴먼 인 더 루프 통제 + 스킬 수직화 + 코드 리뷰 실전&rdquo;에서 &ldquo;상위권 독점 + 개인 Agent 등장&rdquo;으로 이어졌고, 동시에 Java, Rust 두 순위는 계속 조용했습니다</li>
+</ul>
+<p><em>안내: 프로젝트가 스스로 밝힌 성능 수치(예: 토큰 축소, 추론 속도)는 모두 프로젝트 측 자체 벤치마크이며 제3자가 재현한 바 없으므로, 도입 전에 자신의 작업 부하로 다시 측정해 보길 권장합니다.</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

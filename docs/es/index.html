@@ -68,15 +68,16 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <blockquote>
 <p>Nota: esta es la versión en forma de lista — los proyectos se recogen como enlaces, sin copiar el código de los repositorios originales. Haz clic en el nombre de un proyecto para ir a su repositorio.</p>
 </blockquote>
-<h2>Último número: 2026-11-21 (del 2026-11-15 al 2026-11-21)</h2>
+<h2>Último número: 2026-12-05 (del 2026-11-29 al 2026-12-05)</h2>
 <ul>
-<li>Informe semanal completo: <a href="2026-11-21.html">reports/2026-11/github-weekly-2026-11-21.md</a></li>
+<li>Informe semanal completo: <a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></li>
 </ul>
-<p>Tema principal de la semana: los agentes pasan de «poder hacer el trabajo» a «hacerlo de una forma en la que se puede confiar», mientras las «skills» siguen extendiéndose a escenarios verticales.
-1. El humano en el bucle llega a lo más alto — backnotprop/plannotator es el número uno de todo el sitio; openworker de andrewyng, del equipo de Andrew Ng, convierte la aprobación, la auditoría y el sandbox en la arquitectura por defecto; Tencent/LoopForge también añade un paso de aprobación humana en el flujo de entrega.
-2. Las «skills» siguen verticalizándose — last30days-skill (investigación), claude-trading-skills (trading), ffmpeg-skill (edición de vídeo) y marketingskills (marketing) aparecen en la lista la misma semana.
-3. Los agentes de revisión de código entran en la práctica real de las grandes empresas — open-code-review de Alibaba (alibaba/open-code-review, cuarto de todo el sitio) y modern-web-guidance-src de GoogleChrome (tercero de todo el sitio) aparecen la misma semana.
-4. Los proyectos de equipos chinos aparecen concentrados — Alibaba, Tencent, dream-num/univer, jeecgboot/JeecgBoot y jiangshan-map están en la lista la misma semana; la lista de Java está fría en general.</p>
+<p>Tema principal de la semana: renovación total de todo el sitio, los líderes de la semana pasada han cedido casi todos su lugar, y caras nuevas se hacen con cinco de las seis listas.
+1. Los cinco primeros de todo el sitio cambian por completo — anthropics/formal-math, de Anthropic, es el nuevo primero, seguido de cerca por p-e-w/heretic; el proyecto que más estrellas ganó en la semana en realidad es stablyai/orca (+14,192), que solo ocupa el puesto 11 de todo el sitio.
+2. Claude-BugHunter sube del puesto 12 de la lista de Python al tercer puesto de todo el sitio — esta semana +10,237 estrellas, con un total de 35,286.
+3. Las listas de Rust, Go y Java renuevan por completo sus cinco primeros — magnitudedev/magnitude, google/agentmesh y apache/kafka son los nuevos primeros de cada una.
+4. La fiebre de las skills entra en una fase «exigente» — heretic (modificar el modelo sin entrenarlo) y ponytail (hacer que el agente piense como el ingeniero sénior más perezoso) buscan que el agente cometa menos errores y escriba menos código inútil.
+5. Emergen los alrededores de Antigravity — Antigravity-Manager sube al segundo puesto de la lista de Rust, y antigravity-context-viewer irrumpe como tercero de la lista de JS.</p>
 <h3>Top 5 general de todo el sitio</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -89,28 +90,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a></td>
-<td>Un espacio de trabajo para que las personas mantengan el control dentro del bucle del agente</td>
+<td><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a></td>
+<td>El proyecto de matemáticas formales de Anthropic</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
-<td>Una biblioteca de Agent Skills diseñada para el servidor Stitch MCP</td>
+<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
+<td>Modificar el modelo de lenguaje sin entrenarlo: quitar la censura, quitar el «acento de IA» y reducir la adulación</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a></td>
-<td>Para que los agentes de código se mantengan al día con las mejores prácticas web más recientes</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
+<td>Paquete de skills de caza de bugs para Claude Code: 85 skills, 681 patrones de vulnerabilidades ya divulgadas</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></td>
-<td>Una herramienta de revisión de código validada a escala de Alibaba</td>
+<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
+<td>Una alternativa de código abierto a OpusClip: edición con IA local-first + servidor MCP</td>
 </tr>
 <tr>
 <td>5</td>
 <td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
-<td>Una skill de agente para investigar cualquier tema en varias plataformas</td>
+<td>Una skill de agente para investigar cualquier tema en Reddit, X, YouTube, HN y otras plataformas</td>
 </tr>
 </tbody>
 </table></div>
@@ -126,28 +127,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
+<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
+<td>Modificar el modelo de lenguaje sin entrenarlo: quitar la censura, quitar el «acento de IA» y reducir la adulación</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
+<td>Paquete de skills de caza de bugs para Claude Code, 85 skills + 681 patrones de vulnerabilidades ya divulgadas</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
+<td>Una alternativa de código abierto a OpusClip: edición con IA local-first + servidor MCP</td>
+</tr>
+<tr>
+<td>4</td>
 <td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
 <td>Una skill de agente para investigar cualquier tema en Reddit, X, YouTube, HN y otras plataformas</td>
 </tr>
 <tr>
-<td>2</td>
-<td><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a></td>
-<td>Skills de trading con Claude Code para inversores particulares</td>
-</tr>
-<tr>
-<td>3</td>
-<td><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a></td>
-<td>Un editor de vídeo local para agentes de código</td>
-</tr>
-<tr>
-<td>4</td>
-<td><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a></td>
-<td>Un sistema inteligente de análisis bursátil multimercado impulsado por LLM</td>
-</tr>
-<tr>
 <td>5</td>
-<td><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a></td>
-<td>El agente de escritorio del equipo de Andrew Ng: colaborador de IA + Harness SDK</td>
+<td><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></td>
+<td>Un conjunto de herramientas CLI para «convertir todo el software en agent-native»</td>
 </tr>
 </tbody>
 </table></div>
@@ -163,28 +164,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a></td>
-<td>Un espacio de trabajo para que las personas mantengan el control dentro del bucle del agente</td>
-</tr>
-<tr>
-<td>2</td>
 <td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
 <td>Una biblioteca de Agent Skills diseñada para el servidor Stitch MCP</td>
 </tr>
 <tr>
+<td>2</td>
+<td><a href="https://github.com/stablyai/orca">stablyai/orca</a></td>
+<td>Una plataforma para gestionar un equipo de agentes de programación, con tu propia suscripción</td>
+</tr>
+<tr>
 <td>3</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a></td>
-<td>Para que los agentes de código se mantengan al día con las mejores prácticas web más recientes</td>
+<td><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a></td>
+<td>Una base de conocimientos de nueva generación: Notion + Miro en uno</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td>
-<td>Chrome DevTools para agentes de código</td>
+<td><a href="https://github.com/yc-software/qm">yc-software/qm</a></td>
+<td>Un agent harness multiusuario para equipos</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a></td>
-<td>Agent-User Interaction Protocol: lleva los agentes a las aplicaciones frontend</td>
+<td><a href="https://github.com/cursor/plugins">cursor/plugins</a></td>
+<td>Las especificaciones de plugins de Cursor y los plugins oficiales</td>
 </tr>
 </tbody>
 </table></div>
@@ -200,28 +201,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/Anil-matcha/Open-Generative-AI">Anil-matcha/Open-Generative-AI</a></td>
-<td>Una alternativa de código abierto y sin censura a las plataformas de vídeo con IA, con más de 800 modelos</td>
+<td><a href="https://github.com/WhiskeySockets/Baileys">WhiskeySockets/Baileys</a></td>
+<td>Una API de WhatsApp Web en TS/JavaScript basada en Socket</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/DeanChensj/jiangshan-map">DeanChensj/jiangshan-map</a></td>
-<td>Jiangshan Shixu · línea de tiempo interactiva de un mapa histórico de China</td>
+<td><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td>
+<td>Una biblioteca sencilla de gráficos HTML5 con canvas</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a></td>
-<td>Skills de marketing para Claude Code y agentes de IA</td>
+<td><a href="https://github.com/elviscjn-cjn/antigravity-context-viewer">elviscjn-cjn/antigravity-context-viewer</a></td>
+<td>Un visor de contexto de Antigravity: monitorización de contexto, cuota de modelo y cambio automático de cuenta</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/jquery/jquery">jquery/jquery</a></td>
-<td>La biblioteca JavaScript jQuery</td>
+<td><a href="https://github.com/mrdoob/three.js">mrdoob/three.js</a></td>
+<td>Una biblioteca JavaScript 3D</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></td>
-<td>Un sistema de optimización del rendimiento para agent harnesses</td>
+<td><a href="https://github.com/greensock/GSAP">greensock/GSAP</a></td>
+<td>Una plataforma de animación JavaScript de alto rendimiento</td>
 </tr>
 </tbody>
 </table></div>
@@ -237,28 +238,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a></td>
-<td>Una CLI de automatización de navegadores para agentes de IA</td>
+<td><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></td>
+<td>Un motor de inferencia de código abierto: reparte el modelo entre GPU, memoria y SSD</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/block/buzz">block/buzz</a></td>
-<td>Una plataforma de comunicación de «mente de enjambre»</td>
+<td><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a></td>
+<td>Una herramienta de gestión y cambio de cuentas de Antigravity</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/ModernRelay/omnigraph">ModernRelay/omnigraph</a></td>
-<td>Una base de datos de grafos nativa del almacenamiento de objetos</td>
+<td><a href="https://github.com/starship/starship">starship/starship</a></td>
+<td>Un prompt de shell minimalista, rapidísimo y personalizable sin límite</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/martin-olivier/airgorah">martin-olivier/airgorah</a></td>
-<td>Software de auditoría de seguridad WiFi</td>
+<td><a href="https://github.com/sharkdp/bat">sharkdp/bat</a></td>
+<td>Un clon de cat(1) con alas</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/crmne/zapfast">crmne/zapfast</a></td>
-<td>Un cliente de WhatsApp nativo y rápido en Rust + egui</td>
+<td><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></td>
+<td>Una aplicación de escritorio remoto de código abierto, una alternativa autoalojada a TeamViewer</td>
 </tr>
 </tbody>
 </table></div>
@@ -274,28 +275,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></td>
-<td>Una herramienta de revisión de código validada a escala de Alibaba</td>
+<td><a href="https://github.com/google/agentmesh">google/agentmesh</a></td>
+<td>El Agent Mesh de Google</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/getarcaneapp/arcane">getarcaneapp/arcane</a></td>
-<td>Una herramienta moderna de gestión de Docker para todo el mundo</td>
+<td><a href="https://github.com/zzet/gortex">zzet/gortex</a></td>
+<td>Un motor de inteligencia de código de alto rendimiento: 257 lenguajes, estructura de grafos, 100 % local</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/agent-substrate/substrate">agent-substrate/substrate</a></td>
-<td>El sistema central de Agent Substrate</td>
+<td><a href="https://github.com/tailscale/tailcat">tailscale/tailcat</a></td>
+<td>Como netcat, pero corriendo en el plano de datos de Tailscale</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/runkids/skillshare">runkids/skillshare</a></td>
-<td>Sincroniza skills a todas las herramientas de IA CLI con un solo comando</td>
+<td><a href="https://github.com/grafana/grafana">grafana/grafana</a></td>
+<td>Una plataforma abierta y componible de observabilidad y visualización de datos</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge</a></td>
-<td>Un flujo de trabajo de entrega de agentes de código autoalojado</td>
+<td><a href="https://github.com/netdata/netdata">netdata/netdata</a></td>
+<td>Observabilidad full-stack: métricas, logs, trazas, tráfico y topología</td>
 </tr>
 </tbody>
 </table></div>
@@ -311,28 +312,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/openjdk/jdk">openjdk/jdk</a></td>
-<td>Desarrollo de la línea principal del JDK</td>
+<td><a href="https://github.com/apache/kafka">apache/kafka</a></td>
+<td>La plataforma distribuida de streaming de eventos Apache Kafka</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/jeecgboot/JeecgBoot">jeecgboot/JeecgBoot</a></td>
-<td>Una plataforma de low-code con IA gratuita y de código abierto</td>
+<td><a href="https://github.com/TelegramMessenger/Telegram-Android">TelegramMessenger/Telegram-Android</a></td>
+<td>El código fuente de Telegram para Android</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/SeleniumHQ/selenium">SeleniumHQ/selenium</a></td>
-<td>Un framework de automatización de navegadores y su ecosistema</td>
+<td><a href="https://github.com/Akshayykadam/PixelBoard">Akshayykadam/PixelBoard</a></td>
+<td>Desbloquea en cualquier teléfono Android el dictado de voz y las herramientas de escritura con IA de Gemini de Pixel</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/jean-voila/FeurStagram">jean-voila/FeurStagram</a></td>
-<td>Una app de Instagram de código abierto sin Reels ni anuncios</td>
+<td><a href="https://github.com/exteraSquad/exteraGram">exteraSquad/exteraGram</a></td>
+<td>Un cliente de Telegram basado en el código de Android, con nuevas funciones</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/TGX-Android/Telegram-X">TGX-Android/Telegram-X</a></td>
-<td>El cliente alternativo oficial de Telegram X (Android)</td>
+<td><a href="https://github.com/alibaba/spring-ai-alibaba">alibaba/spring-ai-alibaba</a></td>
+<td>Un framework de IA agéntica para desarrolladores de Java</td>
 </tr>
 </tbody>
 </table></div>
@@ -345,6 +346,14 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-05</td>
+<td><a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></td>
+</tr>
+<tr>
+<td>2026-11-28</td>
+<td><a href="2026-11-28.html">reports/2026-11/github-weekly-2026-11-28.md</a></td>
+</tr>
 <tr>
 <td>2026-11-21</td>
 <td><a href="2026-11-21.html">reports/2026-11/github-weekly-2026-11-21.md</a></td>
@@ -375,7 +384,7 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </ul>
 <h2>Números anteriores</h2>
 <ul class="issue-list">
-<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li>
+<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li><li><a href="2026-11-28.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-28</span></li><li><a href="2026-12-05.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-05</span></li>
 </ul>
 
 </main>

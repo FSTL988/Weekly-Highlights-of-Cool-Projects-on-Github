@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapport hebdomadaire des projets populaires GitHub — la semaine écoulée</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-11-28.html">中文</option><option value="en" data-url="../en/2026-11-28.html">English</option><option value="fr" data-url="2026-11-28.html" selected>Français</option><option value="ja" data-url="../ja/2026-11-28.html">日本語</option><option value="ko" data-url="../ko/2026-11-28.html">한국어</option><option value="es" data-url="../es/2026-11-28.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← Accueil</a></p>
+<h1>Rapport hebdomadaire des projets populaires GitHub — la semaine écoulée</h1>
+<p><strong>Fenêtre temporelle :</strong> du 2026-11-22 au 2026-11-28 (GitHub Trending <code>since=weekly</code>)
+<strong>Heure de vérification :</strong> 2026-11-28 08:00 CST (Asia/Shanghai)
+<strong>Note méthodologique :</strong> le classement suit l&rsquo;ordre d&rsquo;affichage du classement hebdomadaire officiel GitHub Trending ; le nombre d&rsquo;étoiles gagnées cette semaine est tiré de la page du classement officiel elle-même et de l&rsquo;instantané d&rsquo;un site agrégateur tiers (2026-11-28 05:33, heure de Pékin), le total des étoiles provient de la page officielle et d&rsquo;une requête en temps réel à l&rsquo;API GitHub (autour du 2026-11-28 00:02 UTC). L&rsquo;ordre d&rsquo;affichage du classement officiel ne correspond pas entièrement au tri par étoiles gagnées ; pour quelques projets, le nombre d&rsquo;étoiles gagnées cette semaine n&rsquo;a pas été trouvé dans les sources consultées, il est indiqué « non trouvé » et n&rsquo;est pas estimé.</p>
+<hr />
+<h2>Vue d&rsquo;ensemble de la semaine</h2>
+<p>Le fil conducteur de cette semaine est que <strong>les têtes d&rsquo;affiche de la semaine dernière gardent leur place, tandis que l&rsquo;agent passe de l&rsquo;outil de développement à l&rsquo;assistant personnel</strong>.</p>
+<ol>
+<li><strong>Le top 3 du classement général inchangé pour la deuxième semaine consécutive</strong> — backnotprop/plannotator, google-labs-code/stitch-skills et GoogleChrome/modern-web-guidance-src gardent les trois premières places du classement général ; les top 5 des classements Python, Go, JavaScript et Rust sont exactement les mêmes que la semaine dernière. Le fil conducteur « humain dans la boucle + skills » n&rsquo;a pas changé, seuls les nombres d&rsquo;étoiles continuent de grimper : last30days-skill a encore gagné 5 090 étoiles cette semaine, pour un total de 76 314.</li>
+<li><strong>n8n se lance dans l&rsquo;agent personnel</strong> — n8n-io/nod entre directement à la 4ᵉ place du classement général : un agent personnel open source avec son propre ordinateur, qui suit les factures, prépare les réunions, annule les essais, et vous demande avant d&rsquo;agir. L&rsquo;agent n&rsquo;est plus seulement un outil pour écrire du code, il commence à prendre en charge les tâches quotidiennes.</li>
+<li><strong>Le classement officiel n&rsquo;est pas un simple tri par étoiles gagnées, confirmé une fois de plus</strong> — elementalsouls/Claude-BugHunter, 12ᵉ du classement Python, a gagné environ 12 000 étoiles cette semaine, soit le plus grand nombre d&rsquo;étoiles gagnées du classement Python, mais il n&rsquo;est que 12ᵉ ; dans le classement TypeScript, pingdotgg/t3code (+14 k) est premier par étoiles gagnées, sans entrer dans le top 5 officiel. En lisant le classement, il faut lire séparément le nombre d&rsquo;étoiles gagnées et le rang.</li>
+<li><strong>Les skills continuent de se diffuser vers de nouveaux cas d&rsquo;usage</strong> — obsidianmd/obsidian-skills (la bibliothèque de skills officielle d&rsquo;Obsidian) entre pour la première fois dans le top 15 du classement général ; a2ui (UI générative), ardia (navigateur) et OpenMausBot figurent au classement TS la même semaine : les skills passent du statut de « plugin d&rsquo;assistant de codage » à celui d&rsquo;équipement standard de toutes sortes d&rsquo;applications.</li>
+<li><strong>Le classement Java change un peu, le classement Rust ne bouge pas</strong> — MorpheApp/morphe-patches grimpe à la 2ᵉ place du classement Java, et termux, avec +568 étoiles cette semaine, est le projet du classement Java qui en a gagné le plus ; le top 5 du classement Rust est exactement le même que la semaine dernière (agent-browser, buzz, omnigraph, airgorah, zapfast), seuls les nombres d&rsquo;étoiles ont augmenté de quelques centaines.</li>
+</ol>
+<hr />
+<h2>1. Top 5 du classement général</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Projet</th>
+<th>Langage</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>backnotprop/plannotator</td>
+<td>TypeScript</td>
+<td>Un espace de travail qui permet à l&rsquo;humain de garder le contrôle dans la boucle de l&rsquo;agent : mise en forme, décision, planification, annotation, revue de code, et envoi des retours à l&rsquo;agent en un clic. Environ 1 631 étoiles gagnées cette semaine, 15 406 au total (15 424 en temps réel via l&rsquo;API)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>google-labs-code/stitch-skills</td>
+<td>TypeScript</td>
+<td>Une bibliothèque d&rsquo;Agent Skills conçue pour le serveur MCP Stitch, conforme au standard ouvert des Agent Skills, compatible avec Antigravity, Gemini CLI, Claude Code et Cursor. Environ 2 619 étoiles gagnées cette semaine, 13 560 au total</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GoogleChrome/modern-web-guidance-src</td>
+<td>TypeScript</td>
+<td>Pour que les agents de codage suivent les dernières bonnes pratiques du Web. Environ 2 209 étoiles gagnées cette semaine, 11 438 au total</td>
+</tr>
+<tr>
+<td>4</td>
+<td>n8n-io/nod</td>
+<td>TypeScript</td>
+<td>Un agent personnel open source, avec son propre ordinateur : suivre les factures, préparer les réunions, annuler les essais, agir sur de vrais sites web, et confirmer avant d&rsquo;agir. Environ 1 165 étoiles gagnées cette semaine, 4 271 au total</td>
+</tr>
+<tr>
+<td>5</td>
+<td>alibaba/open-code-review</td>
+<td>Go</td>
+<td>Un outil de revue de code validé à l&rsquo;échelle d&rsquo;Alibaba : pipeline déterministe + agent LLM, commentaires précis à la ligne, avec un ensemble intégré de règles multi-langages (NPE, sécurité des threads, XSS, injection SQL). Environ 2 284 étoiles gagnées cette semaine, 56 879 au total</td>
+</tr>
+</tbody>
+</table></div>
+<p>Juste derrière : mvanhorn/last30days-skill (+5 090 cette semaine), kajisho5/ffmpeg-skill (+3 229 cette semaine), meta/astryx (+2 519 cette semaine), dream-num/univer (+1 825 cette semaine), we-promise/sure (+1 430 cette semaine), tradermonty/claude-trading-skills (+1 381 cette semaine), ag-ui-protocol/ag-ui (+1 269 cette semaine), ChromeDevTools/chrome-devtools-mcp (+1 175 cette semaine), obsidianmd/obsidian-skills (+704 cette semaine).</p>
+<p>Liens des projets :
+- https://github.com/backnotprop/plannotator
+- https://github.com/google-labs-code/stitch-skills
+- https://github.com/GoogleChrome/modern-web-guidance-src
+- https://github.com/n8n-io/nod
+- https://github.com/alibaba/open-code-review</p>
+<hr />
+<h2>2. Top 5 Python / IA et données</h2>
+<ol>
+<li><strong>mvanhorn/last30days-skill</strong> — Une skill d&rsquo;agent pour faire des recherches sur n&rsquo;importe quel sujet sur Reddit, X, YouTube, HN, Polymarket et tout le Web, avec des résumés étayés. Environ 5 090 étoiles gagnées cette semaine, 76 314 au total
+   https://github.com/mvanhorn/last30days-skill</li>
+<li><strong>tradermonty/claude-trading-skills</strong> — Des skills de trading Claude Code pour les investisseurs particuliers : analyse de marché, graphiques techniques, calendrier économique, sélection d&rsquo;actions et développement de stratégies de trading. Environ 1 381 étoiles gagnées cette semaine, 8 716 au total
+   https://github.com/tradermonty/claude-trading-skills</li>
+<li><strong>kajisho5/ffmpeg-skill</strong> — Un éditeur vidéo local pour les agents de codage : 42 outils FFmpeg + un contrat lisible par machine + un serveur MCP, pour le montage, les sous-titres, la restructuration, le loudness et l&rsquo;export multi-plateformes, sans cloud ni clé API. Environ 3 229 étoiles gagnées cette semaine, 11 857 au total
+   https://github.com/kajisho5/ffmpeg-skill</li>
+<li><strong>ZhuLinsen/daily_stock_analysis</strong> — Un système d&rsquo;analyse boursière intelligente LLM multi-marchés : cours multi-sources, actualités en temps réel, tableau de bord décisionnel et envois automatiques, avec prise en charge de l&rsquo;exécution planifiée à coût zéro (troisième semaine consécutive au classement). Étoiles gagnées cette semaine non trouvées, 75 008 au total
+   https://github.com/ZhuLinsen/daily_stock_analysis</li>
+<li><strong>andrewyng/openworker</strong> — L&rsquo;agent de bureau de l&rsquo;équipe d&rsquo;Andrew Ng : un collaborateur IA pour le travail quotidien + un Harness SDK pour construire des applications d&rsquo;agents, avec l&rsquo;approbation, la piste d&rsquo;audit et le sandbox comme architecture par défaut, ses propres modèles et une approche local-first (deuxième semaine consécutive au classement). Étoiles gagnées cette semaine non trouvées, 19 645 au total
+   https://github.com/andrewyng/openworker</li>
+</ol>
+<p>À noter également : anthropics/skills (+3,4 k cette semaine, sixième semaine consécutive au classement), elementalsouls/Claude-BugHunter (environ +12 k cette semaine, le plus grand nombre d&rsquo;étoiles gagnées du classement Python cette semaine, 12ᵉ au classement officiel ; 82 skills de chasse aux bugs + 681 modèles de vulnérabilités divulguées), jingyaogong/minimind (entraîner un modèle de 64M de zéro en deux heures, +4,5 k cette semaine), zhouxiaoka/autoclip (un outil de bureau de montage vidéo IA, +5,4 k cette semaine), microsoft/PyRIT (l&rsquo;outil open source de red teaming IA de Microsoft), ComposioHQ/awesome-claude-skills, PostHog/posthog, soxoj/maigret (collecter des profils personnels à partir d&rsquo;un nom d&rsquo;utilisateur sur 6 000 sites).</p>
+<hr />
+<h2>3. Top 5 TypeScript / Frontend et outils Agent</h2>
+<ol>
+<li><strong>backnotprop/plannotator</strong> — Un espace de travail qui permet à l&rsquo;humain de garder le contrôle dans la boucle de l&rsquo;agent. Environ 1 631 étoiles gagnées cette semaine
+   https://github.com/backnotprop/plannotator</li>
+<li><strong>google-labs-code/stitch-skills</strong> — Une bibliothèque d&rsquo;Agent Skills conçue pour le serveur MCP Stitch. Environ 2 619 étoiles gagnées cette semaine
+   https://github.com/google-labs-code/stitch-skills</li>
+<li><strong>GoogleChrome/modern-web-guidance-src</strong> — Pour que les agents de codage suivent les dernières bonnes pratiques du Web. Environ 2 209 étoiles gagnées cette semaine
+   https://github.com/GoogleChrome/modern-web-guidance-src</li>
+<li><strong>n8n-io/nod</strong> — Un agent personnel open source, avec son propre ordinateur, qui confirme avant d&rsquo;agir. Environ 1 165 étoiles gagnées cette semaine
+   https://github.com/n8n-io/nod</li>
+<li><strong>ChromeDevTools/chrome-devtools-mcp</strong> — Chrome DevTools pour les agents de codage. Environ 1 175 étoiles gagnées cette semaine, 59 612 au total
+   https://github.com/ChromeDevTools/chrome-devtools-mcp</li>
+</ol>
+<p>À noter également : ag-ui-protocol/ag-ui (+1 269 cette semaine), meta/astryx (+2 519 cette semaine, un design system open source prêt pour les agents), dream-num/univer (+1 825 cette semaine, un SDK de suite bureautique IA), a2ui-project/a2ui (un framework d&rsquo;UI générative), QwenLM/qwen-code (un agent de codage IA open source dans le terminal), openai/codex-security (deuxième semaine consécutive au classement), milind-soni/OpenMausBot (+2,3 k cette semaine), ardia-browser/ardia (un navigateur Chromium gratuit, la barre latérale d&rsquo;Arc + le raffinement de Dia). Par nombre d&rsquo;étoiles gagnées : pingdotgg/t3code (+14 k cette semaine), stablyai/orca (+11 k cette semaine), morluto/rea (+9,5 k cette semaine) ne figurent pas dans le top 5 officiel.</p>
+<hr />
+<h2>4. Top 5 JavaScript</h2>
+<ol>
+<li><strong>Anil-matcha/Open-Generative-AI</strong> — Une alternative open source non censurée aux plateformes vidéo IA : plus de 800 modèles gratuits pour générer images et vidéos, auto-hébergée, licence MIT (troisième semaine consécutive en tête du classement JS). Environ 1 027 étoiles gagnées cette semaine, environ 36 466 au total
+   https://github.com/Anil-matcha/Open-Generative-AI</li>
+<li><strong>DeanChensj/jiangshan-map</strong> — Jiangshan Shixu · une frise chronologique interactive de l&rsquo;histoire de la Chine (403 av. J.-C. – présent), 18 dynasties, 198 instantanés de territoires, une généalogie des toponymes anciens et modernes et des itinéraires poétiques (deuxième semaine consécutive au classement). Environ 1 218 étoiles gagnées au cours des 7 derniers jours, 9 455 au total
+   https://github.com/DeanChensj/jiangshan-map</li>
+<li><strong>coreyhaines31/marketingskills</strong> — Des skills marketing pour Claude Code et les agents IA : CRO, copywriting, SEO, analyse de données et growth engineering (troisième semaine consécutive au classement). Étoiles gagnées cette semaine non trouvées, 63 024 au total
+   https://github.com/coreyhaines31/marketingskills</li>
+<li><strong>jquery/jquery</strong> — La bibliothèque JavaScript jQuery, un projet établi de retour au classement. Étoiles gagnées cette semaine non trouvées, 60 156 au total
+   https://github.com/jquery/jquery</li>
+<li><strong>affaan-m/ECC</strong> — Un système d&rsquo;optimisation des performances des agent harnesses : skills, instincts, mémoire, sécurité et recherche en priorité, couvrant Claude Code, Codex, OpenCode, Cursor, entre autres. Environ 3 900 étoiles gagnées cette semaine, 311 850 au total
+   https://github.com/affaan-m/ECC</li>
+</ol>
+<p>À noter également : sveltejs/svelte, louislam/uptime-kuma (un outil de monitoring auto-hébergé), addyosmani/agent-skills, vercel-labs/agent-skills (la collection officielle de skills d&rsquo;agent de Vercel), saadeghi/daisyui (une bibliothèque de composants Tailwind CSS), GoogleChrome/lighthouse.</p>
+<hr />
+<h2>5. Top 5 Rust / Outils système</h2>
+<p><em>Top 5 identique à celui de la semaine dernière, seuls les nombres d&rsquo;étoiles ont augmenté</em></p>
+<ol>
+<li><strong>vercel-labs/agent-browser</strong> — Un CLI d&rsquo;automatisation de navigateur pour les agents IA (troisième semaine consécutive en tête du classement Rust). Environ 1 334 étoiles gagnées cette semaine, 54 327 au total
+   https://github.com/vercel-labs/agent-browser</li>
+<li><strong>block/buzz</strong> — Une plateforme de communication en essaim. Environ 197 étoiles gagnées cette semaine, 37 806 au total
+   https://github.com/block/buzz</li>
+<li><strong>ModernRelay/omnigraph</strong> — Une base de données graphe native du stockage objet, avec prise en charge des branches et des ontologies typées. Environ 216 étoiles gagnées cette semaine, 3 322 au total
+   https://github.com/ModernRelay/omnigraph</li>
+<li><strong>martin-olivier/airgorah</strong> — Un logiciel d&rsquo;audit de sécurité WiFi. Environ 417 étoiles gagnées cette semaine, 7 110 au total
+   https://github.com/martin-olivier/airgorah</li>
+<li><strong>crmne/zapfast</strong> — Un client WhatsApp natif rapide, écrit en Rust + egui. Environ 358 étoiles gagnées cette semaine, 5 202 au total
+   https://github.com/crmne/zapfast</li>
+</ol>
+<p>À noter également : rustfs/rustfs (un stockage objet haute performance compatible S3, +265 cette semaine), ViceVerse-cz/Serein (un client Discord 100 % Rust natif, +350 cette semaine).</p>
+<hr />
+<h2>6. Top 5 Go / Cloud native et services IA</h2>
+<p><em>Top 5 identique à celui de la semaine dernière</em></p>
+<ol>
+<li><strong>alibaba/open-code-review</strong> — Un outil de revue de code validé à l&rsquo;échelle d&rsquo;Alibaba. Environ 2 284 étoiles gagnées cette semaine
+   https://github.com/alibaba/open-code-review</li>
+<li><strong>getarcaneapp/arcane</strong> — Un outil moderne de gestion Docker pour tout le monde. Étoiles gagnées cette semaine non trouvées, 10 643 au total
+   https://github.com/getarcaneapp/arcane</li>
+<li><strong>agent-substrate/substrate</strong> — Le système central d&rsquo;Agent Substrate. Étoiles gagnées cette semaine non trouvées, 8 529 au total
+   https://github.com/agent-substrate/substrate</li>
+<li><strong>runkids/skillshare</strong> — Une seule commande pour synchroniser les skills, agents, MCP et plugins vers tous les outils CLI d&rsquo;IA, pratique pour le partage en équipe. Étoiles gagnées cette semaine non trouvées, 3 393 au total
+   https://github.com/runkids/skillshare</li>
+<li><strong>Tencent/LoopForge</strong> — Un workflow de livraison d&rsquo;agents de codage auto-hébergé : orchestrer CodeBuddy, Codex et Claude Code avec des scripts et des étapes d&rsquo;approbation humaine. Environ 2 175 étoiles gagnées cette semaine, 6 086 au total
+   https://github.com/Tencent/LoopForge</li>
+</ol>
+<p>À noter également : opensandbox-group/OpenSandbox (un runtime sandbox sécurisé pour les agents IA), JuliusBrussee/caveman (des skills + un agent local, pour faire économiser des tokens aux agents de codage), kagent-dev/kagent (l&rsquo;IA agentique cloud native), gogs/gogs, cli/cli, docker/compose, aquasecurity/trivy.</p>
+<hr />
+<h2>7. Top 5 Java / Android et rétro-ingénierie</h2>
+<p><em>Selon l&rsquo;ordre d&rsquo;affichage du classement hebdomadaire Java de GitHub Trending ; le classement Java est globalement en retrait cette semaine, et le top 5 est majoritairement composé de projets établis ayant gagné moins de 250 étoiles dans la semaine</em></p>
+<ol>
+<li><strong>openjdk/jdk</strong> — Le développement de la ligne principale du JDK. Environ 46 étoiles gagnées cette semaine, 23 587 au total
+   https://github.com/openjdk/jdk</li>
+<li><strong>MorpheApp/morphe-patches</strong> — Morphe Patches, nouveau 2ᵉ du classement Java cette semaine. Environ 221 étoiles gagnées cette semaine, 5 218 au total
+   https://github.com/MorpheApp/morphe-patches</li>
+<li><strong>jeecgboot/JeecgBoot</strong> — Une plateforme low-code IA gratuite et open source, la base open source pour construire des systèmes métier complexes à l&rsquo;ère de l&rsquo;IA ; les AI Skills génèrent un système complet en une phrase. Environ 125 étoiles gagnées cette semaine, 48 650 au total
+   https://github.com/jeecgboot/JeecgBoot</li>
+<li><strong>SeleniumHQ/selenium</strong> — Un framework d&rsquo;automatisation de navigateur et son écosystème. Environ 24 étoiles gagnées cette semaine, 34 617 au total
+   https://github.com/SeleniumHQ/selenium</li>
+<li><strong>jean-voila/FeurStagram</strong> — Un Instagram sans Reels, sans flux ni publicité : une application Instagram Android open source et mise à jour, qui conserve les messages privés et les Stories. Environ 43 étoiles gagnées cette semaine, 1 447 au total
+   https://github.com/jean-voila/FeurStagram</li>
+</ol>
+<p>À noter également : termux/termux-app (+568 cette semaine, le plus grand nombre d&rsquo;étoiles gagnées du classement Java cette semaine), elastic/elasticsearch (+324 cette semaine), TeamNewPipe/NewPipe (+162 cette semaine), keycloak/keycloak (+113 cette semaine), TGX-Android/Telegram-X (+43 cette semaine, sorti du top 5 cette semaine).</p>
+<hr />
+<h2>4 projets à essayer pour Xtop</h2>
+<p>En lien avec les directions que vous avez déjà mises en favori (outils IA/Agent, modèles locaux, MCP) et les projets sur lesquels vous travaillez :</p>
+<ol>
+<li><strong>n8n-io/nod</strong> — L&rsquo;agent personnel officiel de n8n : suivre les factures, préparer les réunions, annuler les essais, tout se fait sur de vrais sites web, avec confirmation avant d&rsquo;agir ; c&rsquo;est la même logique que l&rsquo;idée « alertes + exécution semi-automatique » de votre plateforme de trading, et vous pouvez vous inspirer de son mécanisme de confirmation « demander d&rsquo;abord, agir ensuite » pour concevoir vos actions d&rsquo;alerte</li>
+<li><strong>elementalsouls/Claude-BugHunter</strong> — Le plus grand nombre d&rsquo;étoiles gagnées du classement Python cette semaine (environ +12 k) : 82 skills de chasse aux bugs + 681 modèles de vulnérabilités divulguées ; faites-le tourner sur le backend de votre plateforme de trading pour voir quels problèmes il détecte, en le comparant avec alibaba/open-code-review recommandé la semaine dernière</li>
+<li><strong>obsidianmd/obsidian-skills</strong> — La bibliothèque de skills officielle d&rsquo;Obsidian, tout juste entrée dans le top 15 du classement général ; si vous utilisez Obsidian pour vos notes d&rsquo;apprentissage de l&rsquo;IA et vos bilans de trading, vous pouvez reprendre directement la structure de ses skills pour organiser le workflow de votre propre base de connaissances</li>
+<li><strong>a2ui-project/a2ui</strong> — Un framework open source d&rsquo;UI générative : l&rsquo;agent « fait pousser » des composants directement dans l&rsquo;interface de l&rsquo;application, avec prise en charge de React, Angular, Lit, Flutter, SwiftUI et Jetpack Compose ; si vous voulez que l&rsquo;agent de votre plateforme de trading dessine directement des graphiques sur la page ou affiche des cartes d&rsquo;alerte, c&rsquo;est une couche de protocole prête à l&rsquo;emploi</li>
+</ol>
+<hr />
+<h2>Sources des données</h2>
+<ul>
+<li>Classement hebdomadaire officiel GitHub Trending : https://github.com/trending?since=weekly et ses classements par langage (python / typescript / javascript / rust / go / java), vérifié le 2026-11-28 07:58 CST ; le nombre d&rsquo;étoiles gagnées cette semaine est tiré de la page du classement officiel elle-même ; pour les classements Rust et Java, les nombres d&rsquo;étoiles et d&rsquo;étoiles gagnées sont intégralement tirés de la page officielle</li>
+<li>Instantané d&rsquo;un agrégateur tiers : gaojihao.github.io/github-hot/trending-weekly.html (mis à jour le 2026-11-28 à 05:33, heure de Pékin), utilisé pour recouper l&rsquo;ordre et les étoiles gagnées des 15 premiers du classement général ; l&rsquo;ordre de ses 15 premiers est exactement le même que celui du classement officiel</li>
+<li>Le total des étoiles provient d&rsquo;une requête en temps réel à l&rsquo;API GitHub (autour du 2026-11-28 00:02 UTC) ; lors de cette collecte, la page officielle n&rsquo;a pas entièrement rendu les métadonnées d&rsquo;étoiles pour les classements général, Python, TypeScript, JavaScript et Go, et certains nombres d&rsquo;étoiles gagnées de ces cinq classements proviennent des récapitulatifs hebdomadaires de trendoday.com et gitofanton.com ; le total de l&rsquo;instantané diffère légèrement du nombre en temps réel de l&rsquo;API (par exemple plannotator : 15 406 dans l&rsquo;instantané, 15 424 en temps réel via l&rsquo;API), la page officielle / l&rsquo;API faisant foi</li>
+<li>Par rapport au numéro précédent (2026-11-21) : le top 3 du classement général est inchangé, n8n-io/nod fait son entrée à la 4ᵉ place du classement général ; les top 5 des classements Python, Go, JavaScript et Rust sont exactement les mêmes que dans le numéro précédent ; dans le classement TS, les quatre premiers sont identiques et la 5ᵉ place passe d&rsquo;ag-ui à chrome-devtools-mcp ; dans le classement Java, MorpheApp/morphe-patches fait son entrée à la 2ᵉ place et TGX-Android/Telegram-X sort du top 5 ; le thème passe de « contrôle par l&rsquo;humain dans la boucle + verticalisation des skills + revue de code en conditions réelles » à « les têtes d&rsquo;affiche gardent leur place + l&rsquo;agent personnel entre en scène », tandis que les classements Java et Rust restent globalement en retrait</li>
+</ul>
+<p><em>Note : les chiffres de performance annoncés par les projets (comme la réduction de tokens ou la vitesse d&rsquo;inférence) sont leurs propres benchmarks et n&rsquo;ont pas été reproduits par des tiers ; avant d&rsquo;adopter un projet, il est recommandé de le retester avec votre propre charge de travail.</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

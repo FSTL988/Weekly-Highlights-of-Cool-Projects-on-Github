@@ -68,15 +68,16 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <blockquote>
 <p>注記：ここはプロジェクト一覧版です — プロジェクトはリンク形式で収録し、上流リポジトリのコード本体はコピーしていません。プロジェクト名をクリックすると元のリポジトリに移動します。</p>
 </blockquote>
-<h2>最新号：2026-11-21（2026-11-15 〜 2026-11-21）</h2>
+<h2>最新号：2026-12-05（2026-11-29 〜 2026-12-05）</h2>
 <ul>
-<li>完全版週報：<a href="2026-11-21.html">reports/2026-11/github-weekly-2026-11-21.md</a></li>
+<li>完全版週報：<a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></li>
 </ul>
-<p>今週の主軸：Agent は「仕事ができる」から「安心して任せられる」へ。同時に「スキル」は垂直分野へ拡散を続けています。
-1. 人間参加型（ヒューマン・イン・ザ・ループ）が首位に — backnotprop/plannotator が全サイト 1 位。アンドリュー・ン氏のチームによる andrewyng/openworker は承認・監査・サンドボックスをデフォルトのアーキテクチャに組み込み、Tencent/LoopForge もデリバリーフローに人間の承認ステップを追加。
-2. 「スキル」の垂直化が続く — last30days-skill（調査）、claude-trading-skills（取引）、ffmpeg-skill（動画編集）、marketingskills（マーケティング）が同週にランクイン。
-3. コードレビュー Agent が大手の実戦レベルへ — アリババの alibaba/open-code-review（全サイト 4 位）、GoogleChrome/modern-web-guidance-src（全サイト 3 位）が同週にランクイン。
-4. 中国チームのプロジェクトが集中して台頭 — アリババ、テンセント、dream-num/univer、jeecgboot/JeecgBoot、jiangshan-map が同週にランクイン。Java ランキング全体はやや低調。</p>
+<p>今週の主軸：全サイトの顔ぶれが大きく入れ替わり、先週の上位陣はほぼすべて退場し、新しい顔ぶれが 6 ランキングのうち 5 つを制しました。
+1. 全サイト上位 5 件がすべて入れ替わり — Anthropic の anthropics/formal-math が新たに首位に立ち、p-e-w/heretic がそれに続きます。今週の実際の増加数が最多なのは stablyai/orca（+14,192）ですが、全サイトでは 11 位にすぎません。
+2. Claude-BugHunter が Python ランキング 12 位から全サイト 3 位へ — 今週 +10,237 スター、総スター数 35,286。
+3. Rust、Go、Java の 3 ランキングで上位 5 件がすべて入れ替わり — magnitudedev/magnitude、google/agentmesh、apache/kafka がそれぞれ新たに首位に立ちました。
+4. スキルのブームが「厳選」の段階に入った — heretic（学習なしでモデルを改変）と ponytail（Agent に最も怠惰なベテランエンジニアのように考えさせる）は、Agent の愚かなミスと無駄なコードを減らそうとしています。
+5. Antigravity エコシステムが頭角を現した — Antigravity-Manager が Rust ランキング 2 位に躍り出ました。antigravity-context-viewer が JS ランキング 3 位に新規ランクインしました。</p>
 <h3>全サイト総合 Top 5</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -89,28 +90,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a></td>
-<td>Agent のループの中で人が主導権を握り続けられるワークスペース</td>
+<td><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a></td>
+<td>Anthropic の形式化数学プロジェクト</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
-<td>Stitch MCP サーバー向けに設計された Agent Skills ライブラリ</td>
+<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
+<td>学習なしで言語モデルを改変：検閲を外し、「AI 腔」をなくし、媚びを減らす</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a></td>
-<td>コーディング Agent を最新の Web ベストプラクティスに追いつかせる</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
+<td>Claude Code 向けバグハントスキルパック：85 のスキル、681 の既知脆弱性パターン</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></td>
-<td>アリババ規模で検証されたコードレビューツール</td>
+<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
+<td>オープンソースの OpusClip 代替品：ローカル優先の AI 編集 + MCP サーバー</td>
 </tr>
 <tr>
 <td>5</td>
 <td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
-<td>複数プラットフォーム横断で任意のトピックを調査する Agent スキル</td>
+<td>Reddit、X、YouTube、HN などのプラットフォームを横断して任意のトピックを調査する Agent スキル</td>
 </tr>
 </tbody>
 </table></div>
@@ -126,28 +127,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
+<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
+<td>学習なしで言語モデルを改変：検閲を外し、「AI 腔」をなくし、媚びを減らす</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
+<td>Claude Code 向けバグハントスキルパック、85 のスキル + 681 の既知脆弱性パターン</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
+<td>オープンソースの OpusClip 代替品：ローカル優先の AI 編集 + MCP サーバー</td>
+</tr>
+<tr>
+<td>4</td>
 <td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
 <td>Reddit、X、YouTube、HN などのプラットフォームを横断して任意のトピックを調査する Agent スキル</td>
 </tr>
 <tr>
-<td>2</td>
-<td><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a></td>
-<td>個人投資家向けの Claude Code トレーディングスキル</td>
-</tr>
-<tr>
-<td>3</td>
-<td><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a></td>
-<td>コーディング Agent 向けのローカル動画エディタ</td>
-</tr>
-<tr>
-<td>4</td>
-<td><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a></td>
-<td>LLM 駆動のマルチマーケット株式インテリジェント分析システム</td>
-</tr>
-<tr>
 <td>5</td>
-<td><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a></td>
-<td>アンドリュー・ン氏のチームによるデスクトップ Agent：AI コラボレーター + Harness SDK</td>
+<td><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></td>
+<td>「あらゆるソフトウェアを Agent-Native にする」CLI ツール集</td>
 </tr>
 </tbody>
 </table></div>
@@ -163,28 +164,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a></td>
-<td>Agent のループの中で人が主導権を握り続けられるワークスペース</td>
-</tr>
-<tr>
-<td>2</td>
 <td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
 <td>Stitch MCP サーバー向けに設計された Agent Skills ライブラリ</td>
 </tr>
 <tr>
+<td>2</td>
+<td><a href="https://github.com/stablyai/orca">stablyai/orca</a></td>
+<td>プログラミング Agent のチームを一元管理するプラットフォーム。自分のサブスクリプションで動かします</td>
+</tr>
+<tr>
 <td>3</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a></td>
-<td>コーディング Agent を最新の Web ベストプラクティスに追いつかせる</td>
+<td><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a></td>
+<td>次世代ナレッジベース：Notion + Miro の二合一</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td>
-<td>コーディング Agent 向けの Chrome DevTools</td>
+<td><a href="https://github.com/yc-software/qm">yc-software/qm</a></td>
+<td>チーム向けのマルチプレイヤー Agent ハーネス</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a></td>
-<td>Agent-User Interaction Protocol：Agent をフロントエンドアプリに組み込む</td>
+<td><a href="https://github.com/cursor/plugins">cursor/plugins</a></td>
+<td>Cursor のプラグイン仕様と公式プラグイン</td>
 </tr>
 </tbody>
 </table></div>
@@ -200,28 +201,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/Anil-matcha/Open-Generative-AI">Anil-matcha/Open-Generative-AI</a></td>
-<td>検閲なしのオープンソース AI 動画プラットフォーム代替品、800+ モデル</td>
+<td><a href="https://github.com/WhiskeySockets/Baileys">WhiskeySockets/Baileys</a></td>
+<td>Socket ベースの WhatsApp Web TS/JavaScript API</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/DeanChensj/jiangshan-map">DeanChensj/jiangshan-map</a></td>
-<td>江山时序・中国歴史インタラクティブ地図タイムライン</td>
+<td><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td>
+<td>canvas を使ったシンプルな HTML5 チャートライブラリ</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a></td>
-<td>Claude Code と AI Agent 向けのマーケティングスキル</td>
+<td><a href="https://github.com/elviscjn-cjn/antigravity-context-viewer">elviscjn-cjn/antigravity-context-viewer</a></td>
+<td>Antigravity コンテキストビューア：コンテキスト監視、モデル枠、自動アカウント切り替え</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/jquery/jquery">jquery/jquery</a></td>
-<td>jQuery JavaScript ライブラリ</td>
+<td><a href="https://github.com/mrdoob/three.js">mrdoob/three.js</a></td>
+<td>JavaScript 3D ライブラリ</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></td>
-<td>Agent ハーネスのパフォーマンス最適化システム</td>
+<td><a href="https://github.com/greensock/GSAP">greensock/GSAP</a></td>
+<td>高性能 JavaScript アニメーションプラットフォーム</td>
 </tr>
 </tbody>
 </table></div>
@@ -237,28 +238,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a></td>
-<td>AI Agent 向けのブラウザ自動化 CLI</td>
+<td><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></td>
+<td>オープンソースの推論エンジン：モデルを GPU、メモリ、SSD に展開して動かします</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/block/buzz">block/buzz</a></td>
-<td>スウォーム思考コミュニケーションプラットフォーム</td>
+<td><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a></td>
+<td>Antigravity アカウント管理・切り替えツール</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/ModernRelay/omnigraph">ModernRelay/omnigraph</a></td>
-<td>オブジェクトストレージ・ネイティブのグラフデータベース</td>
+<td><a href="https://github.com/starship/starship">starship/starship</a></td>
+<td>極めてシンプルで高速、無制限にカスタマイズできる Shell プロンプト</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/martin-olivier/airgorah">martin-olivier/airgorah</a></td>
-<td>WiFi セキュリティ監査ソフトウェア</td>
+<td><a href="https://github.com/sharkdp/bat">sharkdp/bat</a></td>
+<td>翼の生えた cat(1) クローン</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/crmne/zapfast">crmne/zapfast</a></td>
-<td>Rust + egui 製の高速ネイティブ WhatsApp クライアント</td>
+<td><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></td>
+<td>オープンソースのリモートデスクトップアプリ。セルフホストの TeamViewer 代替品</td>
 </tr>
 </tbody>
 </table></div>
@@ -274,28 +275,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></td>
-<td>アリババ規模で検証されたコードレビューツール</td>
+<td><a href="https://github.com/google/agentmesh">google/agentmesh</a></td>
+<td>Google の Agent Mesh</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/getarcaneapp/arcane">getarcaneapp/arcane</a></td>
-<td>誰もが使えるモダンな Docker 管理ツール</td>
+<td><a href="https://github.com/zzet/gortex">zzet/gortex</a></td>
+<td>高性能コードインテリジェンスエンジン：257 言語対応、グラフ構造、100% ローカル</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/agent-substrate/substrate">agent-substrate/substrate</a></td>
-<td>Agent Substrate コアシステム</td>
+<td><a href="https://github.com/tailscale/tailcat">tailscale/tailcat</a></td>
+<td>netcat のように使えますが、Tailscale のデータプレーン上で動きます</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/runkids/skillshare">runkids/skillshare</a></td>
-<td>1 つのコマンドでスキルをすべての AI CLI ツールに同期</td>
+<td><a href="https://github.com/grafana/grafana">grafana/grafana</a></td>
+<td>オープンで組み合わせ可能な可観測性・データ可視化プラットフォーム</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge</a></td>
-<td>セルフホストのコーディング Agent デリバリーワークフロー</td>
+<td><a href="https://github.com/netdata/netdata">netdata/netdata</a></td>
+<td>フルスタック可観測性：メトリクス、ログ、トレース、トラフィック、トポロジ</td>
 </tr>
 </tbody>
 </table></div>
@@ -311,28 +312,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/openjdk/jdk">openjdk/jdk</a></td>
-<td>JDK メインライン開発</td>
+<td><a href="https://github.com/apache/kafka">apache/kafka</a></td>
+<td>Apache Kafka 分散イベントストリーミングプラットフォーム</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/jeecgboot/JeecgBoot">jeecgboot/JeecgBoot</a></td>
-<td>無料オープンソースの AI ローコードプラットフォーム</td>
+<td><a href="https://github.com/TelegramMessenger/Telegram-Android">TelegramMessenger/Telegram-Android</a></td>
+<td>Telegram Android 版のソースコード</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/SeleniumHQ/selenium">SeleniumHQ/selenium</a></td>
-<td>ブラウザ自動化フレームワークとエコシステム</td>
+<td><a href="https://github.com/Akshayykadam/PixelBoard">Akshayykadam/PixelBoard</a></td>
+<td>任意の Android スマホで Pixel の Gemini 音声ディクテーションと AI ライティングツールをアンロック</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/jean-voila/FeurStagram">jean-voila/FeurStagram</a></td>
-<td>Reels も広告もないオープンソース Instagram アプリ</td>
+<td><a href="https://github.com/exteraSquad/exteraGram">exteraSquad/exteraGram</a></td>
+<td>Android ソースコードをベースにした、新機能付き Telegram クライアント</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/TGX-Android/Telegram-X">TGX-Android/Telegram-X</a></td>
-<td>Telegram X 公式代替クライアント（Android）</td>
+<td><a href="https://github.com/alibaba/spring-ai-alibaba">alibaba/spring-ai-alibaba</a></td>
+<td>Java 開発者向けの Agentic AI フレームワーク</td>
 </tr>
 </tbody>
 </table></div>
@@ -345,6 +346,14 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-05</td>
+<td><a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></td>
+</tr>
+<tr>
+<td>2026-11-28</td>
+<td><a href="2026-11-28.html">reports/2026-11/github-weekly-2026-11-28.md</a></td>
+</tr>
 <tr>
 <td>2026-11-21</td>
 <td><a href="2026-11-21.html">reports/2026-11/github-weekly-2026-11-21.md</a></td>
@@ -375,7 +384,7 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </ul>
 <h2>過去の号</h2>
 <ul class="issue-list">
-<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li>
+<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li><li><a href="2026-11-28.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-28</span></li><li><a href="2026-12-05.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-05</span></li>
 </ul>
 
 </main>

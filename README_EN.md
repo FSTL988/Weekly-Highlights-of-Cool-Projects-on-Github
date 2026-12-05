@@ -8,90 +8,93 @@ A curated selection of trending GitHub projects, published weekly. Sources are G
 
 > Note: this is the list version — projects are included as links, and upstream repositories' code is not copied here. Click a project name to jump to the original repository.
 
-## Latest issue: 2026-11-21 (2026-11-15 to 2026-11-21)
+## Latest issue: 2026-12-05 (2026-11-29 to 2026-12-05)
 
-- Full weekly report: [reports/2026-11/github-weekly-2026-11-21.md](reports/2026-11/github-weekly-2026-11-21.md)
+- Full weekly report: [reports/2026-12/github-weekly-2026-12-05.md](reports/2026-12/github-weekly-2026-12-05.md)
 
-This week's main thread: agents are moving from "able to do the work" to "safe to trust with the work", while "skills" keep spreading into vertical use cases.
-1. Human-in-the-loop takes the top spot — backnotprop/plannotator ranks #1 overall; Andrew Ng's team's andrewyng/openworker makes approvals, auditing, and sandboxing the default architecture; Tencent/LoopForge also adds human approval gates to its delivery flow.
-2. "Skills" keep going vertical — last30days-skill (research), claude-trading-skills (trading), ffmpeg-skill (video editing), and marketingskills (marketing) all trended in the same week.
-3. Code-review agents enter big-tech production territory — Alibaba's alibaba/open-code-review (#4 overall) and GoogleChrome/modern-web-guidance-src (#3 overall) trended in the same week.
-4. Chinese teams' projects cluster at the top — Alibaba, Tencent, dream-num/univer, jeecgboot/JeecgBoot, and jiangshan-map all trended in the same week; the Java chart was quiet overall.
+This week's main thread: a complete turnover of the overall chart — last week's leaders almost all gave way, and new faces took over five of the six charts.
+1. The overall top five have all changed — Anthropic's anthropics/formal-math is the new chart-topper, with p-e-w/heretic close behind; this week's actual biggest gainer is stablyai/orca (+14,192), yet it only ranks #11 overall.
+2. Claude-BugHunter jumps from #12 on the Python chart to #3 overall — +10,237 stars this week, 35,286 total.
+3. The Rust, Go, and Java top fives all turned over completely — magnitudedev/magnitude, google/agentmesh, and apache/kafka are the new chart-toppers.
+4. The skills craze enters a "picky" phase — heretic (modify models without training) and ponytail (make agents think like the laziest senior engineer) are both about making agents make fewer dumb mistakes and write less throwaway code.
+5. The Antigravity ecosystem surfaces — Antigravity-Manager jumps to #2 on the Rust chart, and antigravity-context-viewer lands at #3 on the JS chart out of nowhere.
 
 ### Overall Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | A workspace that keeps humans in control of the agent loop |
-| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | An Agent Skills library for the Stitch MCP server |
-| 3 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keeps coding agents up to date with the latest web best practices |
-| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | A code review tool proven at Alibaba's scale |
-| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | An agent skill for researching any topic across platforms |
+| 1 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | Anthropic's formal mathematics project |
+| 2 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Modify language models without training: remove censorship, remove the "AI voice", reduce sycophancy |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code bug-hunting skills pack: 85 skills, 681 disclosed vulnerability patterns |
+| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | An open-source OpusClip alternative: local-first AI editing + an MCP server |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | An agent skill for researching any topic across Reddit, X, YouTube, HN, and other platforms |
 
 ### Python / AI & Data Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | An agent skill for researching any topic across Reddit, X, YouTube, HN, and more |
-| 2 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Claude Code trading skills for retail investors |
-| 3 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | A local video editor for coding agents |
-| 4 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | An LLM-powered intelligent stock analysis system covering multiple markets |
-| 5 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Andrew Ng's team's desktop agent: an AI collaborator + Harness SDK |
+| 1 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Modify language models without training: remove censorship, remove the "AI voice", reduce sycophancy |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code bug-hunting skills pack, 85 skills + 681 disclosed vulnerability patterns |
+| 3 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | An open-source OpusClip alternative: local-first AI editing + an MCP server |
+| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | An agent skill for researching any topic across Reddit, X, YouTube, HN, and other platforms |
+| 5 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | A CLI toolset for "making all software Agent-Native" |
 
 ### TypeScript / Frontend & Agent Tools Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | A workspace that keeps humans in control of the agent loop |
-| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | An Agent Skills library for the Stitch MCP server |
-| 3 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keeps coding agents up to date with the latest web best practices |
-| 4 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents |
-| 5 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Agent-User Interaction Protocol: bringing agents into frontend apps |
+| 1 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | An Agent Skills library for the Stitch MCP server |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | A platform for managing a team of coding agents, running on your own subscriptions |
+| 3 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | A next-generation knowledge base: Notion + Miro in one |
+| 4 | [yc-software/qm](https://github.com/yc-software/qm) | A multi-user agent harness for teams |
+| 5 | [cursor/plugins](https://github.com/cursor/plugins) | The Cursor plugin spec and official plugins |
 
 ### JavaScript Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | An uncensored open-source AI video platform alternative, with 800+ models |
-| 2 | [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | Jiangshan Timeline: an interactive map timeline of Chinese history |
-| 3 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills for Claude Code and AI agents |
-| 4 | [jquery/jquery](https://github.com/jquery/jquery) | The jQuery JavaScript library |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | An agent harness performance optimization system |
+| 1 | [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) | A Socket-based WhatsApp Web TS/JavaScript API |
+| 2 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | A simple HTML5 chart library using canvas |
+| 3 | [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | An Antigravity context viewer: context monitoring, model quota, auto account switching |
+| 4 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | A JavaScript 3D library |
+| 5 | [greensock/GSAP](https://github.com/greensock/GSAP) | A high-performance JavaScript animation platform |
 
 ### Rust / System Tools Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | A browser automation CLI for AI agents |
-| 2 | [block/buzz](https://github.com/block/buzz) | A swarm-thinking communication platform |
-| 3 | [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph) | An object-storage-native graph database |
-| 4 | [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) | WiFi security auditing software |
-| 5 | [crmne/zapfast](https://github.com/crmne/zapfast) | A fast native WhatsApp client in Rust + egui |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | An open-source inference engine: spreads models across GPU, memory, and SSD |
+| 2 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | An Antigravity account management and switching tool |
+| 3 | [starship/starship](https://github.com/starship/starship) | A minimal, blazing-fast, infinitely customizable Shell prompt |
+| 4 | [sharkdp/bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings |
+| 5 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop app, a self-hosted TeamViewer alternative |
 
 ### Go / Cloud-Native & AI Services Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | A code review tool proven at Alibaba's scale |
-| 2 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | A modern Docker management tool for everyone |
-| 3 | [agent-substrate/substrate](https://github.com/agent-substrate/substrate) | The Agent Substrate core system |
-| 4 | [runkids/skillshare](https://github.com/runkids/skillshare) | Sync skills to all AI CLI tools with a single command |
-| 5 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | A self-hosted coding-agent delivery workflow |
+| 1 | [google/agentmesh](https://github.com/google/agentmesh) | Google's Agent Mesh |
+| 2 | [zzet/gortex](https://github.com/zzet/gortex) | A high-performance code intelligence engine: 257 languages, graph-structured, 100% local |
+| 3 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | Like netcat, but running on the Tailscale data plane |
+| 4 | [grafana/grafana](https://github.com/grafana/grafana) | An open, composable observability and data visualization platform |
+| 5 | [netdata/netdata](https://github.com/netdata/netdata) | Full-stack observability: metrics, logs, traces, traffic, topology |
 
 ### Java / Android & Reverse Engineering Top 5
 
 | # | Project | Description |
 |---|---------|-------------|
-| 1 | [openjdk/jdk](https://github.com/openjdk/jdk) | JDK mainline development |
-| 2 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | A free and open-source AI low-code platform |
-| 3 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | A browser automation framework and ecosystem |
-| 4 | [jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram) | An open-source Instagram app without Reels or ads |
-| 5 | [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) | The official Telegram X alternative client (Android) |
+| 1 | [apache/kafka](https://github.com/apache/kafka) | The Apache Kafka distributed event streaming platform |
+| 2 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | The Telegram Android app source code |
+| 3 | [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) | Unlocks Pixel's Gemini voice dictation and AI writing tools on any Android phone |
+| 4 | [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) | A Telegram client based on the Android source, with new features |
+| 5 | [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) | An Agentic AI framework for Java developers |
 
 ## Past Issues
 
 | Date | Full Weekly Report |
 |------|--------------------|
+| 2026-12-05 | [reports/2026-12/github-weekly-2026-12-05.md](reports/2026-12/github-weekly-2026-12-05.md) |
+| 2026-11-28 | [reports/2026-11/github-weekly-2026-11-28.md](reports/2026-11/github-weekly-2026-11-28.md) |
 | 2026-11-21 | [reports/2026-11/github-weekly-2026-11-21.md](reports/2026-11/github-weekly-2026-11-21.md) |
 | 2026-11-14 | [reports/2026-11/github-weekly-2026-11-14.md](reports/2026-11/github-weekly-2026-11-14.md) |
 | 2026-11-07 | [reports/2026-11/github-weekly-2026-11-07.md](reports/2026-11/github-weekly-2026-11-07.md) |

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 人気プロジェクト週報 — 直近1週間</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-12-05.html">中文</option><option value="en" data-url="../en/2026-12-05.html">English</option><option value="fr" data-url="../fr/2026-12-05.html">Français</option><option value="ja" data-url="2026-12-05.html" selected>日本語</option><option value="ko" data-url="../ko/2026-12-05.html">한국어</option><option value="es" data-url="../es/2026-12-05.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← ホーム</a></p>
+<h1>GitHub 人気プロジェクト週報 — 直近1週間</h1>
+<p><strong>対象期間：</strong> 2026-11-29 〜 2026-12-05（GitHub Trending <code>since=weekly</code>）
+<strong>確認日時：</strong> 2026-12-05 08:00 CST（Asia/Shanghai）
+<strong>集計の注記：</strong> 順位は GitHub 公式 Trending 週間ランキングの表示順に準拠。週間スター増加数は公式ランキングページ自体に表示される「N stars this week」（2026-12-05 00:00 UTC 前後に取得）から直接取得し、総スター数は GitHub API のリアルタイム照会（2026-12-05 00:05 UTC 前後）によります。公式ランキングの表示順は、スター増加数順と完全には一致しません。サードパーティ集計サイト（gittrend.io Week 49、2026-12-04 23:09 UTC）は集計対象期間が 11 月 30 日〜12 月 6 日でまだ 1 週間を終えていないため、増加数は公式ページの数値より概して低くなります。両者の数値が異なる場合は公式ページの数値を基準とします。</p>
+<hr />
+<h2>今週の概要</h2>
+<p>今週の主軸は <strong>全サイトの顔ぶれが大きく入れ替わったこと：先週の上位陣はほぼすべて退場し、新しい顔ぶれが 6 ランキングのうち 5 つを制した</strong> ことです。</p>
+<ol>
+<li><strong>全サイト上位 5 件がすべて入れ替わり</strong> — 先週の上位 3 件（plannotator、stitch-skills、modern-web-guidance-src）はすべて全サイト上位 5 件から脱落。新たに首位に立ったのは Anthropic の anthropics/formal-math（Lean による形式化数学）で、p-e-w/heretic がそれに続きます。今週の実際の増加数が最多なのは stablyai/orca（公式の数値で +14,192）ですが、全サイトでは 11 位にすぎません — 公式の順位が純粋な増加数順ではないことが、改めて示されました。</li>
+<li><strong>Claude-BugHunter が Python ランキング 12 位から全サイト 3 位へ</strong> — 先週は約 +12k スターで Python ランキングで実際の増加数が最多だったのに 12 位にとどまりました。今週は +10,237 スター、総スター数 35,286 で、セキュリティスキルパックの勢いは衰えていません。</li>
+<li><strong>Rust、Go、Java の 3 ランキングで上位 5 件がすべて入れ替わり</strong> — Rust ランキングは magnitudedev/magnitude が新たに首位に立ちました（モデルを GPU、メモリ、SSD に展開して動かすローカル推論エンジン）。Go ランキングは google/agentmesh（Google の Agent Mesh）が新たに首位、Java ランキングは apache/kafka が新たに首位で、老舗プロジェクトの再浮上です。Rust ランキング先週の上位 5 件（agent-browser、buzz、omnigraph、airgorah、zapfast）は一つも残りませんでした。</li>
+<li><strong>スキルのブームが「厳選」の段階に入った</strong> — p-e-w/heretic（学習なしでモデルを改変：検閲を外し、「AI 腔」をなくし、媚びを減らす）と DietrichGebert/ponytail（Agent に最も怠惰なベテランエンジニアのように考えさせる。今週は JS ランキングで実際の増加数が最多の +5,118）がやっていることは同じです。Agent に能力を足すのではなく、愚かなミスと無駄なコードを減らすことです。</li>
+<li><strong>Antigravity エコシステムが頭角を現した</strong> — Google の Agent-first IDE である Antigravity が周辺ツールの波を呼びました。lbjlaq/Antigravity-Manager が Rust ランキング 2 位に躍り出ました（アカウント管理と切り替え）。elviscjn-cjn/antigravity-context-viewer が JS ランキング 3 位に新規ランクインしました（コンテキストとモデル枠の監視）。</li>
+</ol>
+<hr />
+<h2>1. 全サイト総合 Top 5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>プロジェクト</th>
+<th>言語</th>
+<th>説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>anthropics/formal-math</td>
+<td>Lean</td>
+<td>Anthropic の形式化数学プロジェクト。今週の増加は 757 スター、総スター数 1,912</td>
+</tr>
+<tr>
+<td>2</td>
+<td>p-e-w/heretic</td>
+<td>Python</td>
+<td>学習なしで言語モデルを改変：検閲を外し、「AI 腔」をなくし、媚びを減らす。今週の増加は 2,043 スター、総スター数 45,487</td>
+</tr>
+<tr>
+<td>3</td>
+<td>elementalsouls/Claude-BugHunter</td>
+<td>Python</td>
+<td>Claude Code 向けバグハントスキルパック：85 のスキル、681 の既知脆弱性パターン。今週の増加は 10,237 スター、総スター数 35,286</td>
+</tr>
+<tr>
+<td>4</td>
+<td>zhouxiaoka/autoclip</td>
+<td>Python</td>
+<td>オープンソースの OpusClip 代替品：ローカル優先の AI 編集 + MCP サーバー。今週の増加は 4,778 スター、総スター数 22,075</td>
+</tr>
+<tr>
+<td>5</td>
+<td>mvanhorn/last30days-skill</td>
+<td>Python</td>
+<td>Reddit、X、YouTube、HN などのプラットフォームを横断して任意のトピックを調査する Agent スキル。今週の増加は 4,623 スター、総スター数 80,676</td>
+</tr>
+</tbody>
+</table></div>
+<p>その後に続くのは：stablyai/orca（今週 +14,192、今週の実際の増加数が最多のプロジェクト、総スター数 156,441）、obra/superpowers（今週 +6,302、総スター数 332,835）、cathrynlavery/diagram-design（今週 +4,878）、HKUDS/CLI-Anything（今週 +4,253）、VoltAgent/awesome-design-md（今週 +3,096）、google-labs-code/stitch-skills（今週 +2,852）、n8n-io/nod（今週 +2,652、総スター数 6,772）。</p>
+<p>プロジェクトリンク：
+- https://github.com/anthropics/formal-math
+- https://github.com/p-e-w/heretic
+- https://github.com/elementalsouls/Claude-BugHunter
+- https://github.com/zhouxiaoka/autoclip
+- https://github.com/mvanhorn/last30days-skill</p>
+<hr />
+<h2>2. Python / AI・データ Top 5</h2>
+<ol>
+<li><strong>p-e-w/heretic</strong> — 学習なしで言語モデルを改変：検閲を外し、「AI 腔」をなくし、媚びを減らす。今週の増加は 2,043 スター、総スター数 45,487
+   https://github.com/p-e-w/heretic</li>
+<li><strong>elementalsouls/Claude-BugHunter</strong> — Claude Code 向けバグハントスキルパック、85 のスキル + 681 の既知脆弱性パターン（先週は Python ランキング 12 位、今週は全サイト 3 位へ）。今週の増加は 10,237 スター、総スター数 35,286
+   https://github.com/elementalsouls/Claude-BugHunter</li>
+<li><strong>zhouxiaoka/autoclip</strong> — オープンソースの OpusClip 代替品：ローカル優先の AI 編集 + MCP サーバー。長尺動画をワンクリックでショート動画に切り出します（先週もランクイン）。今週の増加は 4,778 スター、総スター数 22,075
+   https://github.com/zhouxiaoka/autoclip</li>
+<li><strong>mvanhorn/last30days-skill</strong> — Reddit、X、YouTube、HN などのプラットフォームを横断して任意のトピックを調査する Agent スキル（先週は Python ランキング 1 位）。今週の増加は 4,623 スター、総スター数 80,676
+   https://github.com/mvanhorn/last30days-skill</li>
+<li><strong>HKUDS/CLI-Anything</strong> — 「あらゆるソフトウェアを Agent-Native にする」CLI ツール集（3 週連続ランクイン）。今週の増加は 4,253 スター、総スター数 70,975
+   https://github.com/HKUDS/CLI-Anything</li>
+</ol>
+<p>そのほか注目すべきもの：CloakHQ/CloakBrowser（あらゆるアンチボット検出をすり抜けるステルス Chromium、今週 +2,356）、majidmanzarpour/threejs-game-skills（Agent スキルで Three.js ブラウザゲームを作る、今週 +475）、jingyaogong/minimind（2 時間でゼロから 64M モデルを学習、連続ランクイン）、google-gemini/gemini-skills、anthropics/claude-plugins-official。</p>
+<hr />
+<h2>3. TypeScript / フロントエンド・Agent ツール Top 5</h2>
+<ol>
+<li><strong>google-labs-code/stitch-skills</strong> — Stitch MCP サーバー向けに設計された Agent Skills ライブラリ（先週は全サイト 2 位）。今週の増加は 2,852 スター、総スター数 16,470
+   https://github.com/google-labs-code/stitch-skills</li>
+<li><strong>stablyai/orca</strong> — プログラミング Agent のチームを一元管理するプラットフォーム。自分のサブスクリプションで動かします（今週の実際の増加数が最多、+14,192）。今週の増加は 14,192 スター、総スター数 156,441
+   https://github.com/stablyai/orca</li>
+<li><strong>toeverything/AFFiNE</strong> — 次世代ナレッジベース：Notion + Miro の二合一、プライバシー優先、オープンソースでカスタマイズ可能。今週の増加は 3,284 スター、総スター数 82,390
+   https://github.com/toeverything/AFFiNE</li>
+<li><strong>yc-software/qm</strong> — チーム向けのマルチプレイヤー Agent ハーネス。今週の増加は 436 スター、総スター数 16,260
+   https://github.com/yc-software/qm</li>
+<li><strong>cursor/plugins</strong> — Cursor のプラグイン仕様と公式プラグイン。今週の増加は 1,666 スター、総スター数 21,645
+   https://github.com/cursor/plugins</li>
+</ol>
+<p>そのほか注目すべきもの：n8n-io/nod（今週 +2,652、総スター数 6,772、先週は全サイト 4 位）、thesysdev/openui（生成 UI のオープン標準、今週 +1,168）、hieunc229/mailflare（オープンソースのメールと Workspace、今週 +841）、firecrawl/firecrawl、deepseek-ai/deepseek-harness。増加数順では：pingdotgg/t3code（今週約 +3.5k）は公式上位 5 件に入りませんでした。</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<ol>
+<li><strong>WhiskeySockets/Baileys</strong> — Socket ベースの WhatsApp Web TS/JavaScript API。今週の増加は 96 スター、総スター数 11,848
+   https://github.com/WhiskeySockets/Baileys</li>
+<li><strong>chartjs/Chart.js</strong> — canvas を使ったシンプルな HTML5 チャートライブラリ。今週の増加は 46 スター、総スター数 67,859
+   https://github.com/chartjs/Chart.js</li>
+<li><strong>elviscjn-cjn/antigravity-context-viewer</strong> — Antigravity コンテキストビューア：コンテキスト監視、モデル枠、自動アカウント切り替え、速度比較。今週の増加は 980 スター、総スター数 2,527
+   https://github.com/elviscjn-cjn/antigravity-context-viewer</li>
+<li><strong>mrdoob/three.js</strong> — JavaScript 3D ライブラリ。今週の増加は 793 スター、総スター数 120,298
+   https://github.com/mrdoob/three.js</li>
+<li><strong>greensock/GSAP</strong> — 高性能 JavaScript アニメーションプラットフォーム。今週の増加は 456 スター、総スター数 31,819
+   https://github.com/greensock/GSAP</li>
+</ol>
+<p>そのほか注目すべきもの：DietrichGebert/ponytail（公式順位は 6 位ですが、今週 +5,118 スターで、JS ランキングで実際の増加数が最多のプロジェクト、総スター数 204,874）、affaan-m/ECC（先週は JS ランキング 5 位、今週約 +2.3k）、sandeco/reversa（レガシーシステムを Agent が実行できる仕様に変える、今週 +158）。</p>
+<hr />
+<h2>5. Rust / システムツール Top 5</h2>
+<p><em>先週とまったく異なる上位 5 件：先週の上位 5 件（agent-browser、buzz、omnigraph、airgorah、zapfast）はすべて脱落</em></p>
+<ol>
+<li><strong>magnitudedev/magnitude</strong> — オープンソースの推論エンジン：モデルを GPU、メモリ、SSD に展開し、一般的な Mac や PC で動かします。Apple Silicon、NVIDIA、AMD、Intel、純粋な CPU に対応。今週の増加は 705 スター、総スター数 9,730
+   https://github.com/magnitudedev/magnitude</li>
+<li><strong>lbjlaq/Antigravity-Manager</strong> — Antigravity アカウント管理・切り替えツール。ワンクリックでアカウントをシームレスに切り替えます（Tauri v2 + React）。今週の増加は 661 スター、総スター数 34,934
+   https://github.com/lbjlaq/Antigravity-Manager</li>
+<li><strong>starship/starship</strong> — 極めてシンプルで高速、無制限にカスタマイズできる Shell プロンプト。今週の増加は 267 スター、総スター数 61,172
+   https://github.com/starship/starship</li>
+<li><strong>sharkdp/bat</strong> — 翼の生えた cat(1) クローン。今週の増加は 324 スター、総スター数 61,773
+   https://github.com/sharkdp/bat</li>
+<li><strong>rustdesk/rustdesk</strong> — オープンソースのリモートデスクトップアプリ。セルフホストの TeamViewer 代替品（今週は Rust ランキングで実際の増加数が最多）。今週の増加は 1,490 スター、総スター数 133,224
+   https://github.com/rustdesk/rustdesk</li>
+</ol>
+<p>そのほか注目すべきもの：pydantic/monty（AI コード向けの安全な Python サンドボックス、Rust 製、今週 +233）、trycua/cua（computer-use 2.0 のオープンソースドライバとサンドボックス）、jub0t/Concat（オープンソースの CapCut 代替品）。</p>
+<hr />
+<h2>6. Go / クラウドネイティブ・AI サービス Top 5</h2>
+<p><em>先週とまったく異なる上位 5 件：先週の上位 5 件（open-code-review、arcane、substrate、skillshare、LoopForge）はすべて脱落</em></p>
+<ol>
+<li><strong>google/agentmesh</strong> — Google の Agent Mesh。今週の増加は 362 スター、総スター数 1,876
+   https://github.com/google/agentmesh</li>
+<li><strong>zzet/gortex</strong> — 高性能コードインテリジェンスエンジン：257 言語対応、マルチリポジトリ、グラフ構造。CLI / MCP Server / API でアクセスでき、Agent のトークンを最大 50 倍節約すると謳い、100% ローカル。今週の増加は 698 スター、総スター数 2,804
+   https://github.com/zzet/gortex</li>
+<li><strong>tailscale/tailcat</strong> — netcat のように使えますが、Tailscale のデータプレーン上で動き、コントロールプレーンは不要（今週は Go ランキングで実際の増加数が最多）。今週の増加は 1,751 スター、総スター数 11,994
+   https://github.com/tailscale/tailcat</li>
+<li><strong>grafana/grafana</strong> — オープンで組み合わせ可能な可観測性・データ可視化プラットフォーム。今週の増加は 334 スター、総スター数 78,459
+   https://github.com/grafana/grafana</li>
+<li><strong>netdata/netdata</strong> — フルスタック可観測性：メトリクス、ログ、トレース、トラフィック、トポロジ、インフラ、APM、2000 以上の統合。今週の増加は 143 スター、総スター数 81,781
+   https://github.com/netdata/netdata</li>
+</ol>
+<p>そのほか注目すべきもの：avelino/awesome-go（今週 +1,357）、FiloSottile/age（シンプルでモダン、安全な暗号化ツール、今週 +206）、hashicorp/terraform、charmbracelet/bubbletea。</p>
+<hr />
+<h2>7. Java / Android・リバースエンジニアリング Top 5</h2>
+<p><em>GitHub Trending Java 週間ランキングの表示順。今週の Java ランキングも大きく入れ替わり、先週の上位 5 件（jdk、morphe-patches、JeecgBoot、selenium、FeurStagram）はすべて脱落</em></p>
+<ol>
+<li><strong>apache/kafka</strong> — Apache Kafka 分散イベントストリーミングプラットフォーム。今週の増加は 129 スター、総スター数 34,409
+   https://github.com/apache/kafka</li>
+<li><strong>TelegramMessenger/Telegram-Android</strong> — Telegram Android 版のソースコード。今週の増加は 102 スター、総スター数 30,530
+   https://github.com/TelegramMessenger/Telegram-Android</li>
+<li><strong>Akshayykadam/PixelBoard</strong> — 任意の Android スマホで Pixel の Gemini「Rambler」自然音声ディクテーションと AI ライティングツールをアンロック。root 不要。今週の増加は 205 スター、総スター数 1,978
+   https://github.com/Akshayykadam/PixelBoard</li>
+<li><strong>exteraSquad/exteraGram</strong> — Android ソースコードをベースにした、新機能付き Telegram クライアント。今週の増加は 110 スター、総スター数 1,951
+   https://github.com/exteraSquad/exteraGram</li>
+<li><strong>alibaba/spring-ai-alibaba</strong> — Java 開発者向けの Agentic AI フレームワーク。今週の増加は 42 スター、総スター数 11,219
+   https://github.com/alibaba/spring-ai-alibaba</li>
+</ol>
+<p>そのほか注目すべきもの：termux/termux-app（今週 +550、Java ランキングで実際の増加数が最多のプロジェクト、総スター数 66,324）、keycloak/keycloak、apache/cassandra、spring-projects/spring-framework、hxreborn/morphe-patches。</p>
+<hr />
+<h2>Xtop がぜひ自分で試してほしい 4 つ</h2>
+<p>あなたがこれまで Star してきた方向性（AI／Agent ツール、ローカルモデル、MCP）と、取り組んでいるプロジェクトを踏まえて：</p>
+<ol>
+<li><strong>p-e-w/heretic</strong> — 学習なしでモデルを改変：検閲を外し、「AI 腔」をなくし、媚びを減らす。「学習なし」でモデルの振る舞いを修正するという考え方は、あなたの取引プラットフォームで「Agent に愚かなミスをさせない」方向性と一致しています。その仕組みをぜひ見てみてください</li>
+<li><strong>magnitudedev/magnitude</strong> — モデルを GPU、メモリ、SSD に展開して動かすローカル推論エンジン。あなたが以前検討していた DIY ローカル LLM 構成と直接つながります。一般的なコンピュータで大きなモデルをどう動かしているか、ぜひ見てみてください</li>
+<li><strong>tailscale/tailcat</strong> — netcat のように使えますが、Tailscale のデータプレーン上で動きます。あなたの自宅は iKuai ソフトルーター + Tailscale 関連のネットワーク環境なので、この小さなツールはそのまま使えるかもしれません</li>
+<li><strong>DietrichGebert/ponytail</strong> — Agent に「最も怠惰なベテランエンジニア」のように考えさせる：最高のコードは、書かなかったコードです。今週は JS ランキングで実際の増加数が最多（+5,118）で、あなたの取引プラットフォームに Agent 機能を足すときの「無駄なコードを減らす」考え方と同じ流れです</li>
+</ol>
+<hr />
+<h2>データ出典</h2>
+<ul>
+<li>GitHub Trending 公式週間ランキング：https://github.com/trending?since=weekly および各言語別サブランキング（python / typescript / javascript / rust / go / java）。2026-12-05 08:00 CST に確認。今週のスター増加数は公式ランキングページ自体（「N stars this week」）から取得。総スター数は GitHub API のリアルタイム照会（2026-12-05 00:05 UTC 前後）によります</li>
+<li>サードパーティ集計スナップショット：gaojihao.github.io/github-hot/trending-weekly.html（2026-12-05 00:00 UTC 前後に取得）。全サイト上位 14 件の順位は公式ランキングと完全に一致し、増加数も公式ページと一致しました</li>
+<li>サードパーティ週間ランキング集計：gittrend.io/weekly/2026-W49（Week 49、2026 年 11 月 30 日〜12 月 6 日、2026-12-04 23:09 UTC 公開）。増加数順に並べたもので、集計対象期間がまだ 1 週間を終えていないため、増加数は概して公式ページの数値より低くなります。クロスチェック用としてのみ使用します</li>
+<li>前号（2026-11-28）との比較：全サイト上位 5 件がすべて入れ替わり。Python ランキング上位 5 件のうち 3 件が交代（heretic、Claude-BugHunter が新規ランクイン、last30days-skill が 1 位から 4 位へ）。TypeScript ランキング上位 5 件のうち 4 件が交代（stitch-skills だけが残り、先週の全サイト 2 位から TS ランキング 1 位へ）。JavaScript ランキング上位 5 件がすべて入れ替わり。Rust、Go、Java の 3 ランキングも上位 5 件がすべて入れ替わり。テーマは「上位陣の席巻継続 + パーソナル Agent の登場」から「全サイトの顔ぶれが大きく入れ替わり + スキルの厳選化 + Antigravity エコシステムの台頭」へ変わりました</li>
+</ul>
+<p><em>注記：プロジェクトが自称する性能数値（トークン削減率や推論速度など）はすべてプロジェクト側の独自ベンチマークによるもので、第三者による再現は行われていません。導入前には自分のワークロードで再測定することをおすすめします。</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

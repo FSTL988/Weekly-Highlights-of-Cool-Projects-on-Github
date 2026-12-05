@@ -69,15 +69,16 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <blockquote>
 <p>说明：这里是项目清单版 — 项目以链接形式收录，不把上游仓库的代码本体复制进来。点击项目名即可跳转到原仓库。</p>
 </blockquote>
-<h2>最新一期：2026-11-21（2026-11-15 至 2026-11-21）</h2>
+<h2>最新一期：2026-12-05（2026-11-29 至 2026-12-05）</h2>
 <ul>
-<li>完整周报：<a href="2026-11-21.html">reports/2026-11/github-weekly-2026-11-21.md</a></li>
+<li>完整周报：<a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></li>
 </ul>
-<p>本周主线：Agent 从“能干活”走向“让人放心地干活”，同时“技能”继续向垂直场景扩散。
-1. 人在回路登顶 — backnotprop/plannotator 全站第一；吴恩达团队的 andrewyng/openworker 把审批、审计、沙箱做成默认架构；Tencent/LoopForge 也在交付流程里加了人工审批关卡。
-2. “技能”继续垂直化 — last30days-skill（调研）、claude-trading-skills（交易）、ffmpeg-skill（视频剪辑）、marketingskills（营销）同周上榜。
-3. 代码评审 Agent 进入大厂实战口径 — 阿里 alibaba/open-code-review（全站第四）、GoogleChrome/modern-web-guidance-src（全站第三）同周上榜。
-4. 中国团队项目集中冒头 — 阿里、腾讯、dream-num/univer、jeecgboot/JeecgBoot、jiangshan-map 同周在榜；Java 榜整体偏冷。</p>
+<p>本周主线：全站大换血，上周的头部几乎全部让位，新面孔接管了六个榜单中的五个。
+1. 全站前五全部换人 — Anthropic 的 anthropics/formal-math 新登顶，p-e-w/heretic 紧随其后；本周实际增星最多的是 stablyai/orca（+14,192），全站却只排第 11。
+2. Claude-BugHunter 从 Python 榜第 12 冲到全站第三 — 本周 +10,237 星，总星 35,286。
+3. Rust、Go、Java 三榜前五全部换血 — magnitudedev/magnitude、google/agentmesh、apache/kafka 各自新登顶。
+4. 技能热潮进入“挑剔”阶段 — heretic（无训练改模型）和 ponytail（让 Agent 像最懒的资深工程师一样思考）都在让 Agent 少犯蠢、少写废代码。
+5. Antigravity 生态冒头 — Antigravity-Manager 冲到 Rust 榜第二，antigravity-context-viewer 空降 JS 榜第三。</p>
 <h3>全站总榜 Top 5</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -90,28 +91,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a></td>
-<td>让人在 Agent 循环里保持掌控的工作区</td>
+<td><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a></td>
+<td>Anthropic 的形式化数学项目</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
-<td>为 Stitch MCP 服务器设计的 Agent Skills 库</td>
+<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
+<td>无训练修改语言模型：去审查、去“AI 腔”、降谄媚</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a></td>
-<td>让编码 Agent 跟上最新 Web 最佳实践</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
+<td>Claude Code 猎 bug 技能包：85 个技能、681 个已披露漏洞模式</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></td>
-<td>阿里规模验证的代码评审工具</td>
+<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
+<td>开源 OpusClip 替代品：本地优先 AI 剪辑 + MCP 服务器</td>
 </tr>
 <tr>
 <td>5</td>
 <td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
-<td>跨平台调研任意话题的 Agent 技能</td>
+<td>跨 Reddit、X、YouTube、HN 等平台调研任意话题的 Agent 技能</td>
 </tr>
 </tbody>
 </table></div>
@@ -127,28 +128,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
+<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
+<td>无训练修改语言模型：去审查、去“AI 腔”、降谄媚</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
+<td>Claude Code 猎 bug 技能包，85 个技能 + 681 个已披露漏洞模式</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
+<td>开源 OpusClip 替代品：本地优先 AI 剪辑 + MCP 服务器</td>
+</tr>
+<tr>
+<td>4</td>
 <td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
 <td>跨 Reddit、X、YouTube、HN 等平台调研任意话题的 Agent 技能</td>
 </tr>
 <tr>
-<td>2</td>
-<td><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a></td>
-<td>给散户投资者的 Claude Code 交易技能</td>
-</tr>
-<tr>
-<td>3</td>
-<td><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a></td>
-<td>给编码 Agent 的本地视频编辑器</td>
-</tr>
-<tr>
-<td>4</td>
-<td><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a></td>
-<td>LLM 驱动的多市场股票智能分析系统</td>
-</tr>
-<tr>
 <td>5</td>
-<td><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a></td>
-<td>吴恩达团队的桌面 Agent：AI 协作者 + Harness SDK</td>
+<td><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></td>
+<td>“让所有软件都变成 Agent-Native” 的 CLI 工具集</td>
 </tr>
 </tbody>
 </table></div>
@@ -164,28 +165,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a></td>
-<td>让人在 Agent 循环里保持掌控的工作区</td>
-</tr>
-<tr>
-<td>2</td>
 <td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
 <td>为 Stitch MCP 服务器设计的 Agent Skills 库</td>
 </tr>
 <tr>
+<td>2</td>
+<td><a href="https://github.com/stablyai/orca">stablyai/orca</a></td>
+<td>统一管理一队编程 Agent 的平台，用自己的订阅运行</td>
+</tr>
+<tr>
 <td>3</td>
-<td><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a></td>
-<td>让编码 Agent 跟上最新 Web 最佳实践</td>
+<td><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a></td>
+<td>下一代知识库：Notion + Miro 二合一</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td>
-<td>给编码 Agent 的 Chrome DevTools</td>
+<td><a href="https://github.com/yc-software/qm">yc-software/qm</a></td>
+<td>面向团队的多人 Agent harness</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a></td>
-<td>Agent-User Interaction Protocol：把 Agent 带进前端应用</td>
+<td><a href="https://github.com/cursor/plugins">cursor/plugins</a></td>
+<td>Cursor 插件规范和官方插件</td>
 </tr>
 </tbody>
 </table></div>
@@ -201,28 +202,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/Anil-matcha/Open-Generative-AI">Anil-matcha/Open-Generative-AI</a></td>
-<td>无审查的开源 AI 视频平台替代品，800+ 模型</td>
+<td><a href="https://github.com/WhiskeySockets/Baileys">WhiskeySockets/Baileys</a></td>
+<td>基于 Socket 的 WhatsApp Web TS/JavaScript API</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/DeanChensj/jiangshan-map">DeanChensj/jiangshan-map</a></td>
-<td>江山时序 · 中国历史交互地图时间轴</td>
+<td><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td>
+<td>用 canvas 的简单 HTML5 图表库</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a></td>
-<td>给 Claude Code 与 AI Agent 的营销技能</td>
+<td><a href="https://github.com/elviscjn-cjn/antigravity-context-viewer">elviscjn-cjn/antigravity-context-viewer</a></td>
+<td>Antigravity 上下文查看器：上下文监控、模型额度、自动切号</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/jquery/jquery">jquery/jquery</a></td>
-<td>jQuery JavaScript 库</td>
+<td><a href="https://github.com/mrdoob/three.js">mrdoob/three.js</a></td>
+<td>JavaScript 3D 库</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></td>
-<td>Agent harness 性能优化系统</td>
+<td><a href="https://github.com/greensock/GSAP">greensock/GSAP</a></td>
+<td>高性能 JavaScript 动画平台</td>
 </tr>
 </tbody>
 </table></div>
@@ -238,28 +239,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a></td>
-<td>给 AI Agent 的浏览器自动化 CLI</td>
+<td><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></td>
+<td>开源推理引擎：把模型铺到 GPU、内存和 SSD 上跑</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/block/buzz">block/buzz</a></td>
-<td>蜂群思维通信平台</td>
+<td><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a></td>
+<td>Antigravity 账号管理与切换工具</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/ModernRelay/omnigraph">ModernRelay/omnigraph</a></td>
-<td>对象存储原生的图数据库</td>
+<td><a href="https://github.com/starship/starship">starship/starship</a></td>
+<td>极简、极快、可无限定制的 Shell 提示符</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/martin-olivier/airgorah">martin-olivier/airgorah</a></td>
-<td>WiFi 安全审计软件</td>
+<td><a href="https://github.com/sharkdp/bat">sharkdp/bat</a></td>
+<td>带翅膀的 cat(1) 克隆</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/crmne/zapfast">crmne/zapfast</a></td>
-<td>Rust + egui 的快速原生 WhatsApp 客户端</td>
+<td><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></td>
+<td>开源远程桌面应用，自托管的 TeamViewer 替代品</td>
 </tr>
 </tbody>
 </table></div>
@@ -275,28 +276,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></td>
-<td>阿里规模验证的代码评审工具</td>
+<td><a href="https://github.com/google/agentmesh">google/agentmesh</a></td>
+<td>Google 的 Agent Mesh</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/getarcaneapp/arcane">getarcaneapp/arcane</a></td>
-<td>面向所有人的现代 Docker 管理工具</td>
+<td><a href="https://github.com/zzet/gortex">zzet/gortex</a></td>
+<td>高性能代码智能引擎：257 种语言、图结构、100% 本地</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/agent-substrate/substrate">agent-substrate/substrate</a></td>
-<td>Agent Substrate 核心系统</td>
+<td><a href="https://github.com/tailscale/tailcat">tailscale/tailcat</a></td>
+<td>像 netcat，但跑在 Tailscale 数据平面上</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/runkids/skillshare">runkids/skillshare</a></td>
-<td>一条命令把技能同步到所有 AI CLI 工具</td>
+<td><a href="https://github.com/grafana/grafana">grafana/grafana</a></td>
+<td>开放可组合的可观测性与数据可视化平台</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge</a></td>
-<td>自托管的编码 Agent 交付工作流</td>
+<td><a href="https://github.com/netdata/netdata">netdata/netdata</a></td>
+<td>全栈可观测性：指标、日志、追踪、流量、拓扑</td>
 </tr>
 </tbody>
 </table></div>
@@ -312,28 +313,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/openjdk/jdk">openjdk/jdk</a></td>
-<td>JDK 主线开发</td>
+<td><a href="https://github.com/apache/kafka">apache/kafka</a></td>
+<td>Apache Kafka 分布式事件流平台</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/jeecgboot/JeecgBoot">jeecgboot/JeecgBoot</a></td>
-<td>免费开源的 AI 低代码平台</td>
+<td><a href="https://github.com/TelegramMessenger/Telegram-Android">TelegramMessenger/Telegram-Android</a></td>
+<td>Telegram 安卓版源码</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/SeleniumHQ/selenium">SeleniumHQ/selenium</a></td>
-<td>浏览器自动化框架与生态</td>
+<td><a href="https://github.com/Akshayykadam/PixelBoard">Akshayykadam/PixelBoard</a></td>
+<td>在任意安卓手机上解锁 Pixel 的 Gemini 语音听写与 AI 写作工具</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/jean-voila/FeurStagram">jean-voila/FeurStagram</a></td>
-<td>没有 Reels 与广告的开源 Instagram 应用</td>
+<td><a href="https://github.com/exteraSquad/exteraGram">exteraSquad/exteraGram</a></td>
+<td>基于安卓源码、带新功能的 Telegram 客户端</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/TGX-Android/Telegram-X">TGX-Android/Telegram-X</a></td>
-<td>Telegram X 官方替代客户端（Android）</td>
+<td><a href="https://github.com/alibaba/spring-ai-alibaba">alibaba/spring-ai-alibaba</a></td>
+<td>面向 Java 开发者的 Agentic AI 框架</td>
 </tr>
 </tbody>
 </table></div>
@@ -346,6 +347,14 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-05</td>
+<td><a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></td>
+</tr>
+<tr>
+<td>2026-11-28</td>
+<td><a href="2026-11-28.html">reports/2026-11/github-weekly-2026-11-28.md</a></td>
+</tr>
 <tr>
 <td>2026-11-21</td>
 <td><a href="2026-11-21.html">reports/2026-11/github-weekly-2026-11-21.md</a></td>
@@ -376,7 +385,7 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </ul>
 <h2>往期周报</h2>
 <ul class="issue-list">
-<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li>
+<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li><li><a href="2026-11-28.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-28</span></li><li><a href="2026-12-05.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-05</span></li>
 </ul>
 
 </main>

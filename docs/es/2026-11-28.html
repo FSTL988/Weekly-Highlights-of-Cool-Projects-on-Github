@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informe semanal de proyectos populares de GitHub — última semana</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-11-28.html">中文</option><option value="en" data-url="../en/2026-11-28.html">English</option><option value="fr" data-url="../fr/2026-11-28.html">Français</option><option value="ja" data-url="../ja/2026-11-28.html">日本語</option><option value="ko" data-url="../ko/2026-11-28.html">한국어</option><option value="es" data-url="2026-11-28.html" selected>Español</option></select></label></header>
+<main>
+<p><a href="index.html">← Inicio</a></p>
+<h1>Informe semanal de proyectos populares de GitHub — última semana</h1>
+<p><strong>Ventana temporal:</strong> del 2026-11-22 al 2026-11-28 (GitHub Trending <code>since=weekly</code>)
+<strong>Fecha de verificación:</strong> 2026-11-28 08:00 CST (Asia/Shanghai)
+<strong>Nota sobre el criterio:</strong> el orden sigue el orden de presentación de la lista oficial semanal de GitHub Trending; el aumento de estrellas de la semana se toma de la propia página de la lista oficial y de instantáneas de sitios agregadores de terceros (2026-11-28 05:33, hora de Pekín), y el total de estrellas procede de la página oficial y de una consulta en tiempo real a la API de GitHub (alrededor de las 2026-11-28 00:02 UTC). El orden de presentación de la lista oficial no se corresponde exactamente con el orden por estrellas ganadas; para unos pocos proyectos no se encontró el aumento de estrellas de esta semana en las fuentes de verificación, y se indica como «no encontrado», sin estimarlo.</p>
+<hr />
+<h2>Panorama de la semana</h2>
+<p>El tema principal de esta semana es que <strong>los líderes de la semana pasada siguen dominando la lista, mientras el agente pasa de ser una herramienta de desarrollo a ser un asistente personal</strong>.</p>
+<ol>
+<li><strong>Los tres primeros de todo el sitio no cambian por segunda semana consecutiva</strong> — backnotprop/plannotator, google-labs-code/stitch-skills y GoogleChrome/modern-web-guidance-src mantienen los tres primeros puestos de todo el sitio; los cinco primeros de las listas de Python, Go, JavaScript y Rust son exactamente iguales que la semana pasada. La línea principal de «el humano en el bucle + skills» no ha cambiado, solo las estrellas siguen subiendo: last30days-skill esta semana sumó otras 5,090 estrellas, con un total de 76,314.</li>
+<li><strong>n8n entra en persona con su agente personal</strong> — n8n-io/nod irrumpe como cuarto de todo el sitio: un agente personal de código abierto con su propio ordenador, que persigue facturas, prepara reuniones y cancela pruebas, y pregunta antes de actuar. El agente ya no es solo una herramienta para escribir código, empieza a hacerse cargo de las tareas cotidianas.</li>
+<li><strong>El orden oficial no es un orden puro por estrellas ganadas, confirmado una vez más</strong> — elementalsouls/Claude-BugHunter, duodécimo de la lista de Python, esta semana sumó unas +12,000 estrellas, el mayor aumento de estrellas de la lista de Python, y sin embargo solo ocupa el puesto 12; en la lista de TypeScript, el primero por estrellas ganadas es pingdotgg/t3code (+14k), que tampoco entró en los cinco primeros oficiales. Al leer la lista hay que leer por separado el aumento de estrellas y la posición.</li>
+<li><strong>Las skills siguen extendiéndose a nuevos escenarios</strong> — obsidianmd/obsidian-skills (la biblioteca oficial de skills de Obsidian) entra por primera vez entre los quince primeros de todo el sitio; a2ui, la UI generativa, ardia, el navegador, y OpenMausBot están la misma semana en la lista de TS, y las skills están pasando de ser «plugins de asistentes de código» a ser «equipamiento estándar de todo tipo de aplicaciones».</li>
+<li><strong>La lista de Java cambia un poco, la de Rust no se mueve ni un ápice</strong> — MorpheApp/morphe-patches sube al segundo puesto de la lista de Java, y termux esta semana sumó +568 estrellas, el mayor aumento de estrellas de la lista de Java; los cinco primeros de la lista de Rust son exactamente iguales que la semana pasada (agent-browser, buzz, omnigraph, airgorah, zapfast), solo suben las estrellas unos cientos cada uno.</li>
+</ol>
+<hr />
+<h2>1. Top 5 general de todo el sitio</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Proyecto</th>
+<th>Lenguaje</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>backnotprop/plannotator</td>
+<td>TypeScript</td>
+<td>Un espacio de trabajo para que las personas mantengan el control dentro del bucle del agente: dar forma, decidir, planificar, anotar y revisar código, y enviar los comentarios al agente con un clic. Esta semana sumó unas 1,631 estrellas, con un total de 15,406 (15,424 en tiempo real en la API)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>google-labs-code/stitch-skills</td>
+<td>TypeScript</td>
+<td>Una biblioteca de Agent Skills diseñada para el servidor Stitch MCP, que sigue el estándar abierto de Agent Skills y es compatible con Antigravity, Gemini CLI, Claude Code y Cursor. Esta semana sumó unas 2,619 estrellas, con un total de 13,560</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GoogleChrome/modern-web-guidance-src</td>
+<td>TypeScript</td>
+<td>Para que el agente de código se mantenga al día con las mejores prácticas web más recientes. Esta semana sumó unas 2,209 estrellas, con un total de 11,438</td>
+</tr>
+<tr>
+<td>4</td>
+<td>n8n-io/nod</td>
+<td>TypeScript</td>
+<td>Un agente personal de código abierto con su propio ordenador: persigue facturas, prepara reuniones y cancela pruebas, opera en sitios web reales y confirma antes de actuar. Esta semana sumó unas 1,165 estrellas, con un total de 4,271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>alibaba/open-code-review</td>
+<td>Go</td>
+<td>Una herramienta de revisión de código validada a escala de Alibaba: pipeline determinista + agente LLM, con comentarios precisos hasta la línea y un conjunto integrado de reglas en varios lenguajes (NPE, seguridad de hilos, XSS, inyección SQL). Esta semana sumó unas 2,284 estrellas, con un total de 56,879</td>
+</tr>
+</tbody>
+</table></div>
+<p>Justo detrás: mvanhorn/last30days-skill (esta semana +5,090), kajisho5/ffmpeg-skill (esta semana +3,229), meta/astryx (esta semana +2,519), dream-num/univer (esta semana +1,825), we-promise/sure (esta semana +1,430), tradermonty/claude-trading-skills (esta semana +1,381), ag-ui-protocol/ag-ui (esta semana +1,269), ChromeDevTools/chrome-devtools-mcp (esta semana +1,175), obsidianmd/obsidian-skills (esta semana +704).</p>
+<p>Enlaces a los proyectos:
+- https://github.com/backnotprop/plannotator
+- https://github.com/google-labs-code/stitch-skills
+- https://github.com/GoogleChrome/modern-web-guidance-src
+- https://github.com/n8n-io/nod
+- https://github.com/alibaba/open-code-review</p>
+<hr />
+<h2>2. Python / IA y datos Top 5</h2>
+<ol>
+<li><strong>mvanhorn/last30days-skill</strong> — Una skill de agente para investigar cualquier tema en Reddit, X, YouTube, HN, Polymarket y toda la red, con resúmenes basados en fuentes. Esta semana sumó unas 5,090 estrellas, con un total de 76,314
+   https://github.com/mvanhorn/last30days-skill</li>
+<li><strong>tradermonty/claude-trading-skills</strong> — Skills de trading con Claude Code para inversores particulares: análisis de mercado, gráficos técnicos, calendario económico, selector de acciones y desarrollo de estrategias de trading. Esta semana sumó unas 1,381 estrellas, con un total de 8,716
+   https://github.com/tradermonty/claude-trading-skills</li>
+<li><strong>kajisho5/ffmpeg-skill</strong> — Un editor de vídeo local para agentes de código: 42 herramientas FFmpeg + contrato legible por máquina + servidor MCP, con edición, subtítulos, reconstrucción, sonoridad y exportación a varias plataformas, sin nube y sin API Key. Esta semana sumó unas 3,229 estrellas, con un total de 11,857
+   https://github.com/kajisho5/ffmpeg-skill</li>
+<li><strong>ZhuLinsen/daily_stock_analysis</strong> — Un sistema inteligente de análisis bursátil multimercado impulsado por LLM: cotizaciones de varias fuentes, noticias en tiempo real, panel de decisiones y envío automático, con ejecución programada a coste cero (tercera semana consecutiva en la lista). El aumento de estrellas de esta semana no se encontró, con un total de 75,008
+   https://github.com/ZhuLinsen/daily_stock_analysis</li>
+<li><strong>andrewyng/openworker</strong> — El agente de escritorio del equipo de Andrew Ng: un colaborador de IA para el trabajo diario + un Harness SDK para construir aplicaciones de agente, con aprobación, registro de auditoría y sandbox como arquitectura por defecto, con modelos propios y prioridad local (segunda semana consecutiva en la lista). El aumento de estrellas de esta semana no se encontró, con un total de 19,645
+   https://github.com/andrewyng/openworker</li>
+</ol>
+<p>También dignos de mención: anthropics/skills (esta semana +3.4k, sexta semana consecutiva en la lista), elementalsouls/Claude-BugHunter (esta semana unas +12k, el mayor aumento de estrellas de la lista de Python, en el puesto 12 de la lista oficial; 82 skills de caza de bugs + 681 patrones de vulnerabilidades ya divulgadas), jingyaogong/minimind (entrena un modelo de 64M desde cero en dos horas, esta semana +4.5k), zhouxiaoka/autoclip (una herramienta de escritorio de edición de vídeo con IA, esta semana +5.4k), microsoft/PyRIT (la herramienta de red teaming de IA de código abierto de Microsoft), ComposioHQ/awesome-claude-skills, PostHog/posthog, soxoj/maigret (recoge perfiles personales por nombre de usuario en 6K sitios).</p>
+<hr />
+<h2>3. TypeScript / frontend y herramientas de agentes Top 5</h2>
+<ol>
+<li><strong>backnotprop/plannotator</strong> — Un espacio de trabajo para que las personas mantengan el control dentro del bucle del agente. Esta semana sumó unas 1,631 estrellas
+   https://github.com/backnotprop/plannotator</li>
+<li><strong>google-labs-code/stitch-skills</strong> — Una biblioteca de Agent Skills diseñada para el servidor Stitch MCP. Esta semana sumó unas 2,619 estrellas
+   https://github.com/google-labs-code/stitch-skills</li>
+<li><strong>GoogleChrome/modern-web-guidance-src</strong> — Para que el agente de código se mantenga al día con las mejores prácticas web más recientes. Esta semana sumó unas 2,209 estrellas
+   https://github.com/GoogleChrome/modern-web-guidance-src</li>
+<li><strong>n8n-io/nod</strong> — Un agente personal de código abierto con su propio ordenador, que confirma antes de actuar. Esta semana sumó unas 1,165 estrellas
+   https://github.com/n8n-io/nod</li>
+<li><strong>ChromeDevTools/chrome-devtools-mcp</strong> — Chrome DevTools para agentes de código. Esta semana sumó unas 1,175 estrellas, con un total de 59,612
+   https://github.com/ChromeDevTools/chrome-devtools-mcp</li>
+</ol>
+<p>También dignos de mención: ag-ui-protocol/ag-ui (esta semana +1,269), meta/astryx (esta semana +2,519, un sistema de diseño de código abierto listo para agentes), dream-num/univer (esta semana +1,825, un SDK de suite ofimática con IA), a2ui-project/a2ui (un framework de UI generativa), QwenLM/qwen-code (un agente de código de IA de código abierto en la terminal), openai/codex-security (segunda semana consecutiva en la lista), milind-soni/OpenMausBot (esta semana +2.3k), ardia-browser/ardia (un navegador Chromium gratuito, la barra lateral de Arc + el pulido de Dia). Por estrellas ganadas: pingdotgg/t3code (esta semana +14k), stablyai/orca (esta semana +11k) y morluto/rea (esta semana +9.5k) no entraron en los cinco primeros oficiales.</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<ol>
+<li><strong>Anil-matcha/Open-Generative-AI</strong> — Una alternativa abierta y sin censura a las plataformas de vídeo con IA: más de 800 modelos gratuitos para generar imágenes y vídeos, autoalojada y con licencia MIT (tercera semana consecutiva en lo más alto de la lista de JS). Esta semana sumó unas 1,027 estrellas, con un total de unas 36,466
+   https://github.com/Anil-matcha/Open-Generative-AI</li>
+<li><strong>DeanChensj/jiangshan-map</strong> — Jiangshan Shixu · línea de tiempo interactiva de un mapa histórico de China (403 BCE – Present), con 18 dinastías, 198 instantáneas de territorio, genealogía de topónimos antiguos y modernos y rutas de poesía (segunda semana consecutiva en la lista). En los últimos 7 días sumó unas 1,218 estrellas, con un total de 9,455
+   https://github.com/DeanChensj/jiangshan-map</li>
+<li><strong>coreyhaines31/marketingskills</strong> — Skills de marketing para Claude Code y agentes de IA: CRO, copywriting, SEO, análisis de datos e ingeniería de crecimiento (tercera semana consecutiva en la lista). El aumento de estrellas de esta semana no se encontró, con un total de 63,024
+   https://github.com/coreyhaines31/marketingskills</li>
+<li><strong>jquery/jquery</strong> — La biblioteca JavaScript jQuery, un proyecto veterano que sigue en la lista. El aumento de estrellas de esta semana no se encontró, con un total de 60,156
+   https://github.com/jquery/jquery</li>
+<li><strong>affaan-m/ECC</strong> — Un sistema de optimización del rendimiento para agent harnesses: skills, instintos, memoria, seguridad y desarrollo con prioridad en la investigación, que cubre Claude Code, Codex, OpenCode, Cursor, etc. Esta semana sumó unas 3,900 estrellas, con un total de 311,850
+   https://github.com/affaan-m/ECC</li>
+</ol>
+<p>También dignos de mención: sveltejs/svelte, louislam/uptime-kuma (una herramienta de monitorización autoalojada), addyosmani/agent-skills, vercel-labs/agent-skills (la colección oficial de Agent Skills de Vercel), saadeghi/daisyui (una biblioteca de componentes de Tailwind CSS), GoogleChrome/lighthouse.</p>
+<hr />
+<h2>5. Rust / herramientas de sistema Top 5</h2>
+<p><em>Con los cinco primeros exactamente iguales que la semana pasada, solo suben las estrellas</em></p>
+<ol>
+<li><strong>vercel-labs/agent-browser</strong> — Una CLI de automatización de navegadores para agentes de IA (tercera semana consecutiva como primero de la lista de Rust). Esta semana sumó unas 1,334 estrellas, con un total de 54,327
+   https://github.com/vercel-labs/agent-browser</li>
+<li><strong>block/buzz</strong> — Una plataforma de comunicación de «mente de enjambre». Esta semana sumó unas 197 estrellas, con un total de 37,806
+   https://github.com/block/buzz</li>
+<li><strong>ModernRelay/omnigraph</strong> — Una base de datos de grafos nativa del almacenamiento de objetos, con soporte para ramas y ontología tipada. Esta semana sumó unas 216 estrellas, con un total de 3,322
+   https://github.com/ModernRelay/omnigraph</li>
+<li><strong>martin-olivier/airgorah</strong> — Software de auditoría de seguridad WiFi. Esta semana sumó unas 417 estrellas, con un total de 7,110
+   https://github.com/martin-olivier/airgorah</li>
+<li><strong>crmne/zapfast</strong> — Un cliente de WhatsApp nativo y rápido escrito en Rust + egui. Esta semana sumó unas 358 estrellas, con un total de 5,202
+   https://github.com/crmne/zapfast</li>
+</ol>
+<p>También dignos de mención: rustfs/rustfs (almacenamiento de objetos de alto rendimiento compatible con S3, esta semana +265), ViceVerse-cz/Serein (un cliente de Discord 100 % nativo en Rust, esta semana +350).</p>
+<hr />
+<h2>6. Go / cloud native y servicios de IA Top 5</h2>
+<p><em>Con los cinco primeros exactamente iguales que la semana pasada</em></p>
+<ol>
+<li><strong>alibaba/open-code-review</strong> — Una herramienta de revisión de código validada a escala de Alibaba. Esta semana sumó unas 2,284 estrellas
+   https://github.com/alibaba/open-code-review</li>
+<li><strong>getarcaneapp/arcane</strong> — Una herramienta moderna de gestión de Docker para todo el mundo. El aumento de estrellas de esta semana no se encontró, con un total de 10,643
+   https://github.com/getarcaneapp/arcane</li>
+<li><strong>agent-substrate/substrate</strong> — El sistema central de Agent Substrate. El aumento de estrellas de esta semana no se encontró, con un total de 8,529
+   https://github.com/agent-substrate/substrate</li>
+<li><strong>runkids/skillshare</strong> — Con un solo comando, sincroniza skills, agentes, MCP y plugins a todas las herramientas de IA CLI, para compartirlos fácilmente en equipo. El aumento de estrellas de esta semana no se encontró, con un total de 3,393
+   https://github.com/runkids/skillshare</li>
+<li><strong>Tencent/LoopForge</strong> — Un flujo de trabajo de entrega de agentes de código autoalojado: orquesta CodeBuddy, Codex y Claude Code con scripts y pasos de aprobación humana. Esta semana sumó unas 2,175 estrellas, con un total de 6,086
+   https://github.com/Tencent/LoopForge</li>
+</ol>
+<p>También dignos de mención: opensandbox-group/OpenSandbox (un runtime de sandbox seguro para agentes de IA), JuliusBrussee/caveman (skills + agente local, para ahorrar tokens a los agentes de código), kagent-dev/kagent (IA agéntica cloud native), gogs/gogs, cli/cli, docker/compose, aquasecurity/trivy.</p>
+<hr />
+<h2>7. Java / Android e ingeniería inversa Top 5</h2>
+<p><em>Según el orden de presentación de la lista semanal de Java de GitHub Trending; esta semana la lista de Java sigue fría en general, y los cinco primeros son en su mayoría proyectos veteranos con menos de 250 estrellas ganadas en la semana</em></p>
+<ol>
+<li><strong>openjdk/jdk</strong> — Desarrollo de la línea principal del JDK. Esta semana sumó unas 46 estrellas, con un total de 23,587
+   https://github.com/openjdk/jdk</li>
+<li><strong>MorpheApp/morphe-patches</strong> — Morphe Patches, nuevo esta semana en el segundo puesto de la lista de Java. Esta semana sumó unas 221 estrellas, con un total de 5,218
+   https://github.com/MorpheApp/morphe-patches</li>
+<li><strong>jeecgboot/JeecgBoot</strong> — Una plataforma de low-code con IA gratuita y de código abierto, la base abierta para construir sistemas de negocio complejos en la era de la IA; con AI Skills, genera un sistema completo con una sola frase. Esta semana sumó unas 125 estrellas, con un total de 48,650
+   https://github.com/jeecgboot/JeecgBoot</li>
+<li><strong>SeleniumHQ/selenium</strong> — Un framework de automatización de navegadores y su ecosistema. Esta semana sumó unas 24 estrellas, con un total de 34,617
+   https://github.com/SeleniumHQ/selenium</li>
+<li><strong>jean-voila/FeurStagram</strong> — Un Instagram sin Reels, feed ni anuncios: una app de Instagram para Android, de código abierto y actualizable, que conserva los mensajes privados y las Stories. Esta semana sumó unas 43 estrellas, con un total de 1,447
+   https://github.com/jean-voila/FeurStagram</li>
+</ol>
+<p>También dignos de mención: termux/termux-app (esta semana +568, el mayor aumento de estrellas de la lista de Java esta semana), elastic/elasticsearch (esta semana +324), TeamNewPipe/NewPipe (esta semana +162), keycloak/keycloak (esta semana +113), TGX-Android/Telegram-X (esta semana +43, esta semana sale de los cinco primeros).</p>
+<hr />
+<h2>4 para que Xtop los pruebe en persona</h2>
+<p>Según las direcciones que has marcado con Star antes (herramientas de IA/agentes, modelos locales, MCP) y los proyectos en los que trabajas:</p>
+<ol>
+<li><strong>n8n-io/nod</strong> — El agente personal oficial de n8n: perseguir facturas, preparar reuniones y cancelar pruebas se hacen en sitios web reales, y confirma antes de actuar; sigue la misma línea que la idea de «recordatorios + ejecución semiautomática» de tu plataforma de trading, y puedes tomar su mecanismo de confirmación de «preguntar antes de actuar» como referencia para diseñar tus acciones de recordatorio</li>
+<li><strong>elementalsouls/Claude-BugHunter</strong> — El mayor aumento de estrellas de la lista de Python esta semana (unas +12k): 82 skills de caza de bugs + 681 patrones de vulnerabilidades ya divulgadas; pásalo por el backend de tu plataforma de trading, mira qué problemas es capaz de encontrar, y úsalo junto con alibaba/open-code-review, recomendado la semana pasada, para comparar</li>
+<li><strong>obsidianmd/obsidian-skills</strong> — La biblioteca oficial de skills de Obsidian acaba de entrar entre los quince primeros de todo el sitio; si usas Obsidian para tus notas de aprendizaje de IA y tus repasos de trading, puedes copiar directamente la estructura de sus skills para organizar el flujo de trabajo de tu propia base de conocimientos</li>
+<li><strong>a2ui-project/a2ui</strong> — Un framework de UI generativa de código abierto: el agente «hace crecer» componentes directamente dentro de la interfaz de la aplicación, con soporte para React, Angular, Lit, Flutter, SwiftUI y Jetpack Compose; si tu plataforma de trading quiere que el agente dibuje gráficos o muestre tarjetas de recordatorio directamente en la página, esta es una capa de protocolo lista para usar</li>
+</ol>
+<hr />
+<h2>Fuentes de datos</h2>
+<ul>
+<li>Lista oficial semanal de GitHub Trending: https://github.com/trending?since=weekly y sus sublistas por lenguaje (python / typescript / javascript / rust / go / java), verificada el 2026-11-28 07:58 CST; el aumento de estrellas de la semana se toma de la propia página de la lista oficial; las estrellas y el aumento de las listas de Rust y Java proceden íntegramente de la página oficial</li>
+<li>Instantánea de un agregador de terceros: gaojihao.github.io/github-hot/trending-weekly.html (actualizada el 2026-11-28 05:33, hora de Pekín), para contrastar el orden y el aumento de estrellas de los 15 primeros de todo el sitio; su orden de los 15 primeros coincide exactamente con el de la lista oficial</li>
+<li>El total de estrellas procede de una consulta en tiempo real a la API de GitHub (alrededor de las 2026-11-28 00:02 UTC); en esta captura, la página oficial no renderizó por completo los metadatos de estrellas de las cinco listas de todo el sitio, Python, TypeScript, JavaScript y Go, y parte del aumento de estrellas de estas cinco listas procede de los resúmenes de listas semanales de trendoday.com y gitofanton.com; el total de estrellas de la instantánea y el número en tiempo real de la API difieren ligeramente (por ejemplo, plannotator: 15,406 en la instantánea y 15,424 en tiempo real en la API); manda la página oficial / la API</li>
+<li>Comparación con el número anterior (2026-11-21): los tres primeros de todo el sitio no cambian, y n8n-io/nod entra como cuarto de todo el sitio; los cinco primeros de las listas de Python, Go, JavaScript y Rust son exactamente iguales que en el número anterior; en la lista de TS los cuatro primeros son iguales, y el quinto pasa de ag-ui a chrome-devtools-mcp; en la lista de Java, MorpheApp/morphe-patches entra como segundo, y TGX-Android/Telegram-X sale de los cinco primeros; el tema continúa desde «control con el humano en el bucle + verticalización de las skills + revisión de código en la práctica» hacia «los líderes dominan la lista + entra el agente personal», mientras las listas de Java y Rust siguen frías en general</li>
+</ul>
+<p><em>Nota: las cifras de rendimiento que declaran los propios proyectos (como la reducción de tokens o la velocidad de inferencia) son sus propios benchmarks, sin reproducción por terceros; antes de importarlos, se recomienda volver a medirlos con tu propia carga de trabajo.</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>
