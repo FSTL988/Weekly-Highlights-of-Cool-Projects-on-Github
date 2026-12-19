@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hebdomadaire des projets tendance GitHub — Cette semaine</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-12-12.html">中文</option><option value="en" data-url="../en/2026-12-12.html">English</option><option value="fr" data-url="2026-12-12.html" selected>Français</option><option value="ja" data-url="../ja/2026-12-12.html">日本語</option><option value="ko" data-url="../ko/2026-12-12.html">한국어</option><option value="es" data-url="../es/2026-12-12.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← Accueil</a></p>
+<h1>Hebdomadaire des projets tendance GitHub — Cette semaine</h1>
+<p><strong>Fenêtre temporelle :</strong> du 2026-12-06 au 2026-12-12 (GitHub Trending <code>since=weekly</code>)
+<strong>Vérifié le :</strong> 2026-12-12 08:00 CST (Asia/Shanghai)
+<strong>Méthodologie :</strong> le classement suit l&rsquo;ordre d&rsquo;affichage du classement hebdomadaire officiel GitHub Trending ; les étoiles gagnées dans la semaine proviennent directement de la page officielle elle-même (« N stars this week », lue dans le navigateur vers 2026-12-12 00:00 UTC) ; le nombre total d&rsquo;étoiles provient de la page officielle, vérifié par sondage avec l&rsquo;API GitHub (openworker 23,199, basalt 6,102 ; Strata 60,671 sur la page contre 60,673 via l&rsquo;API, soit 2 étoiles d&rsquo;écart en temps réel). Un même dépôt peut afficher un nombre d&rsquo;étoiles hebdomadaires légèrement différent selon le classement (les chiffres évoluent en direct entre les chargements de page) : magnitude 7,587 au général / 6,347 en Rust, openui 5,928 au général / 5,893 en TypeScript, openworker 2,919 au général / 2,909 en Python ; chaque section utilise le chiffre de son propre classement. L&rsquo;agrégateur tiers gittrend.io, semaine 50 (du 7 au 13 décembre 2026, publié le 2026-12-11 23:33 UTC, fenêtre pas encore terminée), indique des gains généralement inférieurs à la page officielle (par exemple orca +12,6k contre +18,651 officiellement) et sert uniquement de recoupement.</p>
+<hr />
+<h2>La semaine en bref</h2>
+<p>Le fil conducteur de cette semaine est <strong>l&rsquo;inférence locale prend le contrôle du classement général : les grands modèles tournent sur du matériel grand public</strong>.</p>
+<ol>
+<li><strong>Le top 5 général a de nouveau entièrement changé</strong> — le top 5 de la semaine dernière (formal-math, heretic, Claude-BugHunter, autoclip, last30days-skill) a entièrement disparu ; le nouveau numéro un est magnitudedev/magnitude (numéro un Rust la semaine dernière), et les moteurs d&rsquo;inférence locale magnitude, basalt et Strata occupent trois des quatre premières places du général.</li>
+<li><strong>La plus forte progression de la semaine reste orca</strong> — stablyai/orca a gagné +18,651 étoiles cette semaine, 175,739 au total, mais ne se classe que 4e en TypeScript et 12e au général : l&rsquo;ordre officiel prouve une fois de plus qu&rsquo;il ne s&rsquo;agit pas d&rsquo;un simple classement par étoiles gagnées.</li>
+<li><strong>magnitude a presque doublé en une semaine</strong> — 9,730 étoiles au total la semaine dernière (numéro un Rust, +705), 17,557 cette semaine et numéro un au général ; Strata entre directement à la 4e place du général (+9,831, 60,671 au total), basalt est 2e au général (+3,232).</li>
+<li><strong>Le top 5 Python a entièrement changé</strong> — andrewyng/openworker, de l&rsquo;équipe d&rsquo;Andrew Ng, est le nouveau numéro un ; tout le top 5 Python de la semaine dernière a disparu, et les vedettes de la semaine dernière comme heretic et Claude-BugHunter ne figurent dans aucun top 5 cette semaine.</li>
+<li><strong>Les classements Go et Java sont très calmes</strong> — le numéro un Go, flux2, n&rsquo;a gagné que +235 étoiles cette semaine, et le numéro un Java, cassandra, seulement +19 ; les deux top 5 ne comptent que des projets établis qui font leur retour, et les plus fortes progressions réelles sont awesome-go (+1,617) et elasticsearch (+663).</li>
+</ol>
+<hr />
+<h2>1. Top 5 général</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Projet</th>
+<th>Langage</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>magnitudedev/magnitude</td>
+<td>Rust</td>
+<td>Moteur d&rsquo;inférence open source : répartit les modèles entre GPU, mémoire et SSD pour les exécuter. +7,587 étoiles cette semaine, 17,557 au total</td>
+</tr>
+<tr>
+<td>2</td>
+<td>jesdga95/basalt</td>
+<td>C++</td>
+<td>Moteur d&rsquo;inférence locale optimisé pour NVIDIA Blackwell. +3,232 étoiles cette semaine, 6,102 au total</td>
+</tr>
+<tr>
+<td>3</td>
+<td>thesysdev/openui</td>
+<td>TypeScript</td>
+<td>Le standard ouvert de l&rsquo;UI générative. +5,928 étoiles cette semaine, 22,767 au total</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Niko1221/Strata</td>
+<td>C++</td>
+<td>Les grands modèles d&rsquo;IA sur n&rsquo;importe quel matériel grand public : installation en un clic, compatible Intel, AMD, Nvidia et Apple. +9,831 étoiles cette semaine, 60,671 au total</td>
+</tr>
+<tr>
+<td>5</td>
+<td>andrewyng/openworker</td>
+<td>Python</td>
+<td>L&rsquo;assistant IA de bureau + SDK de harnais d&rsquo;agents de l&rsquo;équipe d&rsquo;Andrew Ng. +2,919 étoiles cette semaine, 23,199 au total</td>
+</tr>
+</tbody>
+</table></div>
+<p>Juste derrière : stablyai/orca (+18,651 cette semaine, la plus forte progression réelle de la semaine, 175,739 au total), BitterSecurity/Decepticon (+3,337 cette semaine), Infisical/infisical (+2,610 cette semaine), jundot/omlx (+1,179 cette semaine), langbot-app/LangBot (+1,916 cette semaine), ArnasDon/wacrm (+1,372 cette semaine), VoltAgent/awesome-design-md (environ +2,9k cette semaine selon un comptage tiers).</p>
+<p>Liens des projets :
+- https://github.com/magnitudedev/magnitude
+- https://github.com/jesdga95/basalt
+- https://github.com/thesysdev/openui
+- https://github.com/Niko1221/Strata
+- https://github.com/andrewyng/openworker</p>
+<hr />
+<h2>2. Python / IA et données Top 5</h2>
+<ol>
+<li><strong>andrewyng/openworker</strong> — L&rsquo;assistant IA de bureau de l&rsquo;équipe d&rsquo;Andrew Ng : un collègue IA pour le travail quotidien, avec votre propre modèle ou Ollama en local ; plus un SDK de harnais d&rsquo;agents pour créer vos propres applications d&rsquo;agents. +2,909 étoiles cette semaine, 23,199 au total
+   https://github.com/andrewyng/openworker</li>
+<li><strong>BitterSecurity/Decepticon</strong> — Agent de piratage autonome pour les équipes red team. +3,337 étoiles cette semaine, 11,032 au total
+   https://github.com/BitterSecurity/Decepticon</li>
+<li><strong>jundot/omlx</strong> — Serveur d&rsquo;inférence LLM pour Apple Silicon : batching continu et cache SSD, géré depuis la barre de menus de macOS. +1,179 étoiles cette semaine, 25,479 au total
+   https://github.com/jundot/omlx</li>
+<li><strong>langbot-app/LangBot</strong> — Des agents IA qui travaillent dans vos conversations : workflows, agents, orchestration de base de connaissances et système de plugins, pour Discord / Slack / Telegram / WeChat et plus. +1,916 étoiles cette semaine, 23,014 au total
+   https://github.com/langbot-app/LangBot</li>
+<li><strong>unslothai/unsloth</strong> — Une interface locale pour exécuter et entraîner des LLM et des modèles de diffusion : GGUF, MLX, Qwen4, DeepSeek-V4.1 et plus. +2,496 étoiles cette semaine, 83,405 au total
+   https://github.com/unslothai/unsloth</li>
+</ol>
+<p>Aussi à noter : hindsightai/hindsight (mémoire d&rsquo;agent, environ +4,5k cette semaine selon un comptage tiers, environ 70,4k au total), microsoft/agent-framework (cadre pour créer, orchestrer et déployer des agents IA), karpathy/autoresearch (des agents qui mènent des recherches automatiquement sur un seul GPU), google-gemini/gemini-skills, RinDig/icm-architect (environ +3,6k cette semaine selon un comptage tiers), figma/mcp-server-guide, forcedotcom/sf-skills (collection de compétences d&rsquo;agents de Salesforce). Selon un comptage tiers, microsoft/FreeHand (environ +6,2k cette semaine) est l&rsquo;un des projets Python qui progressent le plus cette semaine, mais il ne figure pas dans le top 16 du classement Python officiel.</p>
+<hr />
+<h2>3. TypeScript / Frontend et outils d&rsquo;agents Top 5</h2>
+<ol>
+<li><strong>thesysdev/openui</strong> — Le standard ouvert de l&rsquo;UI générative (seulement dans « aussi à noter » la semaine dernière ; cette semaine numéro un TypeScript et 3e au général). +5,893 étoiles cette semaine, 22,767 au total
+   https://github.com/thesysdev/openui</li>
+<li><strong>Infisical/infisical</strong> — Plateforme open source pour sécuriser les secrets, les certificats, les accès et les agents IA. +2,610 étoiles cette semaine, 33,769 au total
+   https://github.com/Infisical/infisical</li>
+<li><strong>ArnasDon/wacrm</strong> — Modèle de CRM auto-hébergeable pour WhatsApp : boîte de réception partagée, contacts, pipelines de vente, diffusions et automatisations sans code. +1,372 étoiles cette semaine, 4,397 au total
+   https://github.com/ArnasDon/wacrm</li>
+<li><strong>stablyai/orca</strong> — Plateforme pour gérer une flotte d&rsquo;agents de programmation, avec vos propres abonnements (la plus forte progression réelle de la semaine, +18,651). +18,651 étoiles cette semaine, 175,739 au total
+   https://github.com/stablyai/orca</li>
+<li><strong>PurpleDoubleD/locally-uncensored</strong> — Studio IA local tout-en-un pour le bureau : chat, génération d&rsquo;images et de vidéos, et agent de programmation dans une seule application gratuite et open source. Ni Docker, ni terminal, ni cloud requis. +2,244 étoiles cette semaine, 7,981 au total
+   https://github.com/PurpleDoubleD/locally-uncensored</li>
+</ol>
+<p>Aussi à noter : cursor/plugins (5e TypeScript la semaine dernière, sorti du top 5 cette semaine), honojs/hono, ahmedkhaleel2004/gitdiagram (visualiser n&rsquo;importe quelle base de code GitHub sous forme de diagrammes d&rsquo;architecture), ruvnet/ruflo (harnais d&rsquo;agents multi-joueurs), koala73/worldmonitor (tableau de bord open source de renseignement mondial en temps réel). Par étoiles gagnées selon un comptage tiers : pingdotgg/t3code (environ +4,7k cette semaine) n&rsquo;entre pas dans le top 5 officiel.</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<ol>
+<li><strong>jackwener/OpenCLI</strong> — Faites de n&rsquo;importe quel site web votre CLI : automatisez votre Chrome connecté pour les agents IA, avec plus de 170 adaptateurs de sites intégrés + des primitives de navigateur générales. +1,540 étoiles cette semaine, 33,165 au total
+   https://github.com/jackwener/OpenCLI</li>
+<li><strong>mksglu/context-mode</strong> — Plugin gratuit et local qui garde les sorties d&rsquo;outils hors de la fenêtre de contexte de votre agent de programmation : bac à sable et recherche plein texte SQLite, avec 99 % d&rsquo;octets en moins dans le contexte selon l&rsquo;auteur. +1,091 étoiles cette semaine, 36,772 au total
+   https://github.com/mksglu/context-mode</li>
+<li><strong>tt-a1i/archify</strong> — Transformez une idée, un plan ou une base de code en diagramme interactif ou en réponse d&rsquo;une page : 10 types de diagrammes, diagnostic d&rsquo;architecture, vidéo narrative et visite guidée de PR ; une compétence d&rsquo;agent pour Claude Code et plus. +4,584 étoiles cette semaine, 107,930 au total
+   https://github.com/tt-a1i/archify</li>
+<li><strong>prettier/prettier</strong> — Un formateur de code qui a ses opinions. +351 étoiles cette semaine, 52,809 au total
+   https://github.com/prettier/prettier</li>
+<li><strong>affaan-m/ECC</strong> — Système d&rsquo;optimisation des performances des harnais d&rsquo;agents : compétences, instincts, mémoire, sécurité et développement axé sur la recherche (la plus forte progression réelle du classement JavaScript cette semaine). +5,302 étoiles cette semaine, 321,347 au total
+   https://github.com/affaan-m/ECC</li>
+</ol>
+<p>Aussi à noter : DietrichGebert/ponytail (la plus forte progression réelle du classement JavaScript la semaine dernière, environ +2,6k cette semaine selon un comptage tiers, environ 209,0k au total), coreyhaines31/marketingskills (compétences marketing pour Claude Code), eslint/eslint, chartjs/Chart.js (2e JavaScript la semaine dernière).</p>
+<hr />
+<h2>5. Rust / Outils système Top 5</h2>
+<p><em>magnitude conserve la première place du classement Rust ; rustdesk est 5e pour la deuxième semaine consécutive</em></p>
+<ol>
+<li><strong>magnitudedev/magnitude</strong> — Moteur d&rsquo;inférence open source : répartit les modèles entre GPU, mémoire et SSD pour tourner sur des Mac et PC ordinaires, compatible Apple Silicon, NVIDIA, AMD, Intel ou simple CPU (numéro un Rust la semaine dernière, numéro un au général cette semaine). +6,347 étoiles cette semaine, 17,557 au total
+   https://github.com/magnitudedev/magnitude</li>
+<li><strong>dmtrKovalenko/fframes</strong> — Un cadre de rendu vidéo programmatique qui est vraiment rapide. +1,789 étoiles cette semaine, 6,777 au total
+   https://github.com/dmtrKovalenko/fframes</li>
+<li><strong>laravel/rust-framework</strong> — Le framework Laravel en Rust : un framework web full-stack pour les applications ambitieuses. +349 étoiles cette semaine, 1,287 au total
+   https://github.com/laravel/rust-framework</li>
+<li><strong>grapedjuice/ytm-rs</strong> — Une application de bureau YouTube Music rapide et native : Windows, macOS et Linux, écrite en Rust, sans Electron, paroles de karaoké synchronisées, 30 thèmes. +1,507 étoiles cette semaine, 4,310 au total
+   https://github.com/grapedjuice/ytm-rs</li>
+<li><strong>rustdesk/rustdesk</strong> — Application de bureau à distance open source, alternative auto-hébergée à TeamViewer (5e pour la deuxième semaine consécutive). +1,575 étoiles cette semaine, 134,684 au total
+   https://github.com/rustdesk/rustdesk</li>
+</ol>
+<p>Aussi à noter : flectar/mail (client de messagerie natif conçu dès le départ pour la vitesse), trycua/cua (pilotes et bacs à sable open source pour le computer-use 2.0), google/comprehensive-rust (le cours Rust utilisé par l&rsquo;équipe Android de Google), zed-industries/gpui (cadre d&rsquo;interface utilisateur accéléré par GPU pour Rust), vectordotdev/vector.</p>
+<hr />
+<h2>6. Go / Cloud natif et services IA Top 5</h2>
+<p><em>Un top 5 entièrement différent de la semaine dernière : le top 5 de la semaine dernière (agentmesh, gortex, tailcat, grafana, netdata) a entièrement disparu ; le classement Go est calme dans l&rsquo;ensemble cette semaine — le numéro un n&rsquo;a gagné que 235 étoiles dans la semaine</em></p>
+<ol>
+<li><strong>fluxcd/flux2</strong> — Solution ouverte et extensible de livraison continue pour Kubernetes, pilotée par la boîte à outils GitOps. +235 étoiles cette semaine, 8,791 au total
+   https://github.com/fluxcd/flux2</li>
+<li><strong>rancher/rancher</strong> — Plateforme complète de gestion de conteneurs. +350 étoiles cette semaine, 26,437 au total
+   https://github.com/rancher/rancher</li>
+<li><strong>GopeedLab/gopeed</strong> — Gestionnaire de téléchargement rapide et moderne : HTTP, BitTorrent, Magnet, HLS, FTP et ed2k, multiplateforme, construit avec Golang et Flutter. +984 étoiles cette semaine, 29,668 au total
+   https://github.com/GopeedLab/gopeed</li>
+<li><strong>avelino/awesome-go</strong> — Une liste sélectionnée de frameworks, bibliothèques et logiciels Go remarquables (la plus forte progression réelle du classement Go cette semaine). +1,617 étoiles cette semaine, 199,036 au total
+   https://github.com/avelino/awesome-go</li>
+<li><strong>istio/istio</strong> — Connecter, sécuriser, contrôler et observer les services. +39 étoiles cette semaine, 38,582 au total
+   https://github.com/istio/istio</li>
+</ol>
+<p>Aussi à noter : ollama/ollama, helm/helm, grafana/loki, goharbor/harbor, derailed/k9s, syncthing/syncthing, hashicorp/terraform, FiloSottile/age — au-delà du top 5, le classement Go de cette semaine est surtout composé de projets cloud natifs établis qui font leur retour.</p>
+<hr />
+<h2>7. Java / Android et rétro-ingénierie Top 5</h2>
+<p><em>Un top 5 entièrement différent de la semaine dernière : du top 5 de la semaine dernière (kafka, Telegram-Android, PixelBoard, exteraGram, spring-ai-alibaba), seul Telegram-Android reste dans le top 5, passant de la 2e à la 4e place ; kafka tombe à la 8e place ; le classement Java est le plus calme cette semaine — le numéro un n&rsquo;a gagné que 19 étoiles dans la semaine</em></p>
+<ol>
+<li><strong>apache/cassandra</strong> — Base de données distribuée transactionnelle open source : extensibilité linéaire et tolérance aux pannes éprouvée. +19 étoiles cette semaine, 10,190 au total
+   https://github.com/apache/cassandra</li>
+<li><strong>libgdx/libgdx</strong> — Cadre de développement de jeux Java pour bureau / Android / HTML5 / iOS. +35 étoiles cette semaine, 25,607 au total
+   https://github.com/libgdx/libgdx</li>
+<li><strong>NotHarshhaa/DevOps-Projects</strong> — Des projets DevOps concrets, du débutant à l&rsquo;avancé : AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins et plus, avec un apprentissage pratique étape par étape. +79 étoiles cette semaine, 5,745 au total
+   https://github.com/NotHarshhaa/DevOps-Projects</li>
+<li><strong>TelegramMessenger/Telegram-Android</strong> — Le code source de Telegram pour Android (2e du classement Java la semaine dernière). +122 étoiles cette semaine, 30,626 au total
+   https://github.com/TelegramMessenger/Telegram-Android</li>
+<li><strong>elastic/elasticsearch</strong> — Moteur de recherche distribué, RESTful, gratuit et open source (la plus forte progression réelle du classement Java cette semaine). +663 étoiles cette semaine, 79,488 au total
+   https://github.com/elastic/elasticsearch</li>
+</ol>
+<p>Aussi à noter : SeleniumHQ/selenium (6e cette semaine, après le top 5 de la semaine dernière), apache/kafka (numéro un Java la semaine dernière, 8e cette semaine), PaperMC/Paper, halo-dev/halo, TeamNewPipe/NewPipe, ghorbelhamdi/buddy-android (+65 étoiles cette semaine).</p>
+<hr />
+<h2>4 choix à essayer toi-même, Xtop</h2>
+<p>En lien avec les directions que tu as déjà suivies (outils IA/agents, modèles locaux, MCP) et les projets sur lesquels tu travailles :</p>
+<ol>
+<li><strong>magnitudedev/magnitude</strong> — Un moteur d&rsquo;inférence locale qui répartit les modèles entre GPU, mémoire et SSD ; directement lié à la configuration de LLM local DIY que tu as examinée, numéro un Rust la semaine dernière et numéro un au général cette semaine — regarde comment il fait tourner de grands modèles sur un ordinateur ordinaire</li>
+<li><strong>jesdga95/basalt</strong> — Un moteur d&rsquo;inférence locale optimisé pour NVIDIA Blackwell ; si tu passes un jour à une machine avec un GPU d&rsquo;architecture Blackwell, il vaudra la peine de le comparer avec magnitude</li>
+<li><strong>mksglu/context-mode</strong> — Un plugin local qui garde les sorties d&rsquo;outils hors de la fenêtre de contexte d&rsquo;un agent, avec 99 % d&rsquo;octets en moins dans le contexte selon l&rsquo;auteur ; dans la même ligne que l&rsquo;idée « ne pas laisser les agents se noyer dans les sorties d&rsquo;outils » derrière l&rsquo;ajout de fonctions d&rsquo;agent à ta plateforme de trading</li>
+<li><strong>affaan-m/ECC</strong> — Un système d&rsquo;optimisation des performances des harnais d&rsquo;agents, la plus forte progression réelle du classement JavaScript cette semaine (+5,302) ; son approche par compétences, mémoire et recherche d&rsquo;abord vaut la comparaison avec la conception des compétences pour les agents de ta plateforme de trading</li>
+</ol>
+<hr />
+<h2>Sources des données</h2>
+<ul>
+<li>Classement hebdomadaire officiel GitHub Trending : https://github.com/trending?since=weekly et ses sous-classements par langage (python / typescript / javascript / rust / go / java), vérifié le 2026-12-12 08:00 CST ; les étoiles gagnées dans la semaine proviennent directement de la page officielle elle-même (« N stars this week ») ; le nombre total d&rsquo;étoiles provient de la page officielle, vérifié par sondage avec l&rsquo;API GitHub</li>
+<li>Agrégation hebdomadaire tierce : gittrend.io/weekly/2026-W50 (semaine 50, du 7 au 13 décembre 2026, publié le 2026-12-11 23:33 UTC, fenêtre pas encore terminée), triée par étoiles gagnées ; ses chiffres sont généralement inférieurs à ceux de la page officielle — sert uniquement de recoupement</li>
+<li>Comparaison avec le numéro précédent (2026-12-05) : le top 5 général a de nouveau entièrement changé ; le top 5 Python a entièrement changé (openworker nouveau numéro un) ; en TypeScript, quatre places sur cinq ont changé (seul orca reste dans le top 5, passant de la 2e à la 4e place) ; le top 5 JavaScript a entièrement changé ; en Rust, magnitude reste numéro un et rustdesk est 5e pour la deuxième semaine consécutive, les trois autres places changeant ; les top 5 Go et Java ont entièrement changé et les deux classements sont calmes dans l&rsquo;ensemble ; le thème passe de « renouvellement complet du général + compétences qui deviennent exigeantes + émergence de l&rsquo;écosystème Antigravity » à « l&rsquo;inférence locale prend le contrôle du général + les classements Go et Java se calment »</li>
+</ul>
+<p><em>Remarque : les chiffres de performance annoncés par les projets eux-mêmes (comme la réduction de contexte et la vitesse d&rsquo;inférence) sont les propres benchmarks des projets et n&rsquo;ont pas été reproduits indépendamment ; avant d&rsquo;en adopter un, testez-le à nouveau avec votre propre charge de travail.</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

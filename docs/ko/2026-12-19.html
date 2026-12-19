@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 트렌딩 프로젝트 주간 — 이번 주</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-12-19.html">中文</option><option value="en" data-url="../en/2026-12-19.html">English</option><option value="fr" data-url="../fr/2026-12-19.html">Français</option><option value="ja" data-url="../ja/2026-12-19.html">日本語</option><option value="ko" data-url="2026-12-19.html" selected>한국어</option><option value="es" data-url="../es/2026-12-19.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← 홈</a></p>
+<h1>GitHub 트렌딩 프로젝트 주간 — 이번 주</h1>
+<p><strong>기간:</strong> 2026-12-13 ~ 2026-12-19 (GitHub Trending <code>since=weekly</code>)
+<strong>확인 시간:</strong> 2026-12-19 08:00 CST (Asia/Shanghai)
+<strong>집계 방법:</strong> 순위는 GitHub 공식 Trending 주간 차트의 표시 순서를 따릅니다. 이번 주 스타 증가 수와 총 스타 수는 공식 차트 페이지 자체에서 직접 가져왔습니다(페이지에 표시되는 &ldquo;N stars this week&rdquo;, 2026-12-18 23:58~23:59 UTC에 브라우저로 직접 읽고, 프로젝트 이름과 설명은 페이지 텍스트 추출로 교차 확인). 같은 프로젝트라도 차트에 따라 숫자가 약간 다릅니다(추출 시점이 달라 숫자가 실시간으로 바뀜): Decepticon은 전체 총 19,970 / Python 차트 19,971, Hentai-Park는 전체 19,870 / TS 차트 19,872, Argus는 전체 26,081 / Rust 차트 26,082, magnitude는 전체 22,328 / Rust 차트 22,330, cinetic은 전체 이번 주 +1,093 / TS 차트 +1,599입니다. 각 섹션은 해당 차트 자체의 숫자를 사용합니다.</p>
+<hr />
+<h2>이번 주 총정리</h2>
+<p>이번 주의 주제는 <strong>에이전트 스킬과 플러그인이 차트를 전면 장악하고, 레드팀 에이전트가 전체 1위에 오른 것</strong>입니다.</p>
+<ol>
+<li><strong>전체 Top 5 중 네 자리가 교체</strong> — 지난주 Top 5(magnitude, basalt, openui, Strata, openworker)가 모두 Top 5에서 탈락했고, magnitude는 전체 10위로 물러났습니다. 새로 1위에 오른 것은 BitterSecurity/Decepticon(지난주 Python 차트 2위)이며, 그 뒤를 성인 콘텐츠 통합 클라이언트 twobirdsfly/Hentai-Park, mksglu/context-mode(지난주 JS 차트 2위), openai/plugins, langbot-app/LangBot(지난주 Python 차트 4위)이 이었습니다.</li>
+<li><strong>이번 주 실질 최대 스타 증가는 여전히 orca</strong> — stablyai/orca는 이번 주 +19,640 스타, 총 194,440개를 기록했지만 TS 차트에서는 4위에 그쳤습니다. 증가 수 2위와 3위는 Hentai-Park(+13,305)와 Ray-lea/Argus(+11,560)이며, heygen-com/hyperframes는 +11,441로 TS 차트 12위에 머물러, 공식 순위가 단순 증가 수 순이 아니라는 점이 다시 확인됐습니다.</li>
+<li><strong>스킬/플러그인이 각 차트의 공통 주제</strong> — openai/plugins(전체 4위), google-gemini/gemini-skills, forcedotcom/sf-skills, KKKKhazix/khazix-skills, openai/skills, cloudflare/security-audit-skill, amElnagdy/delegate-skills가 각 언어 차트 상위에 동시에 등장했습니다. 에이전트 생태계가 &ldquo;프레임워크&rdquo;에서 &ldquo;설치 가능한 스킬 패키지&rdquo;로 옮겨가고 있습니다.</li>
+<li><strong>로컬 추론 열기는 식었지만 퇴장하지는 않음</strong> — magnitude는 이번 주에도 +5,835 스타, 총 22,328개(지난주 17,557)를 기록하며 Rust 차트 3위로 물러났습니다. basalt와 Strata는 전체 Top 12에서 탈락했고, Rust 차트의 새 1위는 Windows 작업 관리자 Argus(+11,560)입니다.</li>
+<li><strong>Go 차트는 조용함에서 뜨거움으로, Java 차트는 여전히 조용</strong> — 지난주 Go 차트 1위는 일주일에 고작 +235 스타였지만, 이번 주 BaaRai/ARTEX는 일주일에 +8,634 스타로 1위에 올랐습니다. Java 차트 1위 microg/GmsCore는 이번 주 고작 +129 스타이며, Top 5 중 실질 최대 증가는 termux-app(+606)입니다.</li>
+</ol>
+<hr />
+<h2>1. 전체 Top 5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>프로젝트</th>
+<th>언어</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>BitterSecurity/Decepticon</td>
+<td>Python</td>
+<td>레드팀용 자율 해킹 에이전트. 이번 주 +8,324 스타, 총 19,970</td>
+</tr>
+<tr>
+<td>2</td>
+<td>twobirdsfly/Hentai-Park</td>
+<td>TypeScript</td>
+<td>크로스 플랫폼 성인 콘텐츠 통합 클라이언트: 화집, 동영상, 오디오, 소설과 게임 자료, 통합 검색, 구독 업데이트 추적, 오프라인 다운로드와 개인정보 보호. 이번 주 +13,305 스타, 총 19,870</td>
+</tr>
+<tr>
+<td>3</td>
+<td>mksglu/context-mode</td>
+<td>JavaScript</td>
+<td>무료 로컬 플러그인: 도구 출력을 코딩 에이전트의 컨텍스트 창 밖으로 차단합니다. 샌드박스와 SQLite 전문 검색으로 컨텍스트 사용량을 99% 줄인다고 합니다. 이번 주 +6,461 스타, 총 42,505</td>
+</tr>
+<tr>
+<td>4</td>
+<td>openai/plugins</td>
+<td>JavaScript</td>
+<td>OpenAI 공식 플러그인 모음. 이번 주 +2,209 스타, 총 11,991</td>
+</tr>
+<tr>
+<td>5</td>
+<td>langbot-app/LangBot</td>
+<td>Python</td>
+<td>채팅 안에서 일하는 AI 에이전트: 워크플로, 에이전트, 지식 베이스 편성, 플러그인 시스템. Discord / Slack / Telegram / WeChat 등을 지원합니다. 이번 주 +4,378 스타, 총 25,829</td>
+</tr>
+</tbody>
+</table></div>
+<p>바로 뒤: Ray-lea/Argus(이번 주 +11,560), zed-industries/gpui(이번 주 +3,244), shanraisshan/claude-code-best-practice(이번 주 +2,256, 총 73,545), PathOfBuildingCommunity/PathOfBuilding-PoE2(이번 주 +307), magnitudedev/magnitude(지난주 전체 1위, 이번 주 10위, +5,835), koala73/worldmonitor(이번 주 +3,418, 총 95,590), NousResearch/hermes-agent(이번 주 +4,257, 총 274,265).</p>
+<p>프로젝트 링크:
+- https://github.com/BitterSecurity/Decepticon
+- https://github.com/twobirdsfly/Hentai-Park
+- https://github.com/mksglu/context-mode
+- https://github.com/openai/plugins
+- https://github.com/langbot-app/LangBot</p>
+<hr />
+<h2>2. Python / AI와 데이터 Top 5</h2>
+<ol>
+<li><strong>BitterSecurity/Decepticon</strong> — 레드팀용 자율 해킹 에이전트(지난주 Python 차트 2위, 이번 주 Python 차트와 전체 1위). 이번 주 +8,324 스타, 총 19,971
+   https://github.com/BitterSecurity/Decepticon</li>
+<li><strong>langbot-app/LangBot</strong> — 채팅 안에서 일하는 AI 에이전트: 워크플로, 에이전트, 지식 베이스 편성, 플러그인 시스템. Discord / Slack / Telegram / WeChat / Feishu / DingTalk 등을 지원합니다(지난주 4위). 이번 주 +4,378 스타, 총 25,829
+   https://github.com/langbot-app/LangBot</li>
+<li><strong>NousResearch/hermes-agent</strong> — &ldquo;당신과 함께 성장하는 에이전트&rdquo;. 이번 주 +4,257 스타, 총 274,265
+   https://github.com/NousResearch/hermes-agent</li>
+<li><strong>shiyu-coder/Kronos</strong> — 금융 시장 언어를 위한 파운데이션 모델: 캔들 차트 등 시장 데이터를 언어처럼 모델링합니다. 이번 주 +1,358 스타, 총 50,145
+   https://github.com/shiyu-coder/Kronos</li>
+<li><strong>google-gemini/gemini-skills</strong> — Gemini API, SDK와 모델/에이전트 상호작용을 위한 공식 스킬 패키지. 이번 주 +570 스타, 총 6,566
+   https://github.com/google-gemini/gemini-skills</li>
+</ol>
+<p>주목할 만한 그 외: forcedotcom/sf-skills(Salesforce의 에이전트 스킬 모음, 이번 주 +506), future-agi/future-agi(AI 에이전트를 평가하고 개선하는 오픈소스 플랫폼, 이번 주 +684), KKKKhazix/khazix-skills(중국어 AI Skills 모음, 이번 주 +952), RinDig/icm-architect(폴더 구조로 에이전트 시스템을 설계하는 스킬, 이번 주 +2,355), hindsightai/hindsight(학습하는 에이전트 메모리, 이번 주 +6,103으로 Python 차트 실질 증가 2위), openai/skills(Codex 스킬 카탈로그, 이번 주 +1,025), commaai/openpilot(로봇 운영체제, 300개 이상 차종의 운전자 보조 업그레이드, 이번 주 +1,275). 지난주 Python 차트 1위 andrewyng/openworker, 3위 jundot/omlx, 5위 unslothai/unsloth는 이번 주 Top 5에서 탈락했습니다(unsloth는 여전히 차트 후반부에 있습니다).</p>
+<hr />
+<h2>3. TypeScript / 프론트엔드와 에이전트 도구 Top 5</h2>
+<ol>
+<li><strong>twobirdsfly/Hentai-Park</strong> — 크로스 플랫폼 성인 콘텐츠 통합 클라이언트: 통합 검색, 순위, 읽기/재생, 구독 업데이트 추적, 오프라인 다운로드와 개인정보 보호(이번 주 TS 차트 실질 증가 2위). 이번 주 +13,305 스타, 총 19,872
+   https://github.com/twobirdsfly/Hentai-Park</li>
+<li><strong>koala73/worldmonitor</strong> — 오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API와 MCP 서버 포함: 지정학적 충돌, 해운 요충지, 시장과 국가 리스크(지난주에는 &ldquo;주목할 만한 그 외&rdquo;에 있었습니다). 이번 주 +3,418 스타, 총 95,590
+   https://github.com/koala73/worldmonitor</li>
+<li><strong>Leonxlnx/cinetic</strong> — 코드로 영화 같은 출시 영상과 모션 디자인을 제작하며, 코딩 에이전트가 감독합니다. 이번 주 +1,599 스타, 총 3,990
+   https://github.com/Leonxlnx/cinetic</li>
+<li><strong>stablyai/orca</strong> — 프로그래밍 에이전트 팀을 통합 관리하는 플랫폼으로, 자신의 구독으로 실행하며 데스크톱, 모바일, 원격 런타임을 지원합니다(이번 주 실질 최대 증가, +19,640. 2주 연속 TS 차트 4위). 이번 주 +19,640 스타, 총 194,440
+   https://github.com/stablyai/orca</li>
+<li><strong>MiniMax-AI/minimax-code</strong> — MiniMax의 코딩 에이전트: 비용과 주의력 제약 안에서 지능을 전달합니다. 이번 주 +940 스타, 총 3,895
+   https://github.com/MiniMax-AI/minimax-code</li>
+</ol>
+<p>주목할 만한 그 외: monid-ai/monid(에이전트 도구용 OpenRouter, 이번 주 +605), PurpleDoubleD/locally-uncensored(지난주 TS 차트 5위, 이번 주 7위, +2,708), KeygraphHQ/shannon(AI 침투 테스트, 이번 주 +1,898), garrytan/gstack(에이전트가 쓴 코드를 신뢰할 수 있게: 리뷰, QA와 파괴적 명령 방지, 이번 주 +1,392), ArnasDon/wacrm(지난주 TS 차트 3위, 이번 주 10위, +692), davidondrej/cloudroom(어떤 하네스든 위한 클라우드 에이전트, 이번 주 +341), heygen-com/hyperframes(오픈소스 AI 동영상 편집기, 이번 주 +11,441, TS 차트 12위). 지난주 TS 차트 1위 thesysdev/openui와 2위 Infisical/infisical은 이번 주 Top 5에서 탈락했습니다.</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<ol>
+<li><strong>mksglu/context-mode</strong> — 무료 로컬 플러그인: 도구 출력을 코딩 에이전트의 컨텍스트 창 밖으로 차단합니다. 샌드박스와 SQLite 전문 검색으로 컨텍스트 사용량을 99% 줄인다고 하며, 텔레메트리가 없습니다(지난주 JS 차트 2위, 이번 주 JS 차트 1위, 전체 3위). 이번 주 +6,461 스타, 총 42,505
+   https://github.com/mksglu/context-mode</li>
+<li><strong>openai/plugins</strong> — OpenAI 공식 플러그인 모음. 이번 주 +2,209 스타, 총 11,991
+   https://github.com/openai/plugins</li>
+<li><strong>DietrichGebert/ponytail</strong> — AI 에이전트가 팀에서 가장 게으른 시니어 개발자처럼 생각하게 합니다: 가장 좋은 코드는 쓸 필요가 없는 코드입니다. 이번 주 +7,133 스타, 총 216,016
+   https://github.com/DietrichGebert/ponytail</li>
+<li><strong>tt-a1i/archify</strong> — 아이디어, 계획, 코드베이스를 인터랙티브 다이어그램이나 한 페이지짜리 답변으로 변환: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 영상과 PR 둘러보기(지난주 JS 차트 3위). 이번 주 +4,605 스타, 총 112,151
+   https://github.com/tt-a1i/archify</li>
+<li><strong>cloudflare/security-audit-skill</strong> — 코딩 에이전트를 위한 다단계 보안 감사 스킬: 독립 검증, 기계가 읽을 수 있는 감사 결과. 이번 주 +4,492 스타, 총 88,796
+   https://github.com/cloudflare/security-audit-skill</li>
+</ol>
+<p>주목할 만한 그 외: amElnagdy/delegate-skills(코딩 작업을 다른 에이전트 CLI에 위임하는 스킬, 이번 주 +135), serhii-londar/open-source-mac-os-apps(macOS 오픈소스 앱 목록, 이번 주 +436), is-a-dev/register(무료 .is-a.dev 서브도메인, 이번 주 +143), juliangarnier/anime(JavaScript 애니메이션 엔진, 이번 주 +429), mozilla-firefox/firefox(이번 주 +91), maboloshi/github-chinese(GitHub 중국어화 플러그인, 이번 주 +941). 지난주 JS 차트 1위 jackwener/OpenCLI와 5위 affaan-m/ECC는 이번 주 Top 5에서 탈락했습니다.</p>
+<hr />
+<h2>5. Rust / 시스템 도구 Top 5</h2>
+<ol>
+<li><strong>Ray-lea/Argus</strong> — Rust + GPUI Kit로 작성한 현대적인 Windows 작업 관리자(이번 주 Rust 차트 실질 최대 증가). 이번 주 +11,560 스타, 총 26,082
+   https://github.com/Ray-lea/Argus</li>
+<li><strong>zed-industries/gpui</strong> — GPU 가속 Rust UI 프레임워크로, 즉시 모드와 유지 모드를 융합했습니다. 이번 주 +3,244 스타, 총 7,760
+   https://github.com/zed-industries/gpui</li>
+<li><strong>magnitudedev/magnitude</strong> — 오픈소스 추론 엔진: 모델을 GPU, 메모리, SSD에 분산시켜 일반 Mac과 PC에서 실행합니다(지난주 Rust 차트와 전체 동시 1위, 이번 주 Rust 3위, 전체 10위). 이번 주 +5,835 스타, 총 22,330
+   https://github.com/magnitudedev/magnitude</li>
+<li><strong>horizon-rust/horizon</strong> — Rust로 다시 작성한 Minecraft 26.3. 이번 주 +3,221 스타, 총 15,250
+   https://github.com/horizon-rust/horizon</li>
+<li><strong>AlexsJones/llmfit</strong> — 수백 개 모델과 제공업체 중에서, 명령 하나로 당신의 하드웨어에서 돌아가는 LLM을 찾아줍니다. 이번 주 +1,757 스타, 총 41,554
+   https://github.com/AlexsJones/llmfit</li>
+</ol>
+<p>주목할 만한 그 외: flectar/mail(지난주 &ldquo;주목할 만한 그 외&rdquo;에 있었고 이번 주 6위, +1,178), openai/codex(터미널 안의 코딩 에이전트, 이번 주 +1,223), longbridge/gpui-kit(GPUI 크로스 플랫폼 데스크톱 컴포넌트 라이브러리, 이번 주 +1,068), cube-js/cube(AI, BI와 임베디드 분석을 위한 시맨틱 레이어, 이번 주 +81), GeorgeXie2333/usque-app(비공식 Cloudflare WARP 클라이언트, 이번 주 +949). 지난주 Rust 차트 2위 dmtrKovalenko/fframes와 5위 rustdesk/rustdesk는 이번 주 Top 5에서 탈락했습니다.</p>
+<hr />
+<h2>6. Go / 클라우드 네이티브와 AI 서비스 Top 5</h2>
+<p><em>지난주와 완전히 다른 Top 5이며, 전반적으로 조용함에서 뜨거움으로 바뀌었습니다: 지난주 Go 차트 1위 flux2는 일주일에 고작 +235 스타였지만, 이번 주 1위 ARTEX는 일주일에 +8,634 스타입니다</em></p>
+<ol>
+<li><strong>BaaRai/ARTEX</strong> — AI 자율 침투 테스트 시스템: 셀프 호스팅, 모델 무관, 증거 기반 감사 결과(Autumn-27/ARTEX의 커뮤니티 후속, AGPL-3.0). 이번 주 +8,634 스타, 총 46,163
+   https://github.com/BaaRai/ARTEX</li>
+<li><strong>HelixDB/helix-foundry</strong> — 회사 데이터에 연결해 에이전트가 그 위에 온톨로지(ontology)를 초안으로 만들고, HelixDB에 불러와 탐색하고 질문할 수 있는 그래프로 만듭니다. 이번 주 +324 스타, 총 2,718
+   https://github.com/HelixDB/helix-foundry</li>
+<li><strong>weave-os/router</strong> — 에이전트 시스템을 위한 모델 라우터: 50ms 안에 각 프롬프트를 적합한 모델로 라우팅하며, 엔드포인트만 바꾸면 비용을 40–70% 절감할 수 있다고 합니다. 이번 주 +710 스타, 총 6,515
+   https://github.com/weave-os/router</li>
+<li><strong>gofiber/fiber</strong> — Express에서 영감을 받은 Go 웹 프레임워크. 이번 주 +535 스타, 총 41,094
+   https://github.com/gofiber/fiber</li>
+<li><strong>abhinavxd/libredesk</strong> — 오픈소스 셀프 호스팅 고객 지원 데스크, 단일 바이너리, Intercom / Zendesk / Chatwoot의 가벼운 대안. 이번 주 +2,122 스타, 총 5,443
+   https://github.com/abhinavxd/libredesk</li>
+</ol>
+<p>주목할 만한 그 외: sundowndev/phoneinfoga(전화번호 정보 수집 프레임워크, 이번 주 +182), aquasecurity/trivy(컨테이너와 코드 취약점 스캔, 이번 주 +603), pocket-id/pocket-id(passkey를 지원하는 OIDC/OAuth 2.0 제공업체, 이번 주 +396), d2lang/d2(텍스트를 다이어그램으로 바꾸는 스크립트 언어, 이번 주 +160), vshulcz/deja-vu(코딩 에이전트를 위한 클라우드 없는 로컬 메모리, 이번 주 +164), superplanehq/superplane(자신만의 소프트웨어 공장을 구축하는 워크플로 엔진, 이번 주 +239). 지난주 Go 차트 Top 5(flux2, rancher, gopeed, awesome-go, istio)는 이번 주 모두 Top 5에서 탈락했습니다.</p>
+<hr />
+<h2>7. Java / Android와 리버스 엔지니어링 Top 5</h2>
+<p><em>지난주와 완전히 다른 Top 5이며, 전반적으로 여전히 조용합니다: 1위도 일주일에 고작 129 스타 증가했습니다</em></p>
+<ol>
+<li><strong>microg/GmsCore</strong> — Google Play 서비스의 자유 구현. 이번 주 +129 스타, 총 15,801
+   https://github.com/microg/GmsCore</li>
+<li><strong>hxreborn/morphe-patches</strong> — Viber, BeReal, MovieBox, Proton 앱, TeraBox 등 200개 이상 앱을 위한 Android 패치: AMOLED 테마, 광고 제거와 프리미엄 잠금 해제. 이번 주 +145 스타, 총 773
+   https://github.com/hxreborn/morphe-patches</li>
+<li><strong>zalexdev/strykerapp</strong> — Android 기기에서 침투 테스트를 수행하는 도구. 이번 주 +172 스타, 총 2,462
+   https://github.com/zalexdev/strykerapp</li>
+<li><strong>PaperMC/Paper</strong> — 고성능 Minecraft 서버로, 게임플레이와 메커니즘 불일치를 수정합니다(지난주에는 &ldquo;주목할 만한 그 외&rdquo;에 있었습니다). 이번 주 +38 스타, 총 12,909
+   https://github.com/PaperMC/Paper</li>
+<li><strong>termux/termux-app</strong> — 패키지로 확장할 수 있는 Android 터미널 에뮬레이터(이번 주 Java 차트 실질 최대 증가). 이번 주 +606 스타, 총 67,347
+   https://github.com/termux/termux-app</li>
+</ol>
+<p>주목할 만한 그 외: unitycatalog/unitycatalog(데이터와 AI를 위한 개방형 멀티모달 카탈로그, 이번 주 +181), OpenRefine/OpenRefine(지저분한 데이터를 처리하는 도구, 이번 주 +66), camunda/camunda(에이전트 편성 플랫폼, 이번 주 +13), iluwatar/java-design-patterns(이번 주 +92), keycloak/keycloak(오픈소스 신원 및 접근 관리, 이번 주 +116), ghorbelhamdi/buddy-android(플로팅 버블 속 Android AI 어시스턴트, 이번 주 +115). 지난주 Java 차트 Top 5(cassandra, libgdx, DevOps-Projects, Telegram-Android, elasticsearch)는 이번 주 모두 Top 5에서 탈락했습니다.</p>
+<hr />
+<h2>Xtop이 직접 써볼 만한 4가지</h2>
+<p>그동안 스타해 온 방향(AI/에이전트 도구, 로컬 모델, MCP)과 진행 중인 프로젝트를 고려하면:</p>
+<ol>
+<li><strong>shiyu-coder/Kronos</strong> — 금융 시장 데이터를 언어처럼 모델링하는 파운데이션 모델. 당신의 트레이딩 플랫폼, 암호화폐와 미국 주식 시세 분석과 직접 관련이 있으니, 캔들 시퀀스를 어떻게 모델링하는지 살펴볼 만합니다</li>
+<li><strong>AlexsJones/llmfit</strong> — 명령 하나로 당신의 하드웨어에서 돌아가는 LLM을 찾아줍니다. 예전에 살펴본 DIY 로컬 LLM 구성과 같은 흐름이니, 먼저 이것으로 32B 모델이 목표 구성에 맞는지 확인해 보세요</li>
+<li><strong>mksglu/context-mode</strong> — 도구 출력을 에이전트의 컨텍스트 창 밖으로 차단해 컨텍스트 사용량을 99% 줄인다는 로컬 플러그인으로, 지난주 추천에 있었고 이번 주 전체 3위까지 올랐습니다. 트레이딩 플랫폼에 에이전트 기능을 추가할 때의 &ldquo;에이전트가 도구 출력에 파묻히지 않게 하자&rdquo;는 생각과 같은 방향입니다</li>
+<li><strong>google-gemini/gemini-skills</strong> — Gemini API와 에이전트 상호작용을 위한 공식 스킬 패키지. Phase 3에서 Gemini/DeepSeek API를 사용 중이니, 직접 요청을 작성하는 방식과 비교해 보기 좋습니다</li>
+</ol>
+<hr />
+<h2>데이터 출처</h2>
+<ul>
+<li>GitHub Trending 공식 주간 차트: https://github.com/trending?since=weekly 및 언어별 하위 차트(python / typescript / javascript / rust / go / java), 확인 시간 2026-12-19 08:00 CST. 이번 주 스타 증가 수와 총 스타 수는 공식 차트 페이지 자체에서 직접 가져왔고(&ldquo;N stars this week&rdquo;, 2026-12-18 23:58–23:59 UTC 브라우저 직접 확인), 프로젝트 이름과 설명은 페이지 텍스트 추출로 교차 확인했습니다</li>
+<li>지난 호(2026-12-12)와 비교: 전체 Top 5 중 네 자리가 교체됐습니다(Decepticon, context-mode, LangBot만 지난주 각 언어 차트 Top 5에서 올라왔습니다). Python 차트 Top 5는 Decepticon과 LangBot 두 자리가 남았습니다. TypeScript 차트 Top 5는 orca만 남았습니다(2주 연속 4위). JavaScript 차트 Top 5는 context-mode와 archify 두 자리가 남았습니다. Rust 차트는 magnitude가 1위에서 3위로 물러나고 나머지 네 자리가 교체됐습니다. Go와 Java 차트는 Top 5가 전부 교체됐고, Go는 조용함에서 뜨거움으로, Java는 여전히 조용합니다. 주제는 &ldquo;로컬 추론이 전체 차트 장악 + Go/Java 차트 침체&rdquo;에서 &ldquo;에이전트 스킬과 플러그인이 차트 장악 + 레드팀 에이전트 1위&rdquo;로 바뀌었습니다</li>
+</ul>
+<p><em>참고: 프로젝트 자체가 밝히는 성능 수치(컨텍스트 축소, 비용 절감, 추론 속도 등)는 각 프로젝트의 자체 벤치마크이며 제3자가 재현한 바 없습니다. 도입하기 전에 자신의 워크로드로 다시 테스트하는 것을 권장합니다.</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

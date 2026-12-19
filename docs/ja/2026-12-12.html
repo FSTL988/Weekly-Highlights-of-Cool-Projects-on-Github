@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub トレンドプロジェクト週報 — 今週</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-12-12.html">中文</option><option value="en" data-url="../en/2026-12-12.html">English</option><option value="fr" data-url="../fr/2026-12-12.html">Français</option><option value="ja" data-url="2026-12-12.html" selected>日本語</option><option value="ko" data-url="../ko/2026-12-12.html">한국어</option><option value="es" data-url="../es/2026-12-12.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← ホーム</a></p>
+<h1>GitHub トレンドプロジェクト週報 — 今週</h1>
+<p><strong>対象期間：</strong> 2026-12-06 〜 2026-12-12（GitHub Trending <code>since=weekly</code>）
+<strong>確認日時：</strong> 2026-12-12 08:00 CST（Asia/Shanghai）
+<strong>集計方法：</strong> 順位は GitHub 公式 Trending 週間ランキングの表示順に準拠。週間スター増加数は公式ランキングページ自体に表示される「N stars this week」をブラウザで直接読んだもの（2026-12-12 00:00 UTC 前後）。総スター数は公式ページの表示で、GitHub API で抜き打ち確認済み（openworker 23,199、basalt 6,102。Strata はページ表示 60,671 に対し API では 60,673、2スターのリアルタイム差）。同じリポジトリでもランキングによって週間増加数がわずかに異なる場合がある（ページ読み込みのタイミングで数字がリアルタイムに変動するため）：magnitude は総合 7,587 / Rust 榜 6,347、openui は総合 5,928 / TypeScript 榜 5,893、openworker は総合 2,919 / Python 榜 2,909。各セクションではその榜自体の数字を使っている。第三者集計 gittrend.io Week 50（2026年12月7日〜13日、2026-12-11 23:33 UTC 公開、集計期間はまだ終了していない）の増加数は公式ページより全体に低め（例：orca は +12.6k、公式では +18,651）で、照合用のみ。</p>
+<hr />
+<h2>今週の総括</h2>
+<p>今週の主軸は <strong>ローカル推論が総合ランキングを制覇：コンシューマー向けハードウェアで動く大規模モデル</strong>。</p>
+<ol>
+<li><strong>総合トップ5が再び総入れ替え</strong> — 先週のトップ5（formal-math、heretic、Claude-BugHunter、autoclip、last30days-skill）はすべて姿を消し、新たな首位は magnitudedev/magnitude（先週 Rust 榜1位）。ローカル推論エンジンの magnitude、basalt、Strata が総合トップ4のうち3席を占めた。</li>
+<li><strong>今週の実質的な最大スター獲得は依然 orca</strong> — stablyai/orca は今週 +18,651スター、総数 175,739 に達したが、TypeScript 榜では4位、総合では12位にとどまる。公式の順位が単なる増加数順ではないことが改めて示された。</li>
+<li><strong>magnitude は1週間でほぼ倍増</strong> — 先週は総数 9,730（Rust 榜1位、+705）だったが、今週は総数 17,557 で総合首位に。Strata は総合4位にいきなり登場（+9,831、総数 60,671）、basalt は総合2位（+3,232）。</li>
+<li><strong>Python 榜トップ5も総入れ替え</strong> — Andrew Ng チームの andrewyng/openworker が新たに首位に。先週の Python トップ5はすべて脱落し、heretic や Claude-BugHunter など先週の話題作は今週どの榜のトップ5にも入らなかった。</li>
+<li><strong>Go 榜と Java 榜は極めて低調</strong> — Go 榜1位の flux2 は今週わずか +235スター、Java 榜1位の cassandra はわずか +19スター。両榜のトップ5はベテランプロジェクトの返り咲きばかりで、実質的な最大増加は awesome-go（+1,617）と elasticsearch（+663）だった。</li>
+</ol>
+<hr />
+<h2>1. 総合トップ5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>プロジェクト</th>
+<th>言語</th>
+<th>説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>magnitudedev/magnitude</td>
+<td>Rust</td>
+<td>オープンソース推論エンジン：モデルを GPU・メモリ・SSD に分散させて実行。今週 +7,587スター、総数 17,557</td>
+</tr>
+<tr>
+<td>2</td>
+<td>jesdga95/basalt</td>
+<td>C++</td>
+<td>NVIDIA Blackwell に最適化されたローカル推論エンジン。今週 +3,232スター、総数 6,102</td>
+</tr>
+<tr>
+<td>3</td>
+<td>thesysdev/openui</td>
+<td>TypeScript</td>
+<td>生成 UI のオープンスタンダード。今週 +5,928スター、総数 22,767</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Niko1221/Strata</td>
+<td>C++</td>
+<td>あらゆるコンシューマーハードウェアで動く大規模 AI モデル：ワンクリックインストール、Intel・AMD・Nvidia・Apple に対応。今週 +9,831スター、総数 60,671</td>
+</tr>
+<tr>
+<td>5</td>
+<td>andrewyng/openworker</td>
+<td>Python</td>
+<td>Andrew Ng チームのデスクトップ AI アシスタント + Agent ハーネス SDK。今週 +2,919スター、総数 23,199</td>
+</tr>
+</tbody>
+</table></div>
+<p>僅差で続く：stablyai/orca（今週 +18,651、今週の実質的な最大スター獲得、総数 175,739）、BitterSecurity/Decepticon（今週 +3,337）、Infisical/infisical（今週 +2,610）、jundot/omlx（今週 +1,179）、langbot-app/LangBot（今週 +1,916）、ArnasDon/wacrm（今週 +1,372）、VoltAgent/awesome-design-md（第三者集計で今週約 +2.9k）。</p>
+<p>プロジェクトリンク：
+- https://github.com/magnitudedev/magnitude
+- https://github.com/jesdga95/basalt
+- https://github.com/thesysdev/openui
+- https://github.com/Niko1221/Strata
+- https://github.com/andrewyng/openworker</p>
+<hr />
+<h2>2. Python / AI・データ トップ5</h2>
+<ol>
+<li><strong>andrewyng/openworker</strong> — Andrew Ng チームのデスクトップ AI アシスタント：日常業務の AI コワーカー。自分のモデルを持ち込むか、ローカルの Ollama で実行可能。Agent アプリを構築するための Agent ハーネス SDK も備える。今週 +2,909スター、総数 23,199
+   https://github.com/andrewyng/openworker</li>
+<li><strong>BitterSecurity/Decepticon</strong> — レッドチーム向け自律ハッキング Agent。今週 +3,337スター、総数 11,032
+   https://github.com/BitterSecurity/Decepticon</li>
+<li><strong>jundot/omlx</strong> — Apple Silicon 向け LLM 推論サーバー：連続バッチ処理と SSD キャッシュ、macOS メニューバーから管理。今週 +1,179スター、総数 25,479
+   https://github.com/jundot/omlx</li>
+<li><strong>langbot-app/LangBot</strong> — チャットの中で働く AI Agent：ワークフロー・Agent・ナレッジベース編成・プラグインシステム。Discord / Slack / Telegram / WeChat などに対応。今週 +1,916スター、総数 23,014
+   https://github.com/langbot-app/LangBot</li>
+<li><strong>unslothai/unsloth</strong> — LLM や拡散モデルをローカルで実行・学習するための UI：GGUF、MLX、Qwen4、DeepSeek-V4.1 などに対応。今週 +2,496スター、総数 83,405
+   https://github.com/unslothai/unsloth</li>
+</ol>
+<p>その他注目：hindsightai/hindsight（Agent メモリ、第三者集計で今週 +4.5k、総数約 70.4k）、microsoft/agent-framework（AI Agent の構築・編成・デプロイのためのフレームワーク）、karpathy/autoresearch（単一 GPU で研究を自動実行する Agent）、google-gemini/gemini-skills、RinDig/icm-architect（第三者集計で今週 +3.6k）、figma/mcp-server-guide、forcedotcom/sf-skills（Salesforce の Agent スキル集）。第三者集計によると、microsoft/FreeHand（今週約 +6.2k）は今週の Python 方面で最もスターを獲得したプロジェクトの一つだが、公式 Python 榜のトップ16には入っていない。</p>
+<hr />
+<h2>3. TypeScript / フロントエンド・Agent ツール トップ5</h2>
+<ol>
+<li><strong>thesysdev/openui</strong> — 生成 UI のオープンスタンダード（先週は「その他注目」止まりだったが、今週は TypeScript 榜1位・総合3位に）。今週 +5,893スター、総数 22,767
+   https://github.com/thesysdev/openui</li>
+<li><strong>Infisical/infisical</strong> — シークレット・証明書・アクセス権・AI Agent を守るオープンソースプラットフォーム。今週 +2,610スター、総数 33,769
+   https://github.com/Infisical/infisical</li>
+<li><strong>ArnasDon/wacrm</strong> — セルフホスト可能な WhatsApp 向け CRM テンプレート：共有受信箱・連絡先・営業パイプライン・配信・ノーコード自動化。今週 +1,372スター、総数 4,397
+   https://github.com/ArnasDon/wacrm</li>
+<li><strong>stablyai/orca</strong> — 自分のサブスクリプションでプログラミング Agent のチームを一元管理するプラットフォーム（今週の実質的な最大スター獲得、+18,651）。今週 +18,651スター、総数 175,739
+   https://github.com/stablyai/orca</li>
+<li><strong>PurpleDoubleD/locally-uncensored</strong> — デスクトップ向けオールインワンのローカル AI スタジオ：チャット・画像と動画の生成・コーディング Agent を1つの無料オープンソースアプリに統合。Docker・ターミナル・クラウドは不要。今週 +2,244スター、総数 7,981
+   https://github.com/PurpleDoubleD/locally-uncensored</li>
+</ol>
+<p>その他注目：cursor/plugins（先週 TypeScript 榜5位、今週はトップ5から脱落）、honojs/hono、ahmedkhaleel2004/gitdiagram（任意の GitHub コードベースをアーキテクチャ図で可視化）、ruvnet/ruflo（マルチプレイヤー Agent ハーネス）、koala73/worldmonitor（オープンソースのリアルタイム世界情勢ダッシュボード）。第三者集計の増加数順では pingdotgg/t3code（今週約 +4.7k）が公式トップ5に入っていない。</p>
+<hr />
+<h2>4. JavaScript トップ5</h2>
+<ol>
+<li><strong>jackwener/OpenCLI</strong> — あらゆるウェブサイトを自分の CLI に：AI Agent のためにログイン済み Chrome を自動化。170以上の組み込みサイトアダプター + 汎用ブラウザプリミティブ。今週 +1,540スター、総数 33,165
+   https://github.com/jackwener/OpenCLI</li>
+<li><strong>mksglu/context-mode</strong> — 無料のローカルプラグイン：ツール出力をコーディング Agent のコンテキストウィンドウから締め出し、サンドボックスと SQLite 全文検索でコンテキスト使用量を 99% 削減するとうたう。今週 +1,091スター、総数 36,772
+   https://github.com/mksglu/context-mode</li>
+<li><strong>tt-a1i/archify</strong> — アイデア・計画・コードベースをインタラクティブな図や1ページの回答に変換：10種類の図、Architecture Diagnosis、ストーリービデオ、PR ウォークスルー。Claude Code などの Agent スキル。今週 +4,584スター、総数 107,930
+   https://github.com/tt-a1i/archify</li>
+<li><strong>prettier/prettier</strong> — 独断的なコードフォーマッター。今週 +351スター、総数 52,809
+   https://github.com/prettier/prettier</li>
+<li><strong>affaan-m/ECC</strong> — Agent ハーネスのパフォーマンス最適化システム：スキル・直感・記憶・セキュリティ・研究優先の開発（今週の JavaScript 榜で実質的な最大スター獲得）。今週 +5,302スター、総数 321,347
+   https://github.com/affaan-m/ECC</li>
+</ol>
+<p>その他注目：DietrichGebert/ponytail（先週の JavaScript 榜で実質的な最大スター獲得、第三者集計で今週約 +2.6k、総数約 209.0k）、coreyhaines31/marketingskills（Claude Code 向けマーケティングスキル）、eslint/eslint、chartjs/Chart.js（先週 JavaScript 榜2位）。</p>
+<hr />
+<h2>5. Rust / システムツール トップ5</h2>
+<p><em>magnitude が Rust 榜1位を維持、rustdesk は2週連続で5位</em></p>
+<ol>
+<li><strong>magnitudedev/magnitude</strong> — オープンソース推論エンジン：モデルを GPU・メモリ・SSD に分散させ、一般的な Mac や PC で実行。Apple Silicon・NVIDIA・AMD・Intel・CPU のみに対応（先週 Rust 榜1位、今週は総合1位）。今週 +6,347スター、総数 17,557
+   https://github.com/magnitudedev/magnitude</li>
+<li><strong>dmtrKovalenko/fframes</strong> — 本当に高速なプログラム式動画レンダリングフレームワーク。今週 +1,789スター、総数 6,777
+   https://github.com/dmtrKovalenko/fframes</li>
+<li><strong>laravel/rust-framework</strong> — Laravel の Rust 実装：野心的なアプリケーション向けフルスタック Web フレームワーク。今週 +349スター、総数 1,287
+   https://github.com/laravel/rust-framework</li>
+<li><strong>grapedjuice/ytm-rs</strong> — 高速ネイティブ YouTube Music デスクトップアプリ：Windows・macOS・Linux、Rust 製、Electron 不使用、同期カラオケ歌詞、30テーマ。今週 +1,507スター、総数 4,310
+   https://github.com/grapedjuice/ytm-rs</li>
+<li><strong>rustdesk/rustdesk</strong> — オープンソースのリモートデスクトップアプリ、セルフホスト可能な TeamViewer 代替品（2週連続で5位）。今週 +1,575スター、総数 134,684
+   https://github.com/rustdesk/rustdesk</li>
+</ol>
+<p>その他注目：flectar/mail（速度のためにゼロから作られたネイティブメールクライアント）、trycua/cua（computer-use 2.0 のオープンソースドライバーとサンドボックス）、google/comprehensive-rust（Google Android チームが使う Rust コース）、zed-industries/gpui（Rust 向け GPU アクセラレーション UI フレームワーク）、vectordotdev/vector。</p>
+<hr />
+<h2>6. Go / クラウドネイティブ・AI サービス トップ5</h2>
+<p><em>先週とはまったく異なるトップ5：先週のトップ5（agentmesh、gortex、tailcat、grafana、netdata）はすべて脱落。今週の Go 榜は全体に低調で、1位でも週間増加はわずか 235スター</em></p>
+<ol>
+<li><strong>fluxcd/flux2</strong> — Kubernetes 向けオープンで拡張可能な継続的デリバリーソリューション、GitOps ツールキット駆動。今週 +235スター、総数 8,791
+   https://github.com/fluxcd/flux2</li>
+<li><strong>rancher/rancher</strong> — 完全なコンテナ管理プラットフォーム。今週 +350スター、総数 26,437
+   https://github.com/rancher/rancher</li>
+<li><strong>GopeedLab/gopeed</strong> — 高速でモダンなダウンローダー：HTTP・BitTorrent・Magnet・HLS・FTP・ed2k、クロスプラットフォーム、Golang + Flutter 製。今週 +984スター、総数 29,668
+   https://github.com/GopeedLab/gopeed</li>
+<li><strong>avelino/awesome-go</strong> — Go のフレームワーク・ライブラリ・ソフトウェアの厳選リスト（今週の Go 榜で実質的な最大スター獲得）。今週 +1,617スター、総数 199,036
+   https://github.com/avelino/awesome-go</li>
+<li><strong>istio/istio</strong> — サービスの接続・保護・制御・観測。今週 +39スター、総数 38,582
+   https://github.com/istio/istio</li>
+</ol>
+<p>その他注目：ollama/ollama、helm/helm、grafana/loki、goharbor/harbor、derailed/k9s、syncthing/syncthing、hashicorp/terraform、FiloSottile/age——今週の Go 榜はトップ5以外ほぼベテランのクラウドネイティブプロジェクトの返り咲き。</p>
+<hr />
+<h2>7. Java / Android・リバースエンジニアリング トップ5</h2>
+<p><em>先週とはまったく異なるトップ5：先週のトップ5（kafka、Telegram-Android、PixelBoard、exteraGram、spring-ai-alibaba）のうちトップ5に残ったのは Telegram-Android のみで、2位から4位に後退。kafka は8位に転落。今週の Java 榜は最も低調で、1位でも週間増加はわずか 19スター</em></p>
+<ol>
+<li><strong>apache/cassandra</strong> — オープンソースのトランザクション型分散データベース：線形の拡張性と実証済みの耐障害性。今週 +19スター、総数 10,190
+   https://github.com/apache/cassandra</li>
+<li><strong>libgdx/libgdx</strong> — デスクトップ / Android / HTML5 / iOS 向け Java ゲーム開発フレームワーク。今週 +35スター、総数 25,607
+   https://github.com/libgdx/libgdx</li>
+<li><strong>NotHarshhaa/DevOps-Projects</strong> — 初心者から上級者までの実践的 DevOps プロジェクト：AWS・Kubernetes・Docker・CI/CD・Terraform・Jenkins など、ハンズオンのステップ式学習。今週 +79スター、総数 5,745
+   https://github.com/NotHarshhaa/DevOps-Projects</li>
+<li><strong>TelegramMessenger/Telegram-Android</strong> — Telegram Android 版のソースコード（先週 Java 榜2位）。今週 +122スター、総数 30,626
+   https://github.com/TelegramMessenger/Telegram-Android</li>
+<li><strong>elastic/elasticsearch</strong> — 無料オープンソースの分散型 RESTful 検索エンジン（今週の Java 榜で実質的な最大スター獲得）。今週 +663スター、総数 79,488
+   https://github.com/elastic/elasticsearch</li>
+</ol>
+<p>その他注目：SeleniumHQ/selenium（先週のトップ5圏外、今週6位）、apache/kafka（先週 Java 榜1位、今週8位）、PaperMC/Paper、halo-dev/halo、TeamNewPipe/NewPipe、ghorbelhamdi/buddy-android（今週 +65スター）。</p>
+<hr />
+<h2>Xtop が自分で試す価値のある4選</h2>
+<p>これまでにスターしてきた方向（AI / Agent ツール、ローカルモデル、MCP）と取り組んでいるプロジェクトに沿って：</p>
+<ol>
+<li><strong>magnitudedev/magnitude</strong> — モデルを GPU・メモリ・SSD に分散させて動かすローカル推論エンジン。以前検討した DIY ローカル LLM 構成と直接関連し、先週 Rust 榜1位・今週は総合1位。普通のコンピューターで大規模モデルをどう動かすかを見る価値がある</li>
+<li><strong>jesdga95/basalt</strong> — NVIDIA Blackwell に最適化されたローカル推論エンジン。将来 Blackwell アーキテクチャの GPU を積んだマシンに乗り換えることがあれば、magnitude と並べて見る価値がある</li>
+<li><strong>mksglu/context-mode</strong> — ツール出力を Agent のコンテキストウィンドウから締め出し、コンテキスト使用量を 99% 削減するとうたうローカルプラグイン。取引プラットフォームに Agent 機能を加える際の「Agent をツール出力で溺れさせない」という考え方と同じ方向性</li>
+<li><strong>affaan-m/ECC</strong> — Agent ハーネスのパフォーマンス最適化システムで、今週の JavaScript 榜で実質的な最大スター獲得（+5,302）。スキル・記憶・研究優先の開発アプローチは、取引プラットフォームの Agent のスキル設計と照らし合わせる価値がある</li>
+</ol>
+<hr />
+<h2>データソース</h2>
+<ul>
+<li>GitHub Trending 公式週間ランキング：https://github.com/trending?since=weekly および各言語サブ榜（python / typescript / javascript / rust / go / java）、確認日時 2026-12-12 08:00 CST。週間スター増加数は公式ランキングページ自体に表示される「N stars this week」から直接取得。総スター数は公式ページの表示で、GitHub API で抜き打ち確認済み</li>
+<li>第三者週間集計：gittrend.io/weekly/2026-W50（Week 50、2026年12月7日〜13日、2026-12-11 23:33 UTC 公開、集計期間はまだ終了していない）、スター増加数順。増加数は公式ページより全体に低めで、照合用のみ</li>
+<li>前号（2026-12-05）との比較：総合トップ5は再び総入れ替え。Python トップ5は総入れ替え（openworker が新たに首位）。TypeScript 榜は5席中4席が交代（orca のみトップ5に残り、2位から4位に後退）。JavaScript トップ5は総入れ替え。Rust 榜は magnitude が1位を維持、rustdesk が2週連続5位で、残り3席が交代。Go 榜と Java 榜のトップ5は総入れ替えで、両榜とも全体に低調。テーマは「総合の大換血 + スキルの選別化 + Antigravity エコシステムの台頭」から「ローカル推論が総合を制覇 + Go / Java 両榜の低調」へ</li>
+</ul>
+<p><em>注記：プロジェクト自身がうたう性能数値（コンテキスト削減・推論速度など）は各プロジェクトの自社ベンチマークであり、第三者による再現はされていない。採用する前に自分のワークロードで再テストすることを推奨する。</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

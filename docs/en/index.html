@@ -63,21 +63,22 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <h1>Weekly Highlights</h1>
 <blockquote>
 <p>🌐 Read online in 6 languages (中文 / English / Français / 日本語 / 한국어 / Español): https://fstl988.github.io/Weekly-Highlights-of-Cool-Projects-on-Github/</p>
+<p>English README: <a href="README_EN.html">README_EN.md</a></p>
 </blockquote>
 <p>A curated selection of trending GitHub projects, published weekly. Sources are GitHub Trending&rsquo;s official weekly chart (<code>since=weekly</code>) and its per-language sub-charts, organized by domain into a list; a new issue is published every Saturday at 8:00 AM, with the full weekly report in <code>reports/&lt;YYYY-MM&gt;/</code>.</p>
 <blockquote>
 <p>Note: this is the list version — projects are included as links, and upstream repositories&rsquo; code is not copied here. Click a project name to jump to the original repository.</p>
 </blockquote>
-<h2>Latest issue: 2026-12-05 (2026-11-29 to 2026-12-05)</h2>
+<h2>Latest issue: 2026-12-19 (2026-12-13 to 2026-12-19)</h2>
 <ul>
-<li>Full weekly report: <a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></li>
+<li>Full weekly report: <a href="2026-12-19.html">reports/2026-12/github-weekly-2026-12-19.md</a></li>
 </ul>
-<p>This week&rsquo;s main thread: a complete turnover of the overall chart — last week&rsquo;s leaders almost all gave way, and new faces took over five of the six charts.
-1. The overall top five have all changed — Anthropic&rsquo;s anthropics/formal-math is the new chart-topper, with p-e-w/heretic close behind; this week&rsquo;s actual biggest gainer is stablyai/orca (+14,192), yet it only ranks #11 overall.
-2. Claude-BugHunter jumps from #12 on the Python chart to #3 overall — +10,237 stars this week, 35,286 total.
-3. The Rust, Go, and Java top fives all turned over completely — magnitudedev/magnitude, google/agentmesh, and apache/kafka are the new chart-toppers.
-4. The skills craze enters a &ldquo;picky&rdquo; phase — heretic (modify models without training) and ponytail (make agents think like the laziest senior engineer) are both about making agents make fewer dumb mistakes and write less throwaway code.
-5. The Antigravity ecosystem surfaces — Antigravity-Manager jumps to #2 on the Rust chart, and antigravity-context-viewer lands at #3 on the JS chart out of nowhere.</p>
+<p>This week&rsquo;s main thread: agent skills and plugins sweep every chart, and a red-team agent tops the overall chart.
+1. Four of the overall top five have changed — BitterSecurity/Decepticon is the new chart-topper, last week&rsquo;s top five all dropped out of the top five, and magnitude is down to #10 overall.
+2. This week&rsquo;s actual biggest gainer is still orca — stablyai/orca gained +19,640 stars this week, 194,440 total, yet it only ranks #4 on the TS chart.
+3. Skills/plugins are the common theme across every chart — openai/plugins, gemini-skills, sf-skills, khazix-skills, openai/skills, and more all chart at once.
+4. Local inference cools — magnitude still gained +5,835 stars this week, 22,328 total, down to #3 on the Rust chart; basalt and Strata dropped out of the overall top 12.
+5. The Go chart heats up, the Java chart stays quiet — the Go chart&rsquo;s #1, ARTEX, gained +8,634 stars in the week; the Java chart&rsquo;s #1, GmsCore, only +129.</p>
 <h3>Overall Top 5</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -90,28 +91,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a></td>
-<td>Anthropic&rsquo;s formal mathematics project</td>
+<td><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a></td>
+<td>An autonomous hacking agent for red teams</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
-<td>Modify language models without training: remove censorship, remove the &ldquo;AI voice&rdquo;, reduce sycophancy</td>
+<td><a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a></td>
+<td>A cross-platform adult-content aggregation client: aggregated search, subscription tracking, offline downloads, and privacy protection</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
-<td>A Claude Code bug-hunting skills pack: 85 skills, 681 disclosed vulnerability patterns</td>
+<td><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a></td>
+<td>A free, local plugin that keeps tool output out of your coding agent&rsquo;s context window</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
-<td>An open-source OpusClip alternative: local-first AI editing + an MCP server</td>
+<td><a href="https://github.com/openai/plugins">openai/plugins</a></td>
+<td>OpenAI&rsquo;s official plugin collection</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
-<td>An agent skill for researching any topic across Reddit, X, YouTube, HN, and other platforms</td>
+<td><a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a></td>
+<td>AI agents that work in your chats: workflows, agents, knowledge base, plugin system</td>
 </tr>
 </tbody>
 </table></div>
@@ -127,28 +128,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a></td>
-<td>Modify language models without training: remove censorship, remove the &ldquo;AI voice&rdquo;, reduce sycophancy</td>
+<td><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a></td>
+<td>An autonomous hacking agent for red teams</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></td>
-<td>A Claude Code bug-hunting skills pack, 85 skills + 681 disclosed vulnerability patterns</td>
+<td><a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a></td>
+<td>AI agents that work in your chats: workflows, agents, knowledge base, plugin system</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></td>
-<td>An open-source OpusClip alternative: local-first AI editing + an MCP server</td>
+<td><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></td>
+<td>The agent that grows with you</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></td>
-<td>An agent skill for researching any topic across Reddit, X, YouTube, HN, and other platforms</td>
+<td><a href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos</a></td>
+<td>A foundation model for the language of financial markets</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></td>
-<td>A CLI toolset for &ldquo;making all software Agent-Native&rdquo;</td>
+<td><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a></td>
+<td>The official skill pack for the Gemini API, SDKs, and model/agent interactions</td>
 </tr>
 </tbody>
 </table></div>
@@ -164,28 +165,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></td>
-<td>An Agent Skills library for the Stitch MCP server</td>
+<td><a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a></td>
+<td>A cross-platform adult-content aggregation client</td>
 </tr>
 <tr>
 <td>2</td>
+<td><a href="https://github.com/koala73/worldmonitor">koala73/worldmonitor</a></td>
+<td>An open-source real-time global intelligence dashboard with a REST API and MCP server</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a></td>
+<td>Cinematic launch films and motion design made with code, directed by a coding agent</td>
+</tr>
+<tr>
+<td>4</td>
 <td><a href="https://github.com/stablyai/orca">stablyai/orca</a></td>
 <td>A platform for managing a team of coding agents, running on your own subscriptions</td>
 </tr>
 <tr>
-<td>3</td>
-<td><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a></td>
-<td>A next-generation knowledge base: Notion + Miro in one</td>
-</tr>
-<tr>
-<td>4</td>
-<td><a href="https://github.com/yc-software/qm">yc-software/qm</a></td>
-<td>A multi-user agent harness for teams</td>
-</tr>
-<tr>
 <td>5</td>
-<td><a href="https://github.com/cursor/plugins">cursor/plugins</a></td>
-<td>The Cursor plugin spec and official plugins</td>
+<td><a href="https://github.com/MiniMax-AI/minimax-code">MiniMax-AI/minimax-code</a></td>
+<td>MiniMax&rsquo;s coding agent: delivering intelligence under cost and attention constraints</td>
 </tr>
 </tbody>
 </table></div>
@@ -201,28 +202,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/WhiskeySockets/Baileys">WhiskeySockets/Baileys</a></td>
-<td>A Socket-based WhatsApp Web TS/JavaScript API</td>
+<td><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a></td>
+<td>A free, local plugin that keeps tool output out of your coding agent&rsquo;s context window</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/chartjs/Chart.js">chartjs/Chart.js</a></td>
-<td>A simple HTML5 chart library using canvas</td>
+<td><a href="https://github.com/openai/plugins">openai/plugins</a></td>
+<td>OpenAI&rsquo;s official plugin collection</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/elviscjn-cjn/antigravity-context-viewer">elviscjn-cjn/antigravity-context-viewer</a></td>
-<td>An Antigravity context viewer: context monitoring, model quota, auto account switching</td>
+<td><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></td>
+<td>Makes your AI agent think like the laziest senior developer</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/mrdoob/three.js">mrdoob/three.js</a></td>
-<td>A JavaScript 3D library</td>
+<td><a href="https://github.com/tt-a1i/archify">tt-a1i/archify</a></td>
+<td>Turn any idea, plan, or codebase into an interactive diagram or one-page answer</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/greensock/GSAP">greensock/GSAP</a></td>
-<td>A high-performance JavaScript animation platform</td>
+<td><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a></td>
+<td>A multi-stage security audit skill for coding agents</td>
 </tr>
 </tbody>
 </table></div>
@@ -238,28 +239,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></td>
-<td>An open-source inference engine: spreads models across GPU, memory, and SSD</td>
+<td><a href="https://github.com/Ray-lea/Argus">Ray-lea/Argus</a></td>
+<td>A modern Windows task manager, written in Rust + GPUI Kit</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a></td>
-<td>An Antigravity account management and switching tool</td>
+<td><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a></td>
+<td>A GPU-accelerated UI framework for Rust</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/starship/starship">starship/starship</a></td>
-<td>A minimal, blazing-fast, infinitely customizable Shell prompt</td>
+<td><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></td>
+<td>An open-source inference engine: spreads models across GPU, memory, and SSD to run</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/sharkdp/bat">sharkdp/bat</a></td>
-<td>A cat(1) clone with wings</td>
+<td><a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a></td>
+<td>Minecraft 26.3 rewritten in Rust</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></td>
-<td>An open-source remote desktop app, a self-hosted TeamViewer alternative</td>
+<td><a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a></td>
+<td>One command to find the LLMs that can run on your hardware</td>
 </tr>
 </tbody>
 </table></div>
@@ -275,28 +276,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/google/agentmesh">google/agentmesh</a></td>
-<td>Google&rsquo;s Agent Mesh</td>
+<td><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a></td>
+<td>An AI autonomous penetration testing system: self-hosted, model-agnostic, evidence-backed</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/zzet/gortex">zzet/gortex</a></td>
-<td>A high-performance code intelligence engine: 257 languages, graph-structured, 100% local</td>
+<td><a href="https://github.com/HelixDB/helix-foundry">HelixDB/helix-foundry</a></td>
+<td>Lets an agent draft an ontology over company data and load it into the HelixDB graph database</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/tailscale/tailcat">tailscale/tailcat</a></td>
-<td>Like netcat, but running on the Tailscale data plane</td>
+<td><a href="https://github.com/weave-os/router">weave-os/router</a></td>
+<td>A model router for agent systems: routes to the right model within 50ms</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/grafana/grafana">grafana/grafana</a></td>
-<td>An open, composable observability and data visualization platform</td>
+<td><a href="https://github.com/gofiber/fiber">gofiber/fiber</a></td>
+<td>An Express-inspired web framework for Go</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/netdata/netdata">netdata/netdata</a></td>
-<td>Full-stack observability: metrics, logs, traces, traffic, topology</td>
+<td><a href="https://github.com/abhinavxd/libredesk">abhinavxd/libredesk</a></td>
+<td>An open-source, self-hosted help desk, a single binary</td>
 </tr>
 </tbody>
 </table></div>
@@ -312,28 +313,28 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="https://github.com/apache/kafka">apache/kafka</a></td>
-<td>The Apache Kafka distributed event streaming platform</td>
+<td><a href="https://github.com/microg/GmsCore">microg/GmsCore</a></td>
+<td>A free implementation of Google Play services</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="https://github.com/TelegramMessenger/Telegram-Android">TelegramMessenger/Telegram-Android</a></td>
-<td>The Telegram Android app source code</td>
+<td><a href="https://github.com/hxreborn/morphe-patches">hxreborn/morphe-patches</a></td>
+<td>Android patches for 200+ apps: themes, ad removal, and premium unlocks</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="https://github.com/Akshayykadam/PixelBoard">Akshayykadam/PixelBoard</a></td>
-<td>Unlocks Pixel&rsquo;s Gemini voice dictation and AI writing tools on any Android phone</td>
+<td><a href="https://github.com/zalexdev/strykerapp">zalexdev/strykerapp</a></td>
+<td>A penetration testing tool for Android devices</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="https://github.com/exteraSquad/exteraGram">exteraSquad/exteraGram</a></td>
-<td>A Telegram client based on the Android source, with new features</td>
+<td><a href="https://github.com/PaperMC/Paper">PaperMC/Paper</a></td>
+<td>A high-performance Minecraft server</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="https://github.com/alibaba/spring-ai-alibaba">alibaba/spring-ai-alibaba</a></td>
-<td>An Agentic AI framework for Java developers</td>
+<td><a href="https://github.com/termux/termux-app">termux/termux-app</a></td>
+<td>An Android terminal emulator, extendable with packages</td>
 </tr>
 </tbody>
 </table></div>
@@ -346,6 +347,14 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>2026-12-19</td>
+<td><a href="2026-12-19.html">reports/2026-12/github-weekly-2026-12-19.md</a></td>
+</tr>
+<tr>
+<td>2026-12-12</td>
+<td><a href="2026-12-12.html">reports/2026-12/github-weekly-2026-12-12.md</a></td>
+</tr>
 <tr>
 <td>2026-12-05</td>
 <td><a href="2026-12-05.html">reports/2026-12/github-weekly-2026-12-05.md</a></td>
@@ -379,12 +388,12 @@ border-radius:.5rem;text-decoration:none;font-weight:600}
 <h2>Data Sources</h2>
 <ul>
 <li>GitHub Trending official weekly chart: https://github.com/trending?since=weekly and its per-language sub-charts</li>
-<li>Rankings follow the official weekly chart&rsquo;s display order; star counts / stars gained come from third-party aggregator snapshots, and figures may differ across sources due to different crawl times</li>
+<li>Rankings follow the official weekly chart&rsquo;s display order; star counts / stars gained come from official chart page snapshots, and figures may differ slightly across charts due to different crawl times</li>
 <li>Performance figures stated by projects themselves are the projects&rsquo; own benchmarks and have not been independently reproduced</li>
 </ul>
 <h2>Past issues</h2>
 <ul class="issue-list">
-<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li><li><a href="2026-11-28.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-28</span></li><li><a href="2026-12-05.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-05</span></li>
+<li><a href="2026-10-24.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-24</span></li><li><a href="2026-10-31.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-10-31</span></li><li><a href="2026-11-07.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-07</span></li><li><a href="2026-11-14.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-14</span></li><li><a href="2026-11-21.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-21</span></li><li><a href="2026-11-28.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-11-28</span></li><li><a href="2026-12-05.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-05</span></li><li><a href="2026-12-12.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-12</span></li><li><a href="2026-12-19.html">GitHub 热门项目周报 — 最近一周</a><span class="date">2026-12-19</span></li>
 </ul>
 
 </main>

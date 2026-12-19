@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 热门项目周报 — 最近一周</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="2026-12-19.html" selected>中文</option><option value="en" data-url="../en/2026-12-19.html">English</option><option value="fr" data-url="../fr/2026-12-19.html">Français</option><option value="ja" data-url="../ja/2026-12-19.html">日本語</option><option value="ko" data-url="../ko/2026-12-19.html">한국어</option><option value="es" data-url="../es/2026-12-19.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← 首页</a></p>
+<h1>GitHub 热门项目周报 — 最近一周</h1>
+<p><strong>时间窗口：</strong> 2026-12-13 至 2026-12-19（GitHub Trending <code>since=weekly</code>）
+<strong>查证时间：</strong> 2026-12-19 08:00 CST（Asia/Shanghai）
+<strong>口径说明：</strong> 排名以 GitHub 官方 Trending 周榜展示顺序为准；本周增星数与总星数直接取自官方榜单页面本身（页面渲染的 &ldquo;N stars this week&rdquo;，2026-12-18 23:58 至 23:59 UTC 通过浏览器实读，项目名与说明另经页面文本抓取交叉核对）。同一项目在不同榜单的数字有小幅差异（抓取时刻不同，数字实时变动）：Decepticon 全站总星 19,970 / Python 榜 19,971，Hentai-Park 全站 19,870 / TS 榜 19,872，Argus 全站 26,081 / Rust 榜 26,082，magnitude 全站 22,328 / Rust 榜 22,330，cinetic 全站本周 +1,093 / TS 榜 +1,599；各节用该榜单自身的数字。</p>
+<hr />
+<h2>本周总览</h2>
+<p>这一周的主线是 <strong>Agent 技能与插件全面刷榜，红队 Agent 登顶全站</strong>。</p>
+<ol>
+<li><strong>全站前五换了四席</strong> — 上周前五（magnitude、basalt、openui、Strata、openworker）全部跌出前五，magnitude 退到全站第 10；新登顶的是 BitterSecurity/Decepticon（上周 Python 榜第二），其后是成人内容聚合客户端 twobirdsfly/Hentai-Park、mksglu/context-mode（上周 JS 榜第二）、openai/plugins 和 langbot-app/LangBot（上周 Python 榜第四）。</li>
+<li><strong>本周实际增星最多仍是 orca</strong> — stablyai/orca 本周 +19,640 星，总星 194,440，但它在 TS 榜只排第 4；增星第二、第三的是 Hentai-Park（+13,305）和 Ray-lea/Argus（+11,560），heygen-com/hyperframes 以 +11,441 排 TS 榜第 12，官方排序再次证明不是纯增星排序。</li>
+<li><strong>技能/插件成为各榜共同主题</strong> — openai/plugins（全站第 4）、google-gemini/gemini-skills、forcedotcom/sf-skills、KKKKhazix/khazix-skills、openai/skills、cloudflare/security-audit-skill、amElnagdy/delegate-skills 同时出现在各语言榜前列，Agent 生态从「框架」转向「可安装的技能包」。</li>
+<li><strong>本地推理热度回落但未退场</strong> — magnitude 本周仍 +5,835 星、总星 22,328（上周 17,557），Rust 榜退到第三；basalt、Strata 跌出全站前 12；Rust 榜新第一是 Windows 任务管理器 Argus（+11,560）。</li>
+<li><strong>Go 榜由冷转热，Java 榜依旧冷清</strong> — 上周 Go 榜第一一周仅 +235 星，本周 BaaRai/ARTEX 一周 +8,634 星登顶；Java 榜第一 microg/GmsCore 本周仅 +129 星，前五中实际增星最多的是 termux-app（+606）。</li>
+</ol>
+<hr />
+<h2>1. 全站总榜 Top 5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>项目</th>
+<th>语言</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>BitterSecurity/Decepticon</td>
+<td>Python</td>
+<td>面向红队的自主黑客 Agent。本周新增 8,324 星，总星 19,970</td>
+</tr>
+<tr>
+<td>2</td>
+<td>twobirdsfly/Hentai-Park</td>
+<td>TypeScript</td>
+<td>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，聚合搜索、订阅追更、离线下载与隐私保护。本周新增 13,305 星，总星 19,870</td>
+</tr>
+<tr>
+<td>3</td>
+<td>mksglu/context-mode</td>
+<td>JavaScript</td>
+<td>免费本地插件：把工具输出挡在编码 Agent 的上下文窗口之外，沙箱 + SQLite 全文搜索，号称上下文占用减少 99%。本周新增 6,461 星，总星 42,505</td>
+</tr>
+<tr>
+<td>4</td>
+<td>openai/plugins</td>
+<td>JavaScript</td>
+<td>OpenAI 官方插件合集。本周新增 2,209 星，总星 11,991</td>
+</tr>
+<tr>
+<td>5</td>
+<td>langbot-app/LangBot</td>
+<td>Python</td>
+<td>在聊天里干活的 AI Agent：工作流、Agent、知识库编排、插件系统，支持 Discord / Slack / Telegram / 微信等。本周新增 4,378 星，总星 25,829</td>
+</tr>
+</tbody>
+</table></div>
+<p>紧随其后：Ray-lea/Argus（本周 +11,560）、zed-industries/gpui（本周 +3,244）、shanraisshan/claude-code-best-practice（本周 +2,256，总星 73,545）、PathOfBuildingCommunity/PathOfBuilding-PoE2（本周 +307）、magnitudedev/magnitude（上周全站第一，本周第十，+5,835）、koala73/worldmonitor（本周 +3,418，总星 95,590）、NousResearch/hermes-agent（本周 +4,257，总星 274,265）。</p>
+<p>项目链接：
+- https://github.com/BitterSecurity/Decepticon
+- https://github.com/twobirdsfly/Hentai-Park
+- https://github.com/mksglu/context-mode
+- https://github.com/openai/plugins
+- https://github.com/langbot-app/LangBot</p>
+<hr />
+<h2>2. Python / AI 与数据 Top 5</h2>
+<ol>
+<li><strong>BitterSecurity/Decepticon</strong> — 面向红队的自主黑客 Agent（上周 Python 榜第二，本周登顶 Python 榜与全站）。本周新增 8,324 星，总星 19,971
+   https://github.com/BitterSecurity/Decepticon</li>
+<li><strong>langbot-app/LangBot</strong> — 在聊天里干活的 AI Agent：工作流、Agent、知识库编排、插件系统，支持 Discord / Slack / Telegram / 微信 / 飞书 / 钉钉等（上周第四）。本周新增 4,378 星，总星 25,829
+   https://github.com/langbot-app/LangBot</li>
+<li><strong>NousResearch/hermes-agent</strong> — 「与你一起成长的 Agent」。本周新增 4,257 星，总星 274,265
+   https://github.com/NousResearch/hermes-agent</li>
+<li><strong>shiyu-coder/Kronos</strong> — 金融市场语言的基础模型：把 K 线等市场数据当作语言来建模。本周新增 1,358 星，总星 50,145
+   https://github.com/shiyu-coder/Kronos</li>
+<li><strong>google-gemini/gemini-skills</strong> — 面向 Gemini API、SDK 与模型/Agent 交互的官方技能包。本周新增 570 星，总星 6,566
+   https://github.com/google-gemini/gemini-skills</li>
+</ol>
+<p>后面值得注意：forcedotcom/sf-skills（Salesforce 的 Agent 技能合集，本周 +506）、future-agi/future-agi（评估与改进 AI Agent 的开源平台，本周 +684）、KKKKhazix/khazix-skills（中文 AI Skills 合集，本周 +952）、RinDig/icm-architect（用文件夹结构设计 Agent 系统的技能，本周 +2,355）、hindsightai/hindsight（会学习的 Agent 记忆，本周 +6,103，是 Python 榜实际增星第二多）、openai/skills（Codex 技能目录，本周 +1,025）、commaai/openpilot（机器人操作系统，升级 300+ 车型的辅助驾驶，本周 +1,275）。上周 Python 榜第一 andrewyng/openworker、第三 jundot/omlx、第五 unslothai/unsloth 本周跌出前五（unsloth 仍在榜单后段）。</p>
+<hr />
+<h2>3. TypeScript / 前端与 Agent 工具 Top 5</h2>
+<ol>
+<li><strong>twobirdsfly/Hentai-Park</strong> — 跨平台成人内容聚合客户端：聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护（本周 TS 榜实际增星第二多）。本周新增 13,305 星，总星 19,872
+   https://github.com/twobirdsfly/Hentai-Park</li>
+<li><strong>koala73/worldmonitor</strong> — 开源实时全球情报仪表盘，附 REST API 与 MCP 服务器：地缘冲突、航运咽喉、市场与国家风险（上周在「值得注意」里）。本周新增 3,418 星，总星 95,590
+   https://github.com/koala73/worldmonitor</li>
+<li><strong>Leonxlnx/cinetic</strong> — 用代码做电影级发布影片与动态设计，由编码 Agent 导演。本周新增 1,599 星，总星 3,990
+   https://github.com/Leonxlnx/cinetic</li>
+<li><strong>stablyai/orca</strong> — 统一管理一队编程 Agent 的平台，用自己的订阅运行，支持桌面、移动与远程运行时（本周实际增星最多，+19,640；连续第二周 TS 榜第四）。本周新增 19,640 星，总星 194,440
+   https://github.com/stablyai/orca</li>
+<li><strong>MiniMax-AI/minimax-code</strong> — MiniMax 的编码 Agent：在成本与注意力约束下交付智能。本周新增 940 星，总星 3,895
+   https://github.com/MiniMax-AI/minimax-code</li>
+</ol>
+<p>后面值得注意：monid-ai/monid（Agent 工具的 OpenRouter，本周 +605）、PurpleDoubleD/locally-uncensored（上周 TS 榜第五，本周第七，+2,708）、KeygraphHQ/shannon（AI 渗透测试，本周 +1,898）、garrytan/gstack（让 Agent 写的代码可信：审查、QA 与破坏性命令防护，本周 +1,392）、ArnasDon/wacrm（上周 TS 榜第三，本周第十，+692）、davidondrej/cloudroom（任意 harness 的云端 Agent，本周 +341）、heygen-com/hyperframes（开源 AI 视频编辑器，本周 +11,441，TS 榜第 12）。上周 TS 榜第一 thesysdev/openui、第二 Infisical/infisical 本周跌出前五。</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<ol>
+<li><strong>mksglu/context-mode</strong> — 免费本地插件：把工具输出挡在编码 Agent 的上下文窗口之外，沙箱 + SQLite 全文搜索，号称上下文占用减少 99%，零遥测（上周 JS 榜第二，本周登顶 JS 榜、全站第三）。本周新增 6,461 星，总星 42,505
+   https://github.com/mksglu/context-mode</li>
+<li><strong>openai/plugins</strong> — OpenAI 官方插件合集。本周新增 2,209 星，总星 11,991
+   https://github.com/openai/plugins</li>
+<li><strong>DietrichGebert/ponytail</strong> — 让 AI Agent 像团队里最懒的资深开发者那样思考：最好的代码是不用写的代码。本周新增 7,133 星，总星 216,016
+   https://github.com/DietrichGebert/ponytail</li>
+<li><strong>tt-a1i/archify</strong> — 把想法、计划或代码库变成可交互图表或一页答案：10 种图表类型、架构诊断、故事视频与 PR 漫游（上周 JS 榜第三）。本周新增 4,605 星，总星 112,151
+   https://github.com/tt-a1i/archify</li>
+<li><strong>cloudflare/security-audit-skill</strong> — 编码 Agent 的多阶段安全审计技能：独立验证、机器可读的审计发现。本周新增 4,492 星，总星 88,796
+   https://github.com/cloudflare/security-audit-skill</li>
+</ol>
+<p>后面值得注意：amElnagdy/delegate-skills（把编码任务委托给另一个 Agent CLI 的技能，本周 +135）、serhii-londar/open-source-mac-os-apps（macOS 开源应用清单，本周 +436）、is-a-dev/register（免费 .is-a.dev 子域名，本周 +143）、juliangarnier/anime（JavaScript 动画引擎，本周 +429）、mozilla-firefox/firefox（本周 +91）、maboloshi/github-chinese（GitHub 汉化插件，本周 +941）。上周 JS 榜第一 jackwener/OpenCLI、第五 affaan-m/ECC 本周跌出前五。</p>
+<hr />
+<h2>5. Rust / 系统工具 Top 5</h2>
+<ol>
+<li><strong>Ray-lea/Argus</strong> — 现代 Windows 任务管理器，Rust + GPUI Kit 编写（本周 Rust 榜实际增星最多）。本周新增 11,560 星，总星 26,082
+   https://github.com/Ray-lea/Argus</li>
+<li><strong>zed-industries/gpui</strong> — GPU 加速的 Rust UI 框架，融合即时与保留两种模式。本周新增 3,244 星，总星 7,760
+   https://github.com/zed-industries/gpui</li>
+<li><strong>magnitudedev/magnitude</strong> — 开源推理引擎：把模型铺到 GPU、内存和 SSD 上，在普通 Mac 和 PC 上跑（上周 Rust 榜与全站双第一，本周 Rust 第三、全站第十）。本周新增 5,835 星，总星 22,330
+   https://github.com/magnitudedev/magnitude</li>
+<li><strong>horizon-rust/horizon</strong> — 用 Rust 重写的 Minecraft 26.3。本周新增 3,221 星，总星 15,250
+   https://github.com/horizon-rust/horizon</li>
+<li><strong>AlexsJones/llmfit</strong> — 数百个模型与服务商，一条命令找出能在你的硬件上跑的 LLM。本周新增 1,757 星，总星 41,554
+   https://github.com/AlexsJones/llmfit</li>
+</ol>
+<p>后面值得注意：flectar/mail（上周「值得注意」里，本周第六，+1,178）、openai/codex（终端里的编码 Agent，本周 +1,223）、longbridge/gpui-kit（GPUI 跨平台桌面组件库，本周 +1,068）、cube-js/cube（AI、BI 与嵌入式分析的语义层，本周 +81）、GeorgeXie2333/usque-app（非官方 Cloudflare WARP 客户端，本周 +949）。上周 Rust 榜第二 dmtrKovalenko/fframes、第五 rustdesk/rustdesk 本周跌出前五。</p>
+<hr />
+<h2>6. Go / 云原生与 AI 服务 Top 5</h2>
+<p><em>与上周完全不同的前五，且整体由冷转热：上周 Go 榜第一 flux2 一周仅 +235 星，本周第一 ARTEX 一周 +8,634 星</em></p>
+<ol>
+<li><strong>BaaRai/ARTEX</strong> — AI 自主渗透测试系统：自托管、模型无关、证据支撑的审计发现（Autumn-27/ARTEX 的社区延续，AGPL-3.0）。本周新增 8,634 星，总星 46,163
+   https://github.com/BaaRai/ARTEX</li>
+<li><strong>HelixDB/helix-foundry</strong> — 连接公司数据，让 Agent 在其上起草本体（ontology），再载入 HelixDB 成为可探索、可提问的图。本周新增 324 星，总星 2,718
+   https://github.com/HelixDB/helix-foundry</li>
+<li><strong>weave-os/router</strong> — Agent 系统的模型路由器：50ms 内把每个提示路由到合适的模型，号称只换端点即可省 40–70% 成本。本周新增 710 星，总星 6,515
+   https://github.com/weave-os/router</li>
+<li><strong>gofiber/fiber</strong> — 受 Express 启发的 Go Web 框架。本周新增 535 星，总星 41,094
+   https://github.com/gofiber/fiber</li>
+<li><strong>abhinavxd/libredesk</strong> — 开源自托管客服台，单二进制，Intercom / Zendesk / Chatwoot 的轻量替代。本周新增 2,122 星，总星 5,443
+   https://github.com/abhinavxd/libredesk</li>
+</ol>
+<p>后面值得注意：sundowndev/phoneinfoga（电话号码信息收集框架，本周 +182）、aquasecurity/trivy（容器与代码漏洞扫描，本周 +603）、pocket-id/pocket-id（支持 passkey 的 OIDC/OAuth 2.0 提供商，本周 +396）、d2lang/d2（文本转图表的脚本语言，本周 +160）、vshulcz/deja-vu（编码 Agent 的零云端本地记忆，本周 +164）、superplanehq/superplane（构建自有软件工厂的工作流引擎，本周 +239）。上周 Go 榜前五（flux2、rancher、gopeed、awesome-go、istio）本周全部跌出前五。</p>
+<hr />
+<h2>7. Java / Android 与逆向 Top 5</h2>
+<p><em>与上周完全不同的前五，整体依旧冷清：第一名一周仅增 129 星</em></p>
+<ol>
+<li><strong>microg/GmsCore</strong> — Google Play 服务的自由实现。本周新增 129 星，总星 15,801
+   https://github.com/microg/GmsCore</li>
+<li><strong>hxreborn/morphe-patches</strong> — 面向 Viber、BeReal、MovieBox、Proton 应用、TeraBox 等 200+ 应用的 Android 补丁：AMOLED 主题、去广告与高级版解锁。本周新增 145 星，总星 773
+   https://github.com/hxreborn/morphe-patches</li>
+<li><strong>zalexdev/strykerapp</strong> — 在安卓设备上做渗透测试的工具。本周新增 172 星，总星 2,462
+   https://github.com/zalexdev/strykerapp</li>
+<li><strong>PaperMC/Paper</strong> — 高性能 Minecraft 服务器，修复游戏玩法与机制不一致（上周在「值得注意」里）。本周新增 38 星，总星 12,909
+   https://github.com/PaperMC/Paper</li>
+<li><strong>termux/termux-app</strong> — 安卓终端模拟器，可用软件包扩展（本周 Java 榜实际增星最多）。本周新增 606 星，总星 67,347
+   https://github.com/termux/termux-app</li>
+</ol>
+<p>后面值得注意：unitycatalog/unitycatalog（数据与 AI 的开放多模态目录，本周 +181）、OpenRefine/OpenRefine（处理脏数据的工具，本周 +66）、camunda/camunda（Agent 编排平台，本周 +13）、iluwatar/java-design-patterns（本周 +92）、keycloak/keycloak（开源身份与访问管理，本周 +116）、ghorbelhamdi/buddy-android（悬浮气泡里的安卓 AI 助手，本周 +115）。上周 Java 榜前五（cassandra、libgdx、DevOps-Projects、Telegram-Android、elasticsearch）本周全部跌出前五。</p>
+<hr />
+<h2>值得 Xtop 亲自试的 4 个</h2>
+<p>结合你之前 Star 过的方向（AI/Agent 工具、本地模型、MCP）和你在做的项目：</p>
+<ol>
+<li><strong>shiyu-coder/Kronos</strong> — 把金融市场数据当语言建模的基础模型；和你的交易平台、加密货币与美股行情分析直接相关，看看它对 K 线序列的建模方式</li>
+<li><strong>AlexsJones/llmfit</strong> — 一条命令找出能在你的硬件上跑的 LLM；和你之前看的 DIY 本地 LLM 方案是同一条线，先用它核对 32B 模型在目标配置上的适配情况</li>
+<li><strong>mksglu/context-mode</strong> — 把工具输出挡在 Agent 上下文之外、号称减少 99% 上下文占用的本地插件，上周在推荐里、本周冲到全站第三；和你给交易平台加 Agent 功能时「别让 Agent 被工具输出淹没」的思路一致</li>
+<li><strong>google-gemini/gemini-skills</strong> — Gemini API 与 Agent 交互的官方技能包；你 Phase 3 正在用 Gemini/DeepSeek API，这个正好对照你手写请求的方式</li>
+</ol>
+<hr />
+<h2>数据来源</h2>
+<ul>
+<li>GitHub Trending 官方周榜：https://github.com/trending?since=weekly 及各语言子榜（python / typescript / javascript / rust / go / java），查证于 2026-12-19 08:00 CST；本周增星数与总星数直接取自官方榜单页面本身（&rdquo;N stars this week&rdquo;，2026-12-18 23:58–23:59 UTC 浏览器实读），项目名与说明经页面文本抓取交叉核对</li>
+<li>与上期（2026-12-12）对比：全站前五换了四席（仅 Decepticon、context-mode、LangBot 是上周各语言榜前五升上来的）；Python 榜前五保留 Decepticon、LangBot 两席；TypeScript 榜前五仅 orca 留下（连续第二周第四）；JavaScript 榜前五保留 context-mode、archify 两席；Rust 榜 magnitude 从第一退到第三，其余四席换人；Go、Java 两榜前五全部换人，Go 由冷转热、Java 依旧冷清；主题从「本地推理接管全站 + Go/Java 两榜冷清」变为「Agent 技能与插件刷榜 + 红队 Agent 登顶」</li>
+</ul>
+<p><em>说明：项目自述的性能数字（如上下文缩减、成本节省、推理速度）均为项目方自家基准，未经第三方复现，导入前建议用自己的工作负载重测。</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>
