@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub トレンドプロジェクト週報 — 今週</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-12-26.html">中文</option><option value="en" data-url="../en/2026-12-26.html">English</option><option value="fr" data-url="../fr/2026-12-26.html">Français</option><option value="ja" data-url="2026-12-26.html" selected>日本語</option><option value="ko" data-url="../ko/2026-12-26.html">한국어</option><option value="es" data-url="../es/2026-12-26.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← ホーム</a></p>
+<h1>GitHub トレンドプロジェクト週報 — 今週</h1>
+<p><strong>対象期間：</strong> 2026-12-20 〜 2026-12-26（GitHub Trending <code>since=weekly</code>）
+<strong>確認日時：</strong> 2026-12-26 08:00 CST（Asia/Shanghai）
+<strong>集計方法：</strong> 順位は GitHub 公式 Trending 週間ランキングの表示順に準拠。今週のスター増加数と総スター数は公式ランキングページ自体から直接取得したもの（ページに表示される「N stars this week」、2026-12-25 23:58 〜 2026-12-26 00:03 UTC にブラウザで直接読み取り）。同じプロジェクトでもランキングによって数字にわずかな差がある（取得タイミングが異なり、数字がリアルタイムに変動するため）：cinetic は総合で総数 12,907 / 今週 +9,306、TypeScript 榜で総数 12,905 / 今週 +9,476。immich は総合で今週 +2,295、TypeScript 榜で +2,210。各セクションではその榜自体の数字を使っている。</p>
+<hr />
+<h2>今週の総括</h2>
+<p>今週の主軸は <strong>先週のスキル／プラグイン熱が冷め、Agent ツールは「リバースエンジニアリング・セキュリティ・サンドボックス」へ転じ、定番フレームワークが榜に戻ってきたこと</strong>。</p>
+<ol>
+<li><strong>総合トップ5が全員交代</strong> — 先週のトップ5（Decepticon、Hentai-Park、context-mode、openai/plugins、LangBot）はすべて総合トップ5から脱落した。新たに首位に立ったのは Leonxlnx/cinetic（先週 TypeScript 榜3位）で、続いて deepseek-ai/3FS、kalil0321/reverse-api-engineer、fastrepl/anarlog、shanraisshan/claude-code-best-practice（先週総合8位）。</li>
+<li><strong>今週の実質的な最大スター獲得は依然 orca</strong> — stablyai/orca は今週 +19,389スター、総数 213,336 に達したが、TypeScript 榜では5位にとどまる（先週4位）。増加数2位は Ray-lea/Argus（+11,506、総合8位、Rust 榜2位）、3位は cinetic（TypeScript 榜基準で +9,476）で、公式の順位が単なる増加数順ではないことが改めて示された。</li>
+<li><strong>セキュリティとサンドボックスが Agent エコシステムの新たなテーマに</strong> — reverse-api-engineer（総合3位、Python 榜1位）、NVIDIA/garak、0x4m4/hexstrike-ai、anthropics/sandbox-runtime、pydantic/monty、Armur-Ai/Pentest-Swarm-AI が同時にランクインした。先週榜を席巻したスキルパッケージの中で上位に残ったのは google-gemini/gemini-skills（Python 榜4位、総合11位）と openai/plugins（JavaScript 榜4位）だけである。</li>
+<li><strong>JavaScript 榜は定番フレームワークが制覇</strong> — three.js、svelte、material-ui が上位3席を独占し、先週の JavaScript 榜トップ5で残ったのは openai/plugins（4位）だけだった。context-mode、ponytail、archify、security-audit-skill はすべてトップ12から脱落した。新顔は Agent 間の知識共有を行う HiveForensics-AI/knolo-core（5位）である。</li>
+<li><strong>Go 榜は再び冷え込み、Java 榜は依然低調</strong> — 先週 Go 榜1位の ARTEX は1週間で +8,634スターだったが、今週 Go 榜1位の HuskerMinion/techo5 は1週間でわずか +996スターにとどまり、先週の Go 榜トップ5はすべてトップ12から脱落した。Java 榜1位の keycloak/keycloak は今週 +314スターで、トップ5の中で実質的な最大増加は unitycatalog/unitycatalog（+596）だった。</li>
+</ol>
+<hr />
+<h2>1. 総合トップ5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>プロジェクト</th>
+<th>言語</th>
+<th>説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Leonxlnx/cinetic</td>
+<td>TypeScript</td>
+<td>コードで映画級のローンチ映像とモーションデザインを制作し、コーディング Agent が監督する（先週 TypeScript 榜3位）。今週 +9,306スター、総数 12,907</td>
+</tr>
+<tr>
+<td>2</td>
+<td>deepseek-ai/3FS</td>
+<td>C++</td>
+<td>AI の学習・推論ワークロード向けに設計された高性能分散ファイルシステム。今週 +2,137スター、総数 12,806</td>
+</tr>
+<tr>
+<td>3</td>
+<td>kalil0321/reverse-api-engineer</td>
+<td>Python</td>
+<td>任意のウェブサイトを型付き API クライアントへリバースエンジニアリングする。Claude Code、Codex、Cursor、OpenCode に対応。今週 +4,978スター、総数 11,492</td>
+</tr>
+<tr>
+<td>4</td>
+<td>fastrepl/anarlog</td>
+<td>Rust</td>
+<td>オープンソースでローカル優先の AI 会議メモ帳：ボットの入室なし、ローカル SQLite、自分のキーを使用し、Rust/GPUI によるネイティブ実装。今週 +4,169スター、総数 14,453</td>
+</tr>
+<tr>
+<td>5</td>
+<td>shanraisshan/claude-code-best-practice</td>
+<td>HTML</td>
+<td>vibe coding から agentic engineering への Claude Code ベストプラクティス集（先週総合8位）。今週 +2,788スター、総数 75,894</td>
+</tr>
+</tbody>
+</table></div>
+<p>僅差で続く：NVIDIA/garak（今週 +2,675）、HKUDS/Vibe-Trading（今週 +3,482）、Ray-lea/Argus（先週 Rust 榜1位、今週総合8位、+11,506）、immich-app/immich（今週 +2,295、総数 124,106）、anomalyco/rune（今週 +2,885）、google-gemini/gemini-skills（今週 +1,810）、1jehuang/jcode（今週 +1,435）。</p>
+<p>プロジェクトリンク：
+- https://github.com/Leonxlnx/cinetic
+- https://github.com/deepseek-ai/3FS
+- https://github.com/kalil0321/reverse-api-engineer
+- https://github.com/fastrepl/anarlog
+- https://github.com/shanraisshan/claude-code-best-practice</p>
+<hr />
+<h2>2. Python / AI・データ トップ5</h2>
+<ol>
+<li><strong>kalil0321/reverse-api-engineer</strong> — 任意のウェブサイトを型付き API クライアントへリバースエンジニアリングする。Claude Code、Codex、Cursor、OpenCode に対応（今週 Python 榜で実質的な最大スター獲得）。今週 +4,978スター、総数 11,492
+   https://github.com/kalil0321/reverse-api-engineer</li>
+<li><strong>NVIDIA/garak</strong> — LLM 脆弱性スキャナー。今週 +2,675スター、総数 13,235
+   https://github.com/NVIDIA/garak</li>
+<li><strong>HKUDS/Vibe-Trading</strong> — 個人向け取引 Agent。今週 +3,482スター、総数 43,728
+   https://github.com/HKUDS/Vibe-Trading</li>
+<li><strong>google-gemini/gemini-skills</strong> — Gemini API、SDK、モデル／Agent とのやり取りのための公式スキルパッケージ（先週 Python 榜5位）。今週 +1,810スター、総数 8,204
+   https://github.com/google-gemini/gemini-skills</li>
+<li><strong>0x4m4/hexstrike-ai</strong> — MCP サーバー。AI Agent が 150+ のサイバーセキュリティツールを自律的に実行し、自動ペネトレーションテスト、脆弱性発見、バウンティ自動化を行う。今週 +1,690スター、総数 16,863
+   https://github.com/0x4m4/hexstrike-ai</li>
+</ol>
+<p>その他注目：google-research/harness2（今週 +3,811、ページに説明なし）、hacksider/Deep-Live-Cam（リアルタイム顔交換とワンクリック動画 deepfake、今週 +2,749、総数 102,310）、commaai/openpilot（ロボット OS、300+ 車種の運転支援をアップグレード、今週 +1,137）、BitterSecurity/Decepticon（先週 Python 榜と総合の両方で1位、今週 Python 榜9位、+4,118、総数 23,960）、mlflow/mlflow（Agent、LLM、ML モデルのためのオープンソース AI エンジニアリングプラットフォーム、今週 +934）、google/skills（Google 製品と技術のための Agent スキル、今週 +1,436）、nextlevelbuilder/ui-ux-pro-max-skill（マルチプラットフォーム向けにプロフェッショナルな UI/UX を構築する AI スキル、今週 +6,250、Python 榜トップ12の中で実質的な最大増加）。先週 Python 榜2位の langbot-app/LangBot、3位の NousResearch/hermes-agent、4位の shiyu-coder/Kronos は今週トップ12から脱落した。</p>
+<hr />
+<h2>3. TypeScript / フロントエンド・Agent ツール トップ5</h2>
+<ol>
+<li><strong>Leonxlnx/cinetic</strong> — コードで映画級のローンチ映像とモーションデザインを制作し、コーディング Agent が監督する（先週3位、今週 TypeScript 榜と総合の両方で首位に）。今週 +9,476スター、総数 12,905
+   https://github.com/Leonxlnx/cinetic</li>
+<li><strong>immich-app/immich</strong> — 高性能なセルフホスト型写真・動画管理ソリューション。今週 +2,210スター、総数 124,106
+   https://github.com/immich-app/immich</li>
+<li><strong>awslabs/aidlc-workflows</strong> — AI 駆動ライフサイクル（AI-DLC）の適応型ワークフロー・ステアリングルール。AI コーディング Agent 向け。今週 +659スター、総数 7,433
+   https://github.com/awslabs/aidlc-workflows</li>
+<li><strong>anthropics/sandbox-runtime</strong> — 軽量サンドボックスツール。コンテナなしで、OS レベルで任意のプロセスにファイルシステムとネットワークの制限を課す。今週 +993スター、総数 8,584
+   https://github.com/anthropics/sandbox-runtime</li>
+<li><strong>stablyai/orca</strong> — プログラミング Agent のチームを一元管理するプラットフォーム。自分のサブスクリプションで実行し、デスクトップ・モバイル・リモートランタイムに対応（今週の実質的な最大スター獲得、+19,389。先週4位）。今週 +19,389スター、総数 213,336
+   https://github.com/stablyai/orca</li>
+</ol>
+<p>その他注目：vitejs/vite（次世代フロントエンドツールチェーン、今週 +576）、earendil-works/pi（AI Agent ツールキット：統一 LLM API、Agent ループ、TUI、コーディング Agent CLI、今週 +1,825）、pascalorg/editor（オープンソース 3D 建築ソフトウェア。Agent フレンドリー、ブラウザ優先、MCP と CLI 付き、今週 +584）、ant-design/ant-design（エンタープライズ級 UI デザイン言語と React コンポーネントライブラリ、今週 +145）、pixijs/pixijs（HTML5 クリエーションエンジン、今週 +156）、CodebuffAI/freebuff（無料で無制限の AI コーディング Agent、今週 +330）、honojs/hono（Web 標準に基づく Web フレームワーク、今週 +207）。先週 TypeScript 榜1位の twobirdsfly/Hentai-Park、2位の koala73/worldmonitor、5位の MiniMax-AI/minimax-code は今週トップ12から脱落した。</p>
+<hr />
+<h2>4. JavaScript トップ5</h2>
+<p><em>定番フレームワークが榜に復帰：先週のトップ5で残ったのは openai/plugins だけ</em></p>
+<ol>
+<li><strong>mrdoob/three.js</strong> — JavaScript 3D ライブラリ。今週 +1,090スター、総数 122,682
+   https://github.com/mrdoob/three.js</li>
+<li><strong>sveltejs/svelte</strong> — 一般の人々のための Web 開発フレームワーク。今週 +351スター、総数 90,389
+   https://github.com/sveltejs/svelte</li>
+<li><strong>mui/material-ui</strong> — Google Material Design を実装した包括的な React コンポーネントライブラリ。今週 +92スター、総数 99,576
+   https://github.com/mui/material-ui</li>
+<li><strong>openai/plugins</strong> — OpenAI 公式プラグイン集（先週 JavaScript 榜2位、総合4位）。今週 +2,416スター、総数 13,171
+   https://github.com/openai/plugins</li>
+<li><strong>HiveForensics-AI/knolo-core</strong> — AI Agent 間で知識を共有するためのオープンフレームワーク：知識をポータブルで検証可能な Knowledge Image にパッケージ化し、ダイジェストで固定し、MCP 経由でローカルにマウントして、何を使ったかを証明する。ローカル優先、決定的、ベクトルデータベース不要。今週 +1,198スター、総数 1,414
+   https://github.com/HiveForensics-AI/knolo-core</li>
+</ol>
+<p>その他注目：nodejs/node（今週 +287）、chartjs/Chart.js（canvas ベースのシンプルな HTML5 チャート、今週 +59）、webpack/webpack（モジュールバンドラー、今週 +48）、greensock/GSAP（高性能 JavaScript アニメーションプラットフォーム、今週 +540）、twbs/bootstrap（今週 +529、総数 175,671）、InukaAsith/TwinDesk（複数のコンピューターとスマートフォンを1つのデスクトップにつなぐツール、今週 +1,095）、maboloshi/github-chinese（GitHub 中国語化プラグイン、今週 +1,076）。先週 JavaScript 榜1位の mksglu/context-mode、3位の DietrichGebert/ponytail、4位の tt-a1i/archify、5位の cloudflare/security-audit-skill は今週トップ12から脱落した。</p>
+<hr />
+<h2>5. Rust / システムツール トップ5</h2>
+<ol>
+<li><strong>fastrepl/anarlog</strong> — オープンソースでローカル優先の AI 会議メモ帳：ボットの入室なし、ローカル SQLite、自分のキーを使用し、Rust/GPUI によるネイティブ実装（今週総合4位）。今週 +4,169スター、総数 14,453
+   https://github.com/fastrepl/anarlog</li>
+<li><strong>Ray-lea/Argus</strong> — モダンな Windows タスクマネージャー、Rust + GPUI Kit 製（先週 Rust 榜1位、今週2位。今週 Rust 榜で実質的な最大スター獲得）。今週 +11,506スター、総数 37,319
+   https://github.com/Ray-lea/Argus</li>
+<li><strong>anomalyco/rune</strong> — ネイティブ UI フレームワーク。今週 +2,885スター、総数 14,674
+   https://github.com/anomalyco/rune</li>
+<li><strong>1jehuang/jcode</strong> — Rust で書かれた高性能コーディング Agent harness。ヘビーなマルチ Agent 開発ワークフローのために構築。今週 +1,435スター、総数 24,091
+   https://github.com/1jehuang/jcode</li>
+<li><strong>ZSeven-W/op-studio</strong> — オープンソースで Agent ネイティブなデザインツール。編集可能な 3D シーンを作成・編集し、MCP サーバーと GLB エクスポートを内蔵。今週 +406スター、総数 8,055
+   https://github.com/ZSeven-W/op-studio</li>
+</ol>
+<p>その他注目：pydantic/monty（Rust で書かれた、AI 生成コードのための安全な Python サンドボックス、今週 +756）、oven-sh/bun（JavaScript ランタイム、バンドラー、テストランナー、パッケージマネージャーが一体化、今週 +368）、anomalyco/opencode（オープンソースコーディング Agent、今週 +2,339、総数 236,337）、opengeos/RustGIS（純粋な Rust による高速で無料のオープンソース GIS、今週 +320）、rust-lang/rust（今週 +679）、ruvnet/RuView（通常の WiFi 信号をリアルタイムの空間インテリジェンスとバイタルサインモニタリングに変える、今週 +2,869）、ardia-browser/ardia（Arc サイドバーと uBlock Origin を備えたオープンソース Chromium ブラウザ、今週 +1,293）。先週 Rust 榜2位の zed-industries/gpui、3位の magnitudedev/magnitude、4位の horizon-rust/horizon、5位の AlexsJones/llmfit は今週トップ12から脱落した。</p>
+<hr />
+<h2>6. Go / クラウドネイティブ・AI サービス トップ5</h2>
+<p><em>再び冷え込み：先週1位の ARTEX は1週間で +8,634スター、今週1位の techo5 は1週間でわずか +996スター。先週のトップ5はすべてトップ12から脱落</em></p>
+<ol>
+<li><strong>HuskerMinion/techo5</strong> — Amazon Echo Show、Echo Spot などのスマートディスプレイ向けオープンソースファームウェア：Fire OS を Alpine Linux に置き換え、Alexa を取り除き、タッチスクリーンとローカルウェイクワードを備えた Home Assistant 音声サテライトにする。今週 +996スター、総数 2,240
+   https://github.com/HuskerMinion/techo5</li>
+<li><strong>gohugoio/hugo</strong> — 世界最速をうたうサイト構築フレームワーク。今週 +316スター、総数 91,052
+   https://github.com/gohugoio/hugo</li>
+<li><strong>kubernetes/kubernetes</strong> — プロダクショングレードのコンテナスケジューリングと管理。今週 +259スター、総数 127,852
+   https://github.com/kubernetes/kubernetes</li>
+<li><strong>go-gitea/gitea</strong> — セルフホスト型オールインワンソフトウェア開発サービス：Git ホスティング、コードレビュー、チームコラボレーション、パッケージレジストリ、CI/CD。今週 +175スター、総数 59,844
+   https://github.com/go-gitea/gitea</li>
+<li><strong>aquasecurity/trivy</strong> — コンテナ、Kubernetes、コードリポジトリ、クラウドにおける脆弱性、設定ミス、シークレット、SBOM をスキャンする（先週は「その他注目」止まり）。今週 +405スター、総数 41,381
+   https://github.com/aquasecurity/trivy</li>
+</ol>
+<p>その他注目：skydive-project/skydive（リアルタイムネットワークトポロジーとプロトコルアナライザー、今週 +237）、ollama/ollama（Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma などのモデルをローカルで実行、今週 +910、Go 榜で実質2番目の増加数）、betterleaks/betterleaks（あらゆる場所で漏洩したシークレットを探す、今週 +212）、hashicorp/terraform（安全かつ予測可能にインフラストラクチャを作成・変更・改善する、今週 +144）、golang/go（Go プログラミング言語自体、今週 +412）、podman-container-tools/podman（OCI コンテナと Pod を管理、今週 +85）、Armur-Ai/Pentest-Swarm-AI（オープンソースの自律型 AI ペネトレーションテストツール、今週 +189）。先週の Go 榜トップ5（BaaRai/ARTEX、HelixDB/helix-foundry、weave-os/router、gofiber/fiber、abhinavxd/libredesk）は今週すべてトップ12から脱落した。</p>
+<hr />
+<h2>7. Java / Android・リバースエンジニアリング トップ5</h2>
+<p><em>依然低調：1位でも1週間でわずか 314スターの増加。先週のトップ5はすべてトップ5から脱落</em></p>
+<ol>
+<li><strong>keycloak/keycloak</strong> — モダンなアプリケーションとサービスのためのオープンソースのアイデンティティ・アクセス管理（先週は「その他注目」止まり、今週 Java 榜首位に）。今週 +314スター、総数 38,749
+   https://github.com/keycloak/keycloak</li>
+<li><strong>apache/kafka</strong> — Apache Kafka のミラー。今週 +208スター、総数 34,541
+   https://github.com/apache/kafka</li>
+<li><strong>spring-projects/spring-boot</strong> — 最小限の手間で Spring 駆動のプロダクショングレードアプリケーションとサービスを作成できるようにする。今週 +155スター、総数 82,081
+   https://github.com/spring-projects/spring-boot</li>
+<li><strong>unitycatalog/unitycatalog</strong> — データと AI のためのオープンなマルチモーダルカタログ（先週は「その他注目」止まり。今週 Java 榜トップ5の中で実質的な最大増加）。今週 +596スター、総数 4,444
+   https://github.com/unitycatalog/unitycatalog</li>
+<li><strong>opendataloader-project/opendataloader-pdf</strong> — AI 対応データのための PDF パーサー。PDF アクセシビリティ処理を自動化する。今週 +353スター、総数 30,803
+   https://github.com/opendataloader-project/opendataloader-pdf</li>
+</ol>
+<p>その他注目：HMCL-dev/HMCL（多機能クロスプラットフォーム Minecraft ランチャー、今週 +77）、apache/cassandra（高度にスケーラブルなパーティション化行ストア、今週 +31）、AbdurazaaqMohammed/MP-Manager（Android アプリマネージャーと APK 抽出ツール、今週 +185）、LawnchairLauncher/lawnchair（Android ランチャー、今週 +123）、neo4j/neo4j（グラフデータベース、今週 +58）、spring-projects/spring-framework（今週 +48）、hxreborn/morphe-patches（先週 Java 榜2位、今週12位、+180）。先週の Java 榜トップ5（microg/GmsCore、hxreborn/morphe-patches、zalexdev/strykerapp、PaperMC/Paper、termux/termux-app）は今週すべてトップ5から脱落した。</p>
+<hr />
+<h2>Xtop が自分で試す価値のある4選</h2>
+<p>これまでにスターしてきた方向（AI / Agent ツール、ローカルモデル、MCP）と取り組んでいるプロジェクトに沿って：</p>
+<ol>
+<li><strong>HKUDS/Vibe-Trading</strong> — 個人向け取引 Agent。今週 Python 榜3位、総合7位。あなたの取引プラットフォームや暗号資産・米国株の市況分析と同じ路線にある。Agent を取引データにどう接続しているかを見る価値がある</li>
+<li><strong>kalil0321/reverse-api-engineer</strong> — 任意のウェブサイトを型付き API クライアントへリバースエンジニアリングする。今週 Python 榜1位、総合3位。Phase 3 でちょうど学び終えた tool calling と照らし合わせるのにちょうどよい — ツールはどこから来るのか、インターフェースはどういう形なのか</li>
+<li><strong>google-gemini/gemini-skills</strong> — Gemini API と Agent のやり取りのための公式スキルパッケージ。先週の推薦から今週は Python 榜4位、総合11位に上昇した。Phase 3 で Gemini/DeepSeek API を使っているところなので、手書きのリクエスト方法と照らし合わせるのにちょうどよい</li>
+<li><strong>pydantic/monty</strong> — Rust で書かれた、AI 生成コードのための安全な Python サンドボックス。Phase 5 で Agent を作る段階になれば「モデルが書いたコードをどこで実行し、どう隔離するか」がまさにこの問題になる。まずその考え方を見ておくとよい</li>
+</ol>
+<hr />
+<h2>データソース</h2>
+<ul>
+<li>GitHub Trending 公式週間ランキング：https://github.com/trending?since=weekly および各言語サブ榜（python / typescript / javascript / rust / go / java）、確認日時 2026-12-26 08:00 CST。今週のスター増加数と総スター数は公式ランキングページ自体から直接取得（「N stars this week」、2026-12-25 23:58 〜 2026-12-26 00:03 UTC にブラウザで直接読み取り）</li>
+<li>前号（2026-12-19）との比較：総合トップ5が全員交代（cinetic は TypeScript 榜3位から総合1位へ、claude-code-best-practice は総合8位から5位へ上昇し、残り3席は新顔）。Python 榜トップ5で残ったのは gemini-skills の1席のみ。TypeScript 榜トップ5で残ったのは cinetic、orca の2席。JavaScript 榜トップ5で残ったのは openai/plugins の1席のみで、定番フレームワークの three.js、svelte、material-ui が榜に復帰。Rust 榜トップ5で残ったのは Argus の1席のみ（1位から2位へ後退）。Go、Java 両榜のトップ5は全員交代し、Go は再び冷え込み、Java は依然低調。テーマは「Agent スキルとプラグインがランキングを席巻 + レッドチーム Agent が首位」から「リバースエンジニアリング・セキュリティ・サンドボックスが引き継ぎ + 定番フレームワークが復帰」へ</li>
+</ul>
+<p><em>注記：プロジェクト自身がうたう性能数値（コンテキスト削減、コスト削減、推論速度など）は各プロジェクトの自社ベンチマークであり、第三者による再現はされていない。採用する前に自分のワークロードで再テストすることを推奨する。</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>

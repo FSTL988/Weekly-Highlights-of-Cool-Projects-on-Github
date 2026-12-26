@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Trending Projects Weekly — This Past Week</title>
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+"Helvetica Neue",Arial,"Noto Sans","PingFang SC","Hiragino Sans GB",
+"Microsoft YaHei",sans-serif;line-height:1.65;color:#1f2937;background:#fff}
+@media(prefers-color-scheme:dark){
+  body{color:#e5e7eb;background:#111827}
+  a{color:#7dd3fc}
+  code{background:#1f2937}
+  pre{background:#1f2937}
+  th{background:#1f2937}
+  td,th{border-color:#374151}
+  .langbar{background:#1f2937;border-color:#374151}
+}
+.topbar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:.5rem;
+align-items:center;justify-content:space-between;padding:.6rem 1rem;
+background:#0f172a;color:#fff}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .langbar{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
+.topbar select{font:inherit;padding:.35rem .5rem;border-radius:.5rem;
+border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}
+main{max-width:860px;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.8rem;line-height:1.3}
+h2{font-size:1.4rem;margin-top:2rem;border-bottom:1px solid #e5e7eb;padding-bottom:.3rem}
+h3{font-size:1.15rem}
+a{color:#0369a1}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+pre{overflow-x:auto;background:#f3f4f6;padding:1rem;border-radius:.5rem}
+code{background:#f3f4f6;padding:.1rem .3rem;border-radius:.3rem;font-size:.92em}
+pre code{background:none;padding:0}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #38bdf8;
+background:#f0f9ff;color:#334155}
+@media(prefers-color-scheme:dark){blockquote{background:#0c1a2b;color:#cbd5e1}}
+.table-scroll{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid #d1d5db;padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;white-space:nowrap}
+.issue-list{list-style:none;padding:0}
+.issue-list li{padding:.6rem 0;border-bottom:1px solid #e5e7eb}
+.issue-list a{font-weight:600;text-decoration:none}
+.issue-list .date{color:#6b7280;font-size:.9rem;margin-left:.5rem}
+.lang-links{list-style:none;padding:0;display:grid;gap:.5rem}
+.lang-links a{display:block;padding:.7rem 1rem;border:1px solid #d1d5db;
+border-radius:.5rem;text-decoration:none;font-weight:600}
+@media(max-width:640px){
+  h1{font-size:1.45rem}
+  main{padding:1rem .9rem 2.5rem}
+  .topbar{padding:.55rem .8rem}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Weekly Highlights</a><label class="langbar">🌐 <span>Language / 语言</span> <select id="lang-select" aria-label="Language / 语言"><option value="zh" data-url="../zh/2026-12-26.html">中文</option><option value="en" data-url="2026-12-26.html" selected>English</option><option value="fr" data-url="../fr/2026-12-26.html">Français</option><option value="ja" data-url="../ja/2026-12-26.html">日本語</option><option value="ko" data-url="../ko/2026-12-26.html">한국어</option><option value="es" data-url="../es/2026-12-26.html">Español</option></select></label></header>
+<main>
+<p><a href="index.html">← Home</a></p>
+<h1>GitHub Trending Projects Weekly — This Past Week</h1>
+<p><strong>Time window:</strong> 2026-12-20 to 2026-12-26 (GitHub Trending <code>since=weekly</code>)
+<strong>Verified at:</strong> 2026-12-26 08:00 CST (Asia/Shanghai)
+<strong>Methodology:</strong> Rankings follow GitHub&rsquo;s official Trending weekly chart display order; weekly stars gained and total stars come directly from the official chart page itself (the &ldquo;N stars this week&rdquo; rendered on the page, read in the browser from 2026-12-25 23:58 to 2026-12-26 00:03 UTC). The same project can show slightly different figures on different charts (crawled at different moments, with the numbers moving live): cinetic 12,907 total / +9,306 this week overall, 12,905 total / +9,476 this week on the TypeScript chart; immich +2,295 this week overall, +2,210 on the TypeScript chart; each section uses its own chart&rsquo;s figure.</p>
+<hr />
+<h2>This Week at a Glance</h2>
+<p>This week&rsquo;s main thread is <strong>last week&rsquo;s skills/plugins heat cools off, agent tools shift toward &ldquo;reverse engineering, security, and sandboxes,&rdquo; and classic frameworks return to the charts</strong>.</p>
+<ol>
+<li><strong>The entire overall top five has changed</strong> — last week&rsquo;s top five (Decepticon, Hentai-Park, context-mode, openai/plugins, LangBot) have all dropped out of the overall top five; the new chart-topper is Leonxlnx/cinetic (#3 on last week&rsquo;s TypeScript chart), followed by deepseek-ai/3FS, kalil0321/reverse-api-engineer, fastrepl/anarlog, and shanraisshan/claude-code-best-practice (#8 overall last week).</li>
+<li><strong>The week&rsquo;s actual biggest gainer is still orca</strong> — stablyai/orca gained +19,389 stars this week, 213,336 total, yet it only ranks #5 on the TypeScript chart (#4 last week); the second-biggest gainer is Ray-lea/Argus (+11,506, #8 overall, #2 on the Rust chart), and the third is cinetic (+9,476 on the TypeScript chart&rsquo;s figures) — the official ordering once again proves it is not a pure stars-gained ranking.</li>
+<li><strong>Security and sandboxes become the agent ecosystem&rsquo;s new theme</strong> — reverse-api-engineer (#3 overall, #1 on the Python chart), NVIDIA/garak, 0x4m4/hexstrike-ai, anthropics/sandbox-runtime, pydantic/monty, and Armur-Ai/Pentest-Swarm-AI all chart at once; of last week&rsquo;s chart-sweeping skill packs, only google-gemini/gemini-skills (#4 on the Python chart, #11 overall) and openai/plugins (#4 on the JavaScript chart) remain near the top.</li>
+<li><strong>The JavaScript chart is taken over by classic frameworks</strong> — three.js, svelte, and material-ui take the top three spots; of last week&rsquo;s JavaScript top five, only openai/plugins remains (#4), while context-mode, ponytail, archify, and security-audit-skill have all dropped out of the top 12; the new face is HiveForensics-AI/knolo-core (#5), which works on knowledge sharing between agents.</li>
+<li><strong>The Go chart cools again, and the Java chart stays quiet</strong> — last week&rsquo;s Go #1, ARTEX, gained +8,634 stars in the week, while this week&rsquo;s Go #1, HuskerMinion/techo5, gained only +996; last week&rsquo;s Go top five have all dropped out of the top 12; the Java chart&rsquo;s #1, keycloak/keycloak, gained +314 stars this week, and the actual biggest gainer in its top five is unitycatalog/unitycatalog (+596).</li>
+</ol>
+<hr />
+<h2>1. Overall Top 5</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Project</th>
+<th>Language</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Leonxlnx/cinetic</td>
+<td>TypeScript</td>
+<td>Cinematic launch films and motion design made with code, directed by a coding agent (#3 on last week&rsquo;s TypeScript chart). Gained 9,306 stars this week, 12,907 total</td>
+</tr>
+<tr>
+<td>2</td>
+<td>deepseek-ai/3FS</td>
+<td>C++</td>
+<td>A high-performance distributed file system designed for AI training and inference workloads. Gained 2,137 stars this week, 12,806 total</td>
+</tr>
+<tr>
+<td>3</td>
+<td>kalil0321/reverse-api-engineer</td>
+<td>Python</td>
+<td>Reverse-engineers any website into a typed API client, supporting Claude Code, Codex, Cursor, and OpenCode. Gained 4,978 stars this week, 11,492 total</td>
+</tr>
+<tr>
+<td>4</td>
+<td>fastrepl/anarlog</td>
+<td>Rust</td>
+<td>An open-source, local-first AI meeting notepad: no bot joins your meetings, local SQLite, bring your own key, a native Rust/GPUI implementation. Gained 4,169 stars this week, 14,453 total</td>
+</tr>
+<tr>
+<td>5</td>
+<td>shanraisshan/claude-code-best-practice</td>
+<td>HTML</td>
+<td>A Claude Code best-practices collection, from vibe coding to agentic engineering (#8 overall last week). Gained 2,788 stars this week, 75,894 total</td>
+</tr>
+</tbody>
+</table></div>
+<p>Close behind: NVIDIA/garak (+2,675 this week), HKUDS/Vibe-Trading (+3,482 this week), Ray-lea/Argus (#1 on last week&rsquo;s Rust chart, #8 overall this week, +11,506), immich-app/immich (+2,295 this week, 124,106 total), anomalyco/rune (+2,885 this week), google-gemini/gemini-skills (+1,810 this week), 1jehuang/jcode (+1,435 this week).</p>
+<p>Project links:
+- https://github.com/Leonxlnx/cinetic
+- https://github.com/deepseek-ai/3FS
+- https://github.com/kalil0321/reverse-api-engineer
+- https://github.com/fastrepl/anarlog
+- https://github.com/shanraisshan/claude-code-best-practice</p>
+<hr />
+<h2>2. Python / AI &amp; Data Top 5</h2>
+<ol>
+<li><strong>kalil0321/reverse-api-engineer</strong> — Reverse-engineers any website into a typed API client, supporting Claude Code, Codex, Cursor, and OpenCode (the actual biggest gainer on this week&rsquo;s Python chart). Gained 4,978 stars this week, 11,492 total
+   https://github.com/kalil0321/reverse-api-engineer</li>
+<li><strong>NVIDIA/garak</strong> — An LLM vulnerability scanner. Gained 2,675 stars this week, 13,235 total
+   https://github.com/NVIDIA/garak</li>
+<li><strong>HKUDS/Vibe-Trading</strong> — A personal trading agent. Gained 3,482 stars this week, 43,728 total
+   https://github.com/HKUDS/Vibe-Trading</li>
+<li><strong>google-gemini/gemini-skills</strong> — The official skill pack for the Gemini API, SDKs, and model/agent interactions (#5 on last week&rsquo;s Python chart). Gained 1,810 stars this week, 8,204 total
+   https://github.com/google-gemini/gemini-skills</li>
+<li><strong>0x4m4/hexstrike-ai</strong> — An MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated penetration testing, vulnerability discovery, and bug-bounty automation. Gained 1,690 stars this week, 16,863 total
+   https://github.com/0x4m4/hexstrike-ai</li>
+</ol>
+<p>Also worth noting: google-research/harness2 (+3,811 this week, no description on the page), hacksider/Deep-Live-Cam (real-time face swapping and one-click video deepfake, +2,749 this week, 102,310 total), commaai/openpilot (a robot operating system that upgrades driver assistance on 300+ car models, +1,137 this week), BitterSecurity/Decepticon (#1 on both last week&rsquo;s Python chart and overall, #9 on the Python chart this week, +4,118, 23,960 total), mlflow/mlflow (an open-source AI engineering platform for agents, LLMs, and ML models, +934 this week), google/skills (agent skills for Google products and technologies, +1,436 this week), nextlevelbuilder/ui-ux-pro-max-skill (an AI skill for building professional UI/UX across multiple platforms, +6,250 this week, the actual biggest gainer in the Python chart&rsquo;s top 12). Last week&rsquo;s Python #2 langbot-app/LangBot, #3 NousResearch/hermes-agent, and #4 shiyu-coder/Kronos dropped out of the top 12 this week.</p>
+<hr />
+<h2>3. TypeScript / Frontend &amp; Agent Tools Top 5</h2>
+<ol>
+<li><strong>Leonxlnx/cinetic</strong> — Cinematic launch films and motion design made with code, directed by a coding agent (#3 last week, topping both the TypeScript chart and overall this week). Gained 9,476 stars this week, 12,905 total
+   https://github.com/Leonxlnx/cinetic</li>
+<li><strong>immich-app/immich</strong> — A high-performance, self-hosted photo and video management solution. Gained 2,210 stars this week, 124,106 total
+   https://github.com/immich-app/immich</li>
+<li><strong>awslabs/aidlc-workflows</strong> — Adaptive workflow steering rules for the AI-Driven Development Life Cycle (AI-DLC), for AI coding agents. Gained 659 stars this week, 7,433 total
+   https://github.com/awslabs/aidlc-workflows</li>
+<li><strong>anthropics/sandbox-runtime</strong> — A lightweight sandboxing tool that enforces filesystem and network restrictions on arbitrary processes at the operating-system level, without containers. Gained 993 stars this week, 8,584 total
+   https://github.com/anthropics/sandbox-runtime</li>
+<li><strong>stablyai/orca</strong> — A platform for managing a team of coding agents, running on your own subscriptions, with desktop, mobile, and remote runtimes (this week&rsquo;s actual biggest gainer, +19,389; #4 last week). Gained 19,389 stars this week, 213,336 total
+   https://github.com/stablyai/orca</li>
+</ol>
+<p>Also worth noting: vitejs/vite (the next-generation frontend toolchain, +576 this week), earendil-works/pi (an AI agent toolkit: a unified LLM API, agent loop, TUI, and coding agent CLI, +1,825 this week), pascalorg/editor (open-source 3D architecture software, agent-friendly, browser-first, with MCP and a CLI, +584 this week), ant-design/ant-design (an enterprise-class UI design language and React component library, +145 this week), pixijs/pixijs (the HTML5 creation engine, +156 this week), CodebuffAI/freebuff (a free, unlimited AI coding agent, +330 this week), honojs/hono (a web framework built on web standards, +207 this week). Last week&rsquo;s TypeScript #1 twobirdsfly/Hentai-Park, #2 koala73/worldmonitor, and #5 MiniMax-AI/minimax-code dropped out of the top 12 this week.</p>
+<hr />
+<h2>4. JavaScript Top 5</h2>
+<p><em>Classic frameworks return: of last week&rsquo;s top five, only openai/plugins remains</em></p>
+<ol>
+<li><strong>mrdoob/three.js</strong> — A JavaScript 3D library. Gained 1,090 stars this week, 122,682 total
+   https://github.com/mrdoob/three.js</li>
+<li><strong>sveltejs/svelte</strong> — Web development for the rest of us. Gained 351 stars this week, 90,389 total
+   https://github.com/sveltejs/svelte</li>
+<li><strong>mui/material-ui</strong> — A comprehensive React component library implementing Google&rsquo;s Material Design. Gained 92 stars this week, 99,576 total
+   https://github.com/mui/material-ui</li>
+<li><strong>openai/plugins</strong> — OpenAI&rsquo;s official plugin collection (#2 on last week&rsquo;s JavaScript chart, #4 overall). Gained 2,416 stars this week, 13,171 total
+   https://github.com/openai/plugins</li>
+<li><strong>HiveForensics-AI/knolo-core</strong> — An open framework for AI agents to share knowledge with each other: packages knowledge into portable, verifiable Knowledge Images, pinned by digest, mounted locally over MCP, with proof of what was used; local-first, deterministic, no vector database needed. Gained 1,198 stars this week, 1,414 total
+   https://github.com/HiveForensics-AI/knolo-core</li>
+</ol>
+<p>Also worth noting: nodejs/node (+287 this week), chartjs/Chart.js (simple canvas-based HTML5 charts, +59 this week), webpack/webpack (a module bundler, +48 this week), greensock/GSAP (a high-performance JavaScript animation platform, +540 this week), twbs/bootstrap (+529 this week, 175,671 total), InukaAsith/TwinDesk (a tool that connects multiple computers and phones into one desk, +1,095 this week), maboloshi/github-chinese (a GitHub Chinese-localization plugin, +1,076 this week). Last week&rsquo;s JavaScript #1 mksglu/context-mode, #3 DietrichGebert/ponytail, #4 tt-a1i/archify, and #5 cloudflare/security-audit-skill dropped out of the top 12 this week.</p>
+<hr />
+<h2>5. Rust / System Tools Top 5</h2>
+<ol>
+<li><strong>fastrepl/anarlog</strong> — An open-source, local-first AI meeting notepad: no bot joins your meetings, local SQLite, bring your own key, a native Rust/GPUI implementation (#4 overall this week). Gained 4,169 stars this week, 14,453 total
+   https://github.com/fastrepl/anarlog</li>
+<li><strong>Ray-lea/Argus</strong> — A modern Windows task manager, written in Rust + GPUI Kit (#1 on last week&rsquo;s Rust chart, #2 this week; the actual biggest gainer on this week&rsquo;s Rust chart). Gained 11,506 stars this week, 37,319 total
+   https://github.com/Ray-lea/Argus</li>
+<li><strong>anomalyco/rune</strong> — A native UI framework. Gained 2,885 stars this week, 14,674 total
+   https://github.com/anomalyco/rune</li>
+<li><strong>1jehuang/jcode</strong> — A high-performance coding agent harness written in Rust, built for heavy multi-agent development workflows. Gained 1,435 stars this week, 24,091 total
+   https://github.com/1jehuang/jcode</li>
+<li><strong>ZSeven-W/op-studio</strong> — An open-source, agent-native design tool for creating and editing editable 3D scenes, with a built-in MCP server and GLB export. Gained 406 stars this week, 8,055 total
+   https://github.com/ZSeven-W/op-studio</li>
+</ol>
+<p>Also worth noting: pydantic/monty (a secure Python sandbox written in Rust, for AI-generated code, +756 this week), oven-sh/bun (a JavaScript runtime, bundler, test runner, and package manager in one, +368 this week), anomalyco/opencode (an open-source coding agent, +2,339 this week, 236,337 total), opengeos/RustGIS (a fast, free, open-source GIS in pure Rust, +320 this week), rust-lang/rust (+679 this week), ruvnet/RuView (turns ordinary WiFi signals into real-time spatial intelligence and vital-sign monitoring, +2,869 this week), ardia-browser/ardia (an open-source Chromium browser with an Arc sidebar and uBlock Origin, +1,293 this week). Last week&rsquo;s Rust #2 zed-industries/gpui, #3 magnitudedev/magnitude, #4 horizon-rust/horizon, and #5 AlexsJones/llmfit dropped out of the top 12 this week.</p>
+<hr />
+<h2>6. Go / Cloud-Native &amp; AI Services Top 5</h2>
+<p><em>Cooling again: last week&rsquo;s #1, ARTEX, gained +8,634 stars in the week; this week&rsquo;s #1, techo5, only +996; last week&rsquo;s top five have all dropped out of the top 12</em></p>
+<ol>
+<li><strong>HuskerMinion/techo5</strong> — Open-source firmware for smart displays such as the Amazon Echo Show and Echo Spot: replaces Fire OS with Alpine Linux, removes Alexa, and makes a Home Assistant voice satellite with a touchscreen and a local wake word. Gained 996 stars this week, 2,240 total
+   https://github.com/HuskerMinion/techo5</li>
+<li><strong>gohugoio/hugo</strong> — Billed as the world&rsquo;s fastest framework for building websites. Gained 316 stars this week, 91,052 total
+   https://github.com/gohugoio/hugo</li>
+<li><strong>kubernetes/kubernetes</strong> — Production-grade container scheduling and management. Gained 259 stars this week, 127,852 total
+   https://github.com/kubernetes/kubernetes</li>
+<li><strong>go-gitea/gitea</strong> — A self-hosted, all-in-one software development service: Git hosting, code review, team collaboration, package registry, and CI/CD. Gained 175 stars this week, 59,844 total
+   https://github.com/go-gitea/gitea</li>
+<li><strong>aquasecurity/trivy</strong> — Scans containers, Kubernetes, code repositories, and the cloud for vulnerabilities, misconfigurations, secrets, and SBOMs (in &ldquo;also worth noting&rdquo; last week). Gained 405 stars this week, 41,381 total
+   https://github.com/aquasecurity/trivy</li>
+</ol>
+<p>Also worth noting: skydive-project/skydive (a real-time network topology and protocol analyzer, +237 this week), ollama/ollama (run Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma, and other models locally, +910 this week, the second-biggest actual gainer on the Go chart), betterleaks/betterleaks (finds leaked secrets everywhere, +212 this week), hashicorp/terraform (create, change, and improve infrastructure safely and predictably, +144 this week), golang/go (the Go programming language itself, +412 this week), podman-container-tools/podman (manages OCI containers and pods, +85 this week), Armur-Ai/Pentest-Swarm-AI (an open-source autonomous AI penetration testing tool, +189 this week). Last week&rsquo;s Go top five (BaaRai/ARTEX, HelixDB/helix-foundry, weave-os/router, gofiber/fiber, abhinavxd/libredesk) have all dropped out of the top 12 this week.</p>
+<hr />
+<h2>7. Java / Android &amp; Reverse Engineering Top 5</h2>
+<p><em>Still quiet: the #1 gained only 314 stars in the week; last week&rsquo;s top five have all dropped out of the top five</em></p>
+<ol>
+<li><strong>keycloak/keycloak</strong> — Open-source identity and access management for modern applications and services (in &ldquo;also worth noting&rdquo; last week, topping the Java chart this week). Gained 314 stars this week, 38,749 total
+   https://github.com/keycloak/keycloak</li>
+<li><strong>apache/kafka</strong> — A mirror of Apache Kafka. Gained 208 stars this week, 34,541 total
+   https://github.com/apache/kafka</li>
+<li><strong>spring-projects/spring-boot</strong> — Helps you create Spring-powered, production-grade applications and services with minimal fuss. Gained 155 stars this week, 82,081 total
+   https://github.com/spring-projects/spring-boot</li>
+<li><strong>unitycatalog/unitycatalog</strong> — An open, multimodal catalog for data and AI (in &ldquo;also worth noting&rdquo; last week; the actual biggest gainer in this week&rsquo;s Java top five). Gained 596 stars this week, 4,444 total
+   https://github.com/unitycatalog/unitycatalog</li>
+<li><strong>opendataloader-project/opendataloader-pdf</strong> — A PDF parser for AI-ready data, automating PDF accessibility. Gained 353 stars this week, 30,803 total
+   https://github.com/opendataloader-project/opendataloader-pdf</li>
+</ol>
+<p>Also worth noting: HMCL-dev/HMCL (a versatile, cross-platform Minecraft launcher, +77 this week), apache/cassandra (a highly scalable partitioned row store, +31 this week), AbdurazaaqMohammed/MP-Manager (an Android app manager and APK extractor, +185 this week), LawnchairLauncher/lawnchair (an Android launcher, +123 this week), neo4j/neo4j (a graph database, +58 this week), spring-projects/spring-framework (+48 this week), hxreborn/morphe-patches (#2 on last week&rsquo;s Java chart, #12 this week, +180). Last week&rsquo;s Java top five (microg/GmsCore, hxreborn/morphe-patches, zalexdev/strykerapp, PaperMC/Paper, termux/termux-app) have all dropped out of the top five this week.</p>
+<hr />
+<h2>4 worth trying yourself, Xtop</h2>
+<p>Based on the directions you&rsquo;ve starred before (AI/agent tools, local models, MCP) and the projects you&rsquo;re working on:</p>
+<ol>
+<li><strong>HKUDS/Vibe-Trading</strong> — A personal trading agent, #3 on this week&rsquo;s Python chart and #7 overall; it&rsquo;s on the same track as your trading platform and your crypto and US-stock market analysis — see how it connects an agent to trading data</li>
+<li><strong>kalil0321/reverse-api-engineer</strong> — Reverse-engineers any website into a typed API client, #1 on this week&rsquo;s Python chart and #3 overall; a direct counterpoint to the tool calling you just finished in Phase 3 — where tools come from and what their interfaces look like</li>
+<li><strong>google-gemini/gemini-skills</strong> — The official skill pack for the Gemini API and agent interactions, in last week&rsquo;s recommendations and up to #4 on the Python chart and #11 overall this week; you&rsquo;re using the Gemini/DeepSeek APIs in Phase 3, so this is a good counterpoint to your hand-written requests</li>
+<li><strong>pydantic/monty</strong> — A secure Python sandbox written in Rust, for AI-generated code; when you build agents in Phase 5, &ldquo;where does the code the model writes run, and how is it isolated&rdquo; is exactly this question — look at its approach first</li>
+</ol>
+<hr />
+<h2>Data Sources</h2>
+<ul>
+<li>GitHub Trending official weekly chart: https://github.com/trending?since=weekly and its per-language sub-charts (python / typescript / javascript / rust / go / java), verified at 2026-12-26 08:00 CST; weekly stars gained and total stars come directly from the official chart page itself (&ldquo;N stars this week&rdquo;, read in the browser from 2026-12-25 23:58 to 2026-12-26 00:03 UTC)</li>
+<li>Compared with the previous issue (2026-12-19): the entire overall top five has changed (cinetic rose from #3 on the TypeScript chart to #1 overall, claude-code-best-practice rose from #8 overall to #5, and the other three spots are new faces); the Python top five keeps only gemini-skills; the TypeScript top five keeps cinetic and orca; the JavaScript top five keeps only openai/plugins, with the classic frameworks three.js, svelte, and material-ui back on the chart; the Rust top five keeps only Argus (down from #1 to #2); the Go and Java top fives have both changed entirely, with Go cooling again and Java still quiet; the theme has shifted from &ldquo;agent skills and plugins sweep the charts + a red-team agent tops overall&rdquo; to &ldquo;reverse engineering, security, and sandboxes take over + classic frameworks return&rdquo;</li>
+</ul>
+<p><em>Note: performance figures stated by projects themselves (such as context reduction, cost savings, and inference speed) are the projects&rsquo; own benchmarks and have not been independently reproduced; before adopting one, it is worth re-testing with your own workload.</em></p>
+</main>
+
+<script>
+(function(){
+  var KEY='gh-weekly-lang';
+  var sel=document.getElementById('lang-select');
+  if(!sel) return;
+  sel.addEventListener('change',function(){
+    var opt=sel.options[sel.selectedIndex];
+    if(!opt||!opt.value) return;
+    try{localStorage.setItem(KEY,opt.value);}catch(e){}
+    window.location.href=opt.getAttribute('data-url');
+  });
+})();
+</script>
+
+</body>
+</html>
